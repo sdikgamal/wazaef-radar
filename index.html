@@ -133,7 +133,7 @@ const SRC={Wuzzuf:'#0B3FA8',HireMeNow:'#FF7A1A',LinkedIn:'#0A66C2','Google Jobs'
 const srcColor=s=>s.startsWith('Telegram')?'#229ED9':SRC[s]||'#667085';
 const norm=(s='')=>String(s).toLowerCase().replace(/[\u064B-\u065F\u0670\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[^a-z0-9\u0600-\u06FF ]+/g,' ').replace(/\s+/g,' ').trim();
 const ls={get:(k,d)=>{try{return JSON.parse(localStorage.getItem('wr.'+k))??d}catch{return d}},set:(k,v)=>{try{localStorage.setItem('wr.'+k,JSON.stringify(v))}catch{}}};
-const emptyF=()=>({q:'',gov:[],area:[],lvl:[],type:[],cat:[],date:'all',excl:'',emin:0,emax:20,gd:'all',ed:[]});
+const emptyF=()=>({q:'',gov:[],area:[],lvl:[],type:[],cat:[],date:'all',excl:'',emin:0,emax:20,gd:'all',ed:[],ti:[]});
 const S={jobs:[],loc:null,stats:null,state:'loading',f:emptyF(),sort:'new',bm:new Set(ls.get('bm',[])),al:ls.get('al',[]),last:ls.get('last',0),onlyNew:false,shown:12,view:'home',theme:ls.get('theme',null)};
 let govMap={},areaMap={};
 /* ---------- data ---------- */
@@ -168,9 +168,13 @@ function edOf(j){if(j._e!==undefined)return j._e;const x=txt(j);let r=null;
  else if(/مؤهل متوسط|ثانويه|دبلوم (صنايع|تجاره|زراعه|فني)/.test(x))r='mid';
  else if(/بدون مؤهل|لا يشترط (مؤهل|شهاده)|يجيد القراءه والكتابه|محو اميه/.test(x))r='none';
  return j._e=r}
+const TITLES=['محاسب','محاسب عام','مدير حسابات','رئيس حسابات','مراجع حسابات','محاسب تكاليف','محاسب ضرائب','مدير مالي','سكرتيرة','سكرتير تنفيذي','مساعد إداري','موظف استقبال','أخصائي موارد بشرية','مدير مكتب','مدخل بيانات','مهندس مدني','مهندس موقع','مهندس مكتب فني','مهندس ميكانيكا','مهندس كهرباء','مهندس معماري','مهندس صيانة','مهندس جودة','مهندس مشروعات','مندوب مبيعات','مدير مبيعات','مسؤول مبيعات','مدير تسويق','مصمم جرافيك','مبرمج','مطور ويب','مهندس برمجيات','دعم فني','خدمة عملاء','كول سنتر','مسؤول مشتريات','أمين مخزن','مدير لوجستيات','سائق','طبيب','صيدلي','ممرض','مدرس','مدير مشروع'];
+const _tm=new Map();
+function tiHit(j,t){let m=_tm.get(t);if(!m){m=new WeakMap();_tm.set(t,m)}let r=m.get(j);if(r===undefined){const h=hay(j);r=terms(t).every(g=>g.some(w=>h.includes(w)));m.set(j,r)}return r}
+function qMatch(j,f){const l=(f.ti||[]).slice();if(f.q)l.push(f.q);if(!l.length)return true;return l.some(t=>tiHit(j,t))}
 const DAYS={day:864e5,d3:2592e5,week:6048e5,month:2592e6};
 function pass(j,f,skip){
- if(skip!=='q'&&f.q){const t=terms(f.q),h=hay(j);if(!t.every(g=>g.some(w=>h.includes(w))))return false}
+ if(skip!=='q'&&(f.q||(f.ti&&f.ti.length))&&!qMatch(j,f))return false;
  if(skip!=='excl'&&f.excl){const h=hay(j);if(norm(f.excl).split(' ').some(w=>w&&h.includes(w)))return false}
  if(skip!=='gov'&&f.gov.length&&!f.gov.includes(j.g))return false;
  if(skip!=='area'&&f.area.length&&!f.area.includes(j.a))return false;
@@ -185,9 +189,9 @@ function pass(j,f,skip){
 }
 /* fast one-pass counts: bit mask of failed filters per job */
 const B={q:1,excl:2,gov:4,area:8,lvl:16,type:32,cat:64,date:128,exp:256};
-function mkPre(f){return {t:f.q?terms(f.q):null,ex:f.excl?norm(f.excl).split(' ').filter(Boolean):null,now:Date.now()}}
+function mkPre(f){return {t:(f.q||(f.ti&&f.ti.length))?1:null,ex:f.excl?norm(f.excl).split(' ').filter(Boolean):null,now:Date.now()}}
 function fm(j,f,p){let m=0;
- if(p.t||p.ex){const h=hay(j);if(p.t&&!p.t.every(g=>g.some(w=>h.includes(w))))m|=1;if(p.ex&&p.ex.some(w=>h.includes(w)))m|=2}
+ if(p.t&&!qMatch(j,f))m|=1;if(p.ex){const h=hay(j);if(p.ex.some(w=>h.includes(w)))m|=2}
  if(f.gov.length&&!f.gov.includes(j.g))m|=4;
  if(f.area.length&&!f.area.includes(j.a))m|=8;
  if(f.lvl.length&&!f.lvl.includes(j.lv))m|=16;
@@ -198,12 +202,13 @@ function fm(j,f,p){let m=0;
  if(f.gd&&f.gd!=='all'){const g=gdOf(j);if(g&&g!==f.gd)m|=512}
  if(f.ed&&f.ed.length&&!f.ed.includes(edOf(j)))m|=1024;
  return m}
-function facets(f){const p=mkPre(f),C={gov:{},area:{},lvl:{},type:{},cat:{},d:{all:0,month:0,week:0,d3:0,day:0},total:0,govAll:0,areaAll:0,lvlAll:0,typeAll:0,catAll:0,gd:{m:0,f:0,all:0},ed:{},edAll:0};
- const inc=(o,k)=>{o[k]=(o[k]||0)+1};
+function facets(f){const p=mkPre(f),C={gov:{},area:{},lvl:{},type:{},cat:{},d:{all:0,month:0,week:0,d3:0,day:0},total:0,govAll:0,areaAll:0,lvlAll:0,typeAll:0,catAll:0,gd:{m:0,f:0,all:0},ed:{},edAll:0,ti:{}};
+ const inc=(o,k)=>{o[k]=(o[k]||0)+1};C.tiAll=0;const TL=TITLES.concat((f.ti||[]).filter(t=>!TITLES.includes(t)));
  for(const j of S.jobs){const m=fm(j,f,p);
   if(!m)C.total++;
   if(!(m&~12)){inc(C.gov,j.g);C.govAll++}
   if(!(m&~8)){inc(C.area,j.a);C.areaAll++}
+  if(!(m&~1)){C.tiAll++;for(const t of TL)if(tiHit(j,t))inc(C.ti,t)}
   if(!(m&~16)){inc(C.lvl,j.lv);C.lvlAll++}
   if(!(m&~32)){inc(C.type,j.ty);C.typeAll++}
   if(!(m&~64)){inc(C.cat,j.cat);C.catAll++}
@@ -213,7 +218,7 @@ function facets(f){const p=mkPre(f),C={gov:{},area:{},lvl:{},type:{},cat:{},d:{a
  return C}
 function results(f=S.f){let r=S.jobs.filter(j=>pass(j,f));if(S.onlyNew)r=r.filter(j=>new Date(j.d)>S.last&&alertMatch(j));
  if(S.sort==='rel'&&f.q){const t=terms(f.q);const sc=j=>t.reduce((a,g)=>a+(g.some(w=>norm(j.t).includes(w))?2:0),0);r=[...r].sort((a,b)=>sc(b)-sc(a)||b.d.localeCompare(a.d))}return r}
-const activeCount=f=>[f.gov.length,f.area.length,f.lvl.length,f.type.length,f.cat.length,f.date!=='all',f.excl,f.emin>0||f.emax<20,(f.ed||[]).length,f.gd&&f.gd!=='all'].filter(Boolean).length;
+const activeCount=f=>[(f.ti||[]).length,f.gov.length,f.area.length,f.lvl.length,f.type.length,f.cat.length,f.date!=='all',f.excl,f.emin>0||f.emax<20,(f.ed||[]).length,f.gd&&f.gd!=='all'].filter(Boolean).length;
 const alertMatch=j=>{const on=S.al.filter(a=>a.on);return on.length?on.some(a=>pass(j,a.f)):true};
 const newCount=()=>S.jobs.filter(j=>new Date(j.d)>S.last&&alertMatch(j)).length;
 /* ---------- ui bits ---------- */
@@ -245,12 +250,13 @@ function vHome(){
  <label class="fld">${ic('pin')}<input id="loc" placeholder="المحافظة / المنطقة" value="${esc(S.locText||'')}" enterkeyhint="search"></label>
  <button class="btn bo big" id="go">ابحث</button>
  <div class="chips"><button class="chip" data-chip="@day">وظائف اليوم</button><button class="chip" data-chip="@remote">عن بعد</button></div>
+ <div class="sec">اختار مسمى وظيفي أو أكتر</div><div class="chips" style="flex-wrap:wrap">${TITLES.slice(0,14).concat(f.ti.filter(t=>!TITLES.slice(0,14).includes(t))).map(t=>`<button class="chip${f.ti.includes(t)?' on':''}" data-hti="${esc(t)}" aria-pressed="${f.ti.includes(t)}">${esc(t)}</button>`).join('')}</div>${f.ti.length?`<button class="btn bo big" id="go2" style="margin-top:10px">ابحث في ${n(f.ti.length)} مسمى</button>`:''}
  <div class="sec">اختار مهنتك</div><div class="prof">${Object.entries(CAT).filter(([k])=>k!=='other').map(([k,l])=>`<button class="pf" data-cat="${k}">${l}</button>`).join('')}</div>
  <div class="sec" style="font-size:14px;color:var(--mu)">هندسة بالتخصص</div><div class="chips">${['مهندس مدني','مهندس ميكانيكا','مهندس كهرباء','مهندس معماري','مهندس موقع'].map(x=>`<button class="chip" data-chip="${x}">${x}</button>`).join('')}</div>
  <div class="sec">وظائف جديدة اليوم</div>${stateBox()||(today.length?today.map(card).join('')+`<button class="btn bs big" id="all">عرض كل الوظائف (${n(S.jobs.length)})</button>`:'<div class="empty"><b>مفيش وظايف جديدة النهارده لسه</b>هنبلغك أول ما تنزل وظيفة</div>')}`}
 function chipsActive(f){const c=[];
  f.gov.forEach(g=>c.push([`gov:${g}`,govName(g)]));f.area.forEach(a=>c.push([`area:${a}`,areaName(a)]));
- f.lvl.forEach(x=>c.push([`lvl:${x}`,LVL[x]]));f.type.forEach(x=>c.push([`type:${x}`,TYPES[x]]));f.cat.forEach(x=>c.push([`cat:${x}`,CAT[x]]));
+ (f.ti||[]).forEach(x=>c.push([`ti:${x}`,x]));f.lvl.forEach(x=>c.push([`lvl:${x}`,LVL[x]]));f.type.forEach(x=>c.push([`type:${x}`,TYPES[x]]));f.cat.forEach(x=>c.push([`cat:${x}`,CAT[x]]));
  if(f.date!=='all')c.push(['date',{day:'آخر 24 ساعة',d3:'آخر 3 أيام',week:'آخر أسبوع',month:'آخر شهر'}[f.date]]);
  (f.ed||[]).forEach(x=>c.push([`ed:${x}`,ED[x]]));if(f.gd&&f.gd!=='all')c.push(['gd',GD[f.gd]]);
  if(f.emin>0||f.emax<20)c.push(['exp','خبرة '+n(f.emin)+'–'+n(f.emax)]);if(f.excl)c.push(['excl','بدون: '+f.excl]);
@@ -264,7 +270,7 @@ function rbody(){
 function vResults(){
  return `<label class="fld">${ic('search')}<input id="q2" placeholder="المهنة أو الكلمة المفتاحية" value="${esc(S.f.q)}" enterkeyhint="search" autocomplete="off"></label><div id="rbody">${rbody()}</div>`}
 function vAlerts(){
- const fs=a=>{const f=a.f;return [f.q,f.gov.map(govName).join('، '),f.area.map(areaName).join('، '),f.cat.map(x=>CAT[x]).join('، '),f.type.map(x=>TYPES[x]).join('، '),f.date!=='all'?{day:'آخر 24 ساعة',d3:'آخر 3 أيام',week:'آخر أسبوع',month:'آخر شهر'}[f.date]:''].filter(Boolean).join(' · ')||'كل الوظائف'};
+ const fs=a=>{const f=a.f;return [(f.ti||[]).join('، '),f.q,f.gov.map(govName).join('، '),f.area.map(areaName).join('، '),f.cat.map(x=>CAT[x]).join('، '),f.type.map(x=>TYPES[x]).join('، '),f.date!=='all'?{day:'آخر 24 ساعة',d3:'آخر 3 أيام',week:'آخر أسبوع',month:'آخر شهر'}[f.date]:''].filter(Boolean).join(' · ')||'كل الوظائف'};
  return `<h2 style="margin:0 0 12px">بحثي المحفوظ</h2>${S.al.length?S.al.map(a=>`<div class="card" style="cursor:default"><div class="al"><b>${esc(a.name)}</b><button class="tg ${a.on?'on':''}" data-tg="${a.id}" role="switch" aria-checked="${a.on}" aria-label="تشغيل"><i></i></button></div><div class="co">${esc(fs(a))}</div>
  <div class="row"><select data-fr="${a.id}" aria-label="التكرار">${[['now','فوري'],['day','ملخص يومي 8 ص'],['week','أسبوعي']].map(([v,l])=>`<option value="${v}" ${a.fr===v?'selected':''}>${l}</option>`).join('')}</select><span><button class="btn bs" data-run="${a.id}">عرض النتائج</button> <button class="ib" data-del="${a.id}" aria-label="حذف">${ic('trash')}</button></span></div></div>`).join(''):'<div class="empty"><b>مفيش بحث محفوظ</b>ابحث عن حاجة واضغط «نبّهني»</div>'}
  ${'Notification' in window&&Notification.permission!=='granted'?'<button class="btn bs big" id="pushon" style="margin-bottom:8px">فعّل إشعارات المتصفح</button>':''}
@@ -300,7 +306,7 @@ const TOP=8;
 function filterBody(el,f,live){
  if(!el)return;const loc=S.loc;const st=el.scrollTop;const C=facets(f);
  const DL={day:'آخر 24 ساعة',d3:'آخر 3 أيام',week:'آخر أسبوع',month:'آخر شهر'};
- const sum=k=>{const a=f[k]||[];if(!a.length)return '';const nm={gov:govName,area:areaName,lvl:x=>LVL[x],type:x=>TYPES[x],cat:x=>CAT[x],ed:x=>ED[x]}[k];return esc(nm(a[0])||'')+(a.length>1?' +'+n(a.length-1):'')};
+ const sum=k=>{const a=f[k]||[];if(!a.length)return '';const nm={gov:govName,area:areaName,lvl:x=>LVL[x],type:x=>TYPES[x],cat:x=>CAT[x],ed:x=>ED[x],ti:x=>x}[k];return esc(nm(a[0])||'')+(a.length>1?' +'+n(a.length-1):'')};
  const grp=(id,title,sm,body)=>`<div class="grp"><button class="gt" type="button" data-open="${id}" aria-expanded="${!!open[id]}"><span class="gtt">${title}${sm?`<em class="sm">${sm}</em>`:''}</span><span style="${open[id]?'transform:rotate(180deg)':''}">${ic('chev')}</span></button>${open[id]?`<div class="gb">${body}</div>`:''}</div>`;
  const srch=(k,ph)=>`<label class="gsw">${ic('search')}<input class="gs" data-gs="${k}" placeholder="${ph||'بحث'}" value="${esc(gq[k]||'')}" autocomplete="off"></label>`;
  const chip=(k,v,l,c,on,z)=>`<label class="chip2${on?' on':''}${z?' z':''}"><input type="checkbox" hidden data-k="${k}" value="${esc(v)}" ${on?'checked':''}><span>${l}</span>${c==null?'':`<small>(${n(c)})</small>`}</label>`;
@@ -319,6 +325,8 @@ function filterBody(el,f,live){
  const lvlItems=Object.entries(LVL).map(([v,l])=>[v,l,C.lvl[v]||0]);
  const typeItems=Object.entries(TYPES).map(([v,l])=>[v,l,C.type[v]||0]);
  const catItems=Object.entries(CAT).map(([v,l])=>[v,l,C.cat[v]||0]);
+ const tiItems=TITLES.concat((f.ti||[]).filter(t=>!TITLES.includes(t))).map(t=>[t,t,C.ti[t]||0]);
+ const tiAdd=()=>{const v=(gq.ti||'').trim();if(!v||tiItems.some(r=>norm(r[0])===norm(v)))return '';return `<button type="button" class="lnk" data-addti="${esc(v)}">+ أضف «${esc(v)}» كمسمى</button>`};
  const edItems=Object.entries(ED).map(([v,l])=>[v,l,C.ed[v]||0]);
  const gchips=[['all','الكل',C.gd.all],['m','ذكر',C.gd.m],['f','أنثى',C.gd.f]].map(([v,l,c])=>`<label class="chip2${(f.gd||'all')===v?' on':''}"><input type="radio" hidden name="gd${live?'l':''}" data-gd="${v}" ${(f.gd||'all')===v?'checked':''}><span>${l}</span><small>(${n(c)})</small></label>`).join('');
  const dt=[['day','آخر 24 ساعة'],['d3','آخر 3 أيام'],['week','آخر أسبوع'],['month','آخر شهر'],['all','الكل']];
@@ -336,6 +344,7 @@ function filterBody(el,f,live){
  ${grp('date','تاريخ النشر',f.date!=='all'?DL[f.date]:'',`<div class="chs">${dchips}</div>`)}
  ${grp('ed','المستوى التعليمي',sum('ed'),chips('ed',edItems,{all:C.edAll,hint:'الوظايف اللي مش مكتوب فيها مؤهل بتختفي لما تختار مستوى'}))}
  ${grp('gd','النوع',f.gd&&f.gd!=='all'?GD[f.gd]:'',`<div class="chs">${gchips}</div><div class="hint">الوظايف اللي مش محدد فيها النوع بتفضل ظاهرة</div>`)}
+ ${grp('ti','المسمى الوظيفي (تقدر تختار كذا واحد)',sum('ti'),chips('ti',tiItems,{searchable:true,all:C.tiAll,hint:'الوظايف بتظهر لو طابقت أي مسمى من اللي اخترتهم'})+tiAdd())}
  ${grp('cat','التصنيف (المهنة)',sum('cat'),chips('cat',catItems,{searchable:true,all:C.catAll}))}
  <div class="grp"><div class="gb" style="padding-top:12px"><b>استبعاد كلمات</b><input class="gs" style="margin-top:6px" id="excl" placeholder="مثال: سائق كاشير" value="${esc(f.excl)}"></div></div>`;
  el._live=live;el.scrollTop=st;
@@ -345,7 +354,7 @@ let _ad;function applyF(live){if(live){S.shown=12;clearTimeout(_ad);_ad=setTimeo
 /* ---------- alerts ---------- */
 function saveAlerts(){ls.set('al',S.al)}
 function newAlert(f,name){S.al.unshift({id:Date.now().toString(36),name,f:JSON.parse(JSON.stringify(f)),fr:'now',on:true});saveAlerts()}
-function autoName(f){return [f.q,f.area.map(areaName)[0]||f.gov.map(govName)[0]].filter(Boolean).join(' – ')||'بحث جديد'}
+function autoName(f){return [(f.ti||[]).slice(0,3).join(' + ')+((f.ti||[]).length>3?' +':''),f.q,f.area.map(areaName)[0]||f.gov.map(govName)[0]].filter(Boolean).join(' – ')||'بحث جديد'}
 /* ---------- sheet ---------- */
 async function shareJob(j){const d={title:j.t,text:j.t,url:j.u};
  try{if(navigator.share)await navigator.share(d);else{await navigator.clipboard.writeText(j.u);toast('اتنسخ الرابط')}}
@@ -381,6 +390,8 @@ function handleTap(e){
    filterBody(live?$('#side'):$('#fb'),f,live);applyF(live);return}
  }
  if(x=c('#sshare')){const b=x;if(b._share)b._share();return}
+ if(x=c('[data-addti]')){const live=!!c('#side'),f=live?S.f:F,v=x.dataset.addti;if(!f.ti.includes(v))f.ti.push(v);gq.ti='';filterBody(live?$('#side'):$('#fb'),f,live);applyF(live);return}
+ if(x=c('[data-hti]')){const v=x.dataset.hti,a=S.f.ti,i=a.indexOf(v);if(i>=0)a.splice(i,1);else a.push(v);draw();return}
  if(c('[data-ap]'))return;
  if(x=c('[data-bm]')){e.stopPropagation();const id=x.dataset.bm;S.bm.has(id)?S.bm.delete(id):S.bm.add(id);ls.set('bm',[...S.bm]);draw();return}
  if(x=c('[data-d]')){openSheet(x.dataset.d);return}
@@ -389,6 +400,7 @@ function handleTap(e){
  if(x=c('#tabs [data-v]')){S.f=S.f;go(x.dataset.v);return}
  if(c('#bell')){S.onlyNew=true;S.view='results';history.pushState(null,'','#results');S.last=Date.now();ls.set('last',S.last);const keep=S.f;S.f=emptyF();S.shown=12;S._keep=keep;draw();return}
  if(c('#dark')||c('#tdark')){const d=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=d;ls.set('theme',d);draw();return}
+ if(c('#go2')){S.f.q=$('#q').value.trim();S.sort='new';search();return}
  if(c('#go')){S.f.q=$('#q').value.trim();S.locText=$('#loc').value.trim();locFromText(S.locText);S.sort='new';search();return}
  if(x=c('[data-cat]')){S.f=emptyF();S.locText='';S.f.cat=[x.dataset.cat];search();return}
  if(x=c('[data-chip]')){const v=x.dataset.chip;S.f=emptyF();S.locText='';if(v==='@day')S.f.date='day';else if(v==='@remote')S.f.type=['remote'];else S.f.q=v;search();return}
@@ -448,7 +460,7 @@ document.addEventListener('input',e=>{
  else if(t.id==='q2'){clearTimeout(input.t);const v=t.value;input.t=setTimeout(()=>{S.f.q=v.trim()?v:'';S.shown=12;const rb=$('#rbody');if(rb){rb.innerHTML=rbody();observeMore()}const sd=$('#side');if(sd)filterBody(sd,S.f,true)},320)}
 });
 function input(){}
-document.addEventListener('keydown',e=>{if(e.key==='Enter'&&(e.target.id==='q'||e.target.id==='loc'))$('#go').click();if(e.key==='Enter'&&e.target.classList.contains('card'))openSheet(e.target.dataset.id);if(e.key==='Escape')$('#layer').innerHTML=''});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.dataset&&e.target.dataset.gs==='ti'){const b=document.querySelector('[data-addti]');if(b)b.click();return}if(e.key==='Enter'&&(e.target.id==='q'||e.target.id==='loc'))$('#go').click();if(e.key==='Enter'&&e.target.classList.contains('card'))openSheet(e.target.dataset.id);if(e.key==='Escape')$('#layer').innerHTML=''});
 addEventListener('popstate',()=>{const v=location.hash.slice(1)||'home';S.view=['home','results','alerts','saved','settings'].includes(v)?v:'home';draw()});
 /* pull to refresh */
 let y0=null;addEventListener('touchstart',e=>{y0=scrollY===0?e.touches[0].clientY:null},{passive:true});
