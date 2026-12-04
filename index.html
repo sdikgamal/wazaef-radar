@@ -76,6 +76,7 @@ nav#tabs button.on{color:var(--pt);font-weight:700}
 .chs{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 6px}.chip2{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 14px;border:1.5px solid var(--in);border-radius:999px;background:var(--sf);color:var(--tx);font-size:14px;cursor:pointer}.chip2 small{color:var(--mu);font-size:12px}.chip2.on{background:var(--p);border-color:var(--p);color:#fff}.chip2.on small{color:#dbe4ff}.chip2.z{opacity:.5}.gtt{display:flex;flex-direction:column;align-items:flex-start;gap:2px}.sm{font-style:normal;font-weight:500;font-size:12px;color:var(--pt)}.lnk{color:var(--pt);font-weight:600;min-height:40px;padding:0 4px}.opt.z{opacity:.5}
 .hint{color:var(--mu);font-size:13px;padding:2px 0 8px}
 button,label,summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.chip2,.gt,.spn button,.card,.tg,.ib,.txt{-webkit-user-select:none;user-select:none}
 .spn button{min-width:56px}
 .opt input{width:20px;height:20px;accent-color:var(--p)}
 .opt .n{margin-inline-start:auto;color:var(--mu);font-size:14px;padding-inline:12px 8px;min-width:44px;text-align:start;font-variant-numeric:tabular-nums}
@@ -362,8 +363,20 @@ function locFromText(t){ // map typed text to gov/area
  S.f.gov=[];S.f.area=[];t=norm(t);if(!t||!S.loc)return;
  for(const g of S.loc.govs){for(const a of g.areas)if([a[1],a[2],...a[3]].some(x=>norm(x)===t||(t.length>2&&norm(x).includes(t)))){S.f.area=[a[0]];S.f.gov=[g.s];return}}
  for(const g of S.loc.govs)if([g.ar,g.en,...g.al].some(x=>norm(x)===t||(t.length>2&&norm(x).includes(t)))){S.f.gov=[g.s];return}}
-document.addEventListener('click',e=>{
- const t=e.target,c=s=>t.closest(s);let x;
+function handleTap(e){
+ const t=e.target;if(!t||!t.closest)return;const c=s=>t.closest(s);let x;
+ const lb=t.closest('label.chip2');
+ if(lb){const inp=lb.querySelector('input');
+  if(inp&&!inp.disabled){inp._tap=Date.now();const live=!!lb.closest('#side'),f=live?S.f:F;
+   if(inp.dataset.dt)f.date=inp.dataset.dt;
+   else if(inp.dataset.gd)f.gd=inp.dataset.gd;
+   else if(inp.dataset.all){if(inp.dataset.all!=='__c'){f[inp.dataset.all]=[];if(inp.dataset.all==='gov')f.area=[]}}
+   else if(inp.dataset.k){const k=inp.dataset.k,a=f[k]||(f[k]=[]),v=inp.value,i=a.indexOf(v);if(i>=0)a.splice(i,1);else a.push(v);
+    if(k==='gov')f.area=f.area.filter(x=>!areaMap[x]||!f.gov.length||f.gov.includes(areaMap[x].g));
+    if(k==='area'){gq.area='';if(i<0&&f.gov.length&&areaMap[v]&&!f.gov.includes(areaMap[v].g))f.gov.push(areaMap[v].g)}}
+   else return;
+   filterBody(live?$('#side'):$('#fb'),f,live);applyF(live);return}
+ }
  if(c('[data-ap]'))return;
  if(x=c('[data-bm]')){e.stopPropagation();const id=x.dataset.bm;S.bm.has(id)?S.bm.delete(id):S.bm.add(id);ls.set('bm',[...S.bm]);draw();return}
  if(x=c('[data-d]')){openSheet(x.dataset.d);return}
@@ -396,9 +409,27 @@ document.addEventListener('click',e=>{
  if(c('#imp')){const code=prompt('الصق الكود هنا');if(!code)return;try{const a=JSON.parse(decodeURIComponent(escape(atob(code.trim()))));if(!Array.isArray(a))throw 0;S.al=a;saveAlerts();draw();toast('اتضاف')}catch{toast('الكود غلط')}return}
  if(c('#clear')){if(confirm('تمسح كل البيانات المحفوظة على الجهاز؟')){localStorage.clear();location.reload()}return}
  if(x=c('[data-open]'))return;
+}
+/* touch-safe taps: run actions on pointerup so chips/steppers answer on phones, and stop the
+   follow-up click from firing the same action twice */
+let _pd=null,_tapped=null,_lastTap=0;
+document.addEventListener('pointerdown',e=>{_pd={x:e.clientX,y:e.clientY,t:Date.now(),id:e.pointerId}},{passive:true});
+document.addEventListener('pointercancel',()=>{_pd=null},{passive:true});
+document.addEventListener('pointerup',e=>{
+ const p=_pd;_pd=null;if(!p||e.pointerId!==p.id)return;
+ if(Math.abs(e.clientX-p.x)>12||Math.abs(e.clientY-p.y)>12)return;
+ if(Date.now()-p.t>900)return;
+ _tapped={t:Date.now(),x:e.clientX,y:e.clientY};_lastTap=Date.now();
+ try{handleTap(e)}catch(err){console.error(err)}
+},{passive:true});
+document.addEventListener('click',e=>{
+ if(_tapped&&Date.now()-_tapped.t<900&&Math.abs(e.clientX-_tapped.x)<14&&Math.abs(e.clientY-_tapped.y)<14){_tapped=null;e.preventDefault();return}
+ _tapped=null;
+ if(e.detail===0)try{handleTap(e)}catch(err){console.error(err)}
 });
 document.addEventListener('change',e=>{
  const t=e.target,live=!!t.closest('#side'),f=live?S.f:F;
+ if(Date.now()-_lastTap<900&&(t.type==='checkbox'||t.type==='radio'))return;
  if(t.id==='sort'){S.sort=t.value;draw()}
  else if(t.dataset.k){const a=f[t.dataset.k];t.checked?a.push(t.value):a.splice(a.indexOf(t.value),1);if(t.dataset.k==='gov')f.area=f.area.filter(x=>!areaMap[x]||!f.gov.length||f.gov.includes(areaMap[x].g));if(t.dataset.k==='area'&&t.checked&&f.gov.length&&areaMap[t.value]&&!f.gov.includes(areaMap[t.value].g))f.gov.push(areaMap[t.value].g);if(t.dataset.k==='area'){gq.area=''}filterBody(live?$('#side'):$('#fb'),f,live);applyF(live)}
  else if(t.dataset.all){if(t.dataset.all!=='__c'){f[t.dataset.all]=[];if(t.dataset.all==='gov')f.area=[]}filterBody(live?$('#side'):$('#fb'),f,live);applyF(live)}
