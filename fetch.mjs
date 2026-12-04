@@ -196,7 +196,7 @@ sources.serpapi = async (state) => {
 };
 
 // Public Telegram channels via the t.me/s/<channel> web preview (no login, no API key).
-const TG_CHANNELS = [['Freejobs5', 'هنوظفك'], ['QenaLuxorJobs', 'وظائف صعيد مصر'], ['jobsforegyptian', 'وظايف يوميا'], ['egyincs', 'EgyINCS'], ['ACCBBABNG', 'وظائف مالية ومحاسبية'], ['wazaef_masr', 'وظائف مصر']];
+const TG_CHANNELS = [['Freejobs5', 'هنوظفك'], ['QenaLuxorJobs', 'وظائف صعيد مصر'], ['jobsforegyptian', 'وظايف يوميا'], ['egyincs', 'EgyINCS'], ['ACCBBABNG', 'وظائف مالية ومحاسبية'], ['wazaef_masr', 'وظائف مصر'], ['ForasnaVacancies', 'وظائف فرصنا'], ['wazaayfegy', 'وظائف.كوم'], ['shaghlana_masr_eg', 'شغلانة'], ['serascv_eg', 'سيراس'], ['egyworks', 'إيجينكس'], ['job_offer1', 'Job offers'], ['JobsInEG', 'فرص شغل'], ['Engineering_Jobs19', 'وظائف هندسية'], ['waza2ef', 'وظائف طنطا'], ['hrbanha', 'وظائف بنها'], ['egyterns', 'إيجينكس تدريب']];
 sources.telegram = async () => {
   const cfg = readJSON('custom.json', {}); const chans = [...TG_CHANNELS, ...(cfg.telegram || []).map(c => [c, c])];
   const out = []; const errs = [];
@@ -283,6 +283,72 @@ sources.jobsarab = async () => {
   return jsonldSource('وظائف العرب', urls, 12);
 };
 
+// ---------- more fixed sources (v2) ----------
+// Egyptian job blogs with public RSS. Digest posts (many jobs in one post) are skipped.
+const RSS_SITES = [
+  ['wzaeif', 'وظائف دوت كوم', 'https://www.wzaeif.com/feeds/posts/default?alt=rss&max-results=40'],
+  ['shoghlanah', 'شغلانة', 'https://www.shoghlanah.com/feeds/posts/default?alt=rss&max-results=40'],
+  ['egyptyjobs', 'إيجيبتي جوبز', 'https://www.egyptyjobs.com/feeds/posts/default?alt=rss&max-results=40'],
+  ['egyjob', 'إيجي جوب', 'https://egyjob.net/feed'],
+  ['tawzeefy', 'توظيفي', 'https://tawzeefy.com/feed'],
+];
+const DIGEST = /الأهرام|الاهرام|أهرام|اهرام|الأخبار|الاخبار|الجمهورية|الوطن|المصري اليوم|إعلانات الوظائف|اعلانات الوظائف|وظائف اليوم|وظائف متنوعة|فرص عمل متنوعة|مناقصات/;
+for (const [key, label, url] of RSS_SITES) {
+  sources[key] = async () => {
+    const r = await get(url); const out = [];
+    for (const it of r.text.split(/<item>/).slice(1, 41)) {
+      const g = t => (it.match(new RegExp('<' + t + '[^>]*>([\\s\\S]*?)</' + t + '>')) || [])[1] || '';
+      const title = strip(g('title')); const link = strip(g('link')); if (!title || !link || title.length < 8) continue;
+      if (DIGEST.test(title) || (key !== 'egyjob' && !/وظيف|مطلوب|فرص|للتعيين|تعيين|شاغر|hiring|job|vacanc/i.test(title + ' ' + g('category')))) continue;
+      if (/السعودية|السعودي|الإمارات|الامارات|الكويت|قطر|البحرين|الرياض|جدة|دبي|أبوظبي|الدمام|سلطنة عمان/.test(title) && !/مصر|القاهرة|الجيزة|الإسكندرية|جنيه/.test(title)) continue;
+      const desc = strip(g('description') || g('content:encoded'));
+      const m = title.match(/(?:شركة|لدى|بشركة|مجموعة|مستشفى|بنك|مصنع)\s+([^|\-–:،]{2,40}?)(?:\s+(?:في|فى|ب|\||-|–)|$)/);
+      out.push(job({ title, company: m ? m[1].trim() : '', loc: title + ' ' + desc.slice(0, 300), snippet: desc, url: link, date: new Date(strip(g('pubDate')) || NOW).toISOString(), source: label }));
+    }
+    return out;
+  };
+}
+// Tanqeeb Egypt: listing page -> job URLs (ItemList) -> schema.org JobPosting on each page.
+sources.tanqeeb = async () => {
+  const urls = [];
+  for (const p of ['https://egypt.tanqeeb.com/s/jobs/jobs-in-egypt', 'https://egypt.tanqeeb.com/s/jobs/jobs-in-egypt?page=2']) {
+    try { const r = await get(p); for (const m of r.text.matchAll(/"url":"(https:\\?\/\\?\/egypt\.tanqeeb\.com[^"]+?\.html)"/g)) { const u = m[1].replace(/\\\//g, '/'); if (!urls.some(x => x.url === u)) urls.push({ url: u }); } } catch {}
+  }
+  if (!urls.length) throw new Error('no urls');
+  return jsonldSource('تنقيب', urls, 25);
+};
+// Company career boards that publish a public JSON API (no login). Only Egypt locations are kept.
+const BOARDS = [
+  ['ashby', 'thndr', 'Thndr'], ['greenhouse', 'jumia', 'Jumia'], ['workable', 'robusta', 'Robusta'],
+];
+const EG = /egypt|cairo|giza|alexandria|mansoura|مصر|القاهرة|الجيزة|الإسكندرية/i;
+sources.boards = async () => {
+  const out = []; const errs = [];
+  for (const [kind, slug, name] of BOARDS) {
+    try {
+      if (kind === 'ashby') {
+        const d = JSON.parse((await get('https://api.ashbyhq.com/posting-api/job-board/' + slug, { robots: false })).text);
+        for (const j of d.jobs || []) { const loc = [j.location, ...(j.secondaryLocations || []).map(x => x.location)].join(' '); if (!EG.test(loc)) continue; out.push(job({ title: j.title, company: name, loc: loc + ' ' + j.title, snippet: j.department || '', url: j.jobUrl, date: new Date(j.publishedAt || NOW).toISOString(), source: name + ' (وظائف الشركة)' })); }
+      } else if (kind === 'greenhouse') {
+        const d = JSON.parse((await get('https://boards-api.greenhouse.io/v1/boards/' + slug + '/jobs', { robots: false })).text);
+        for (const j of d.jobs || []) { const loc = (j.location || {}).name || ''; if (!EG.test(loc)) continue; out.push(job({ title: j.title, company: name, loc: loc + ' ' + j.title, snippet: '', url: j.absolute_url, date: new Date(j.updated_at || NOW).toISOString(), source: name + ' (وظائف الشركة)' })); }
+      } else if (kind === 'workable') {
+        const d = JSON.parse((await get('https://apply.workable.com/api/v1/widget/accounts/' + slug, { robots: false })).text);
+        for (const j of d.jobs || []) { const loc = [j.city, j.state, j.country].filter(Boolean).join(' '); if (!EG.test(loc)) continue; out.push(job({ title: j.title, company: name, loc: loc + ' ' + j.title, snippet: strip(j.description || ''), url: j.url || j.shortlink, date: new Date(j.published_on || j.created_at || NOW).toISOString(), source: name + ' (وظائف الشركة)' })); }
+      }
+    } catch (e) { errs.push(slug + ': ' + e.message); }
+    await sleep(500);
+  }
+  if (errs.length === BOARDS.length) throw new Error(errs.join('; '));
+  return out;
+};
+// Remotive public API: remote jobs that accept candidates from Egypt (worldwide / EMEA / Africa / Middle East / Egypt).
+sources.remotive = async () => {
+  const d = JSON.parse((await get('https://remotive.com/api/remote-jobs?limit=150', { robots: false })).text);
+  return (d.jobs || []).filter(j => /worldwide|anywhere|egypt|emea|africa|middle east|mena/i.test(j.candidate_required_location || '')).slice(0, 60)
+    .map(j => { const x = job({ title: j.title, company: j.company_name, loc: 'remote', snippet: strip(j.description || '').slice(0, 300), url: j.url, date: new Date(j.publication_date || NOW).toISOString(), source: 'Remotive (عن بعد)' }); x.ty = 'remote'; return x; });
+};
+
 // ---------- main ----------
 const shardName = d => 'data/jobs-' + d.slice(0, 7) + '.json';
 const old = []; // existing jobs from the last 2 months
@@ -317,7 +383,8 @@ for (const f of fs.readdirSync('data')) { const m = f.match(/^jobs-(\d{4}-\d\d)\
 const prevIdx = readJSON('data/index.json', null);
 if (newJobs.length || !prevIdx || NOW - new Date(prevIdx.updated) > 3600e3) {
   fs.writeFileSync('data/index.json', JSON.stringify({ updated: NOW.toISOString(), shards: months.map(m => 'jobs-' + m + '.json'), total: all.length }));
-  fs.writeFileSync('data/stats.json', JSON.stringify({ updated: NOW.toISOString(), total: all.length, new: newJobs.length, sources: report }, null, 1));
+  const stored = {}; for (const j of all) stored[j.src[0]] = (stored[j.src[0]] || 0) + 1;
+  fs.writeFileSync('data/stats.json', JSON.stringify({ updated: NOW.toISOString(), total: all.length, new: newJobs.length, sources: report, stored }, null, 1));
 }
 fs.writeFileSync('data/state.json', JSON.stringify(state));
 console.log(JSON.stringify({ total: all.length, new: newJobs.length, report }, null, 1));
