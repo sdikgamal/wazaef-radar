@@ -113,7 +113,7 @@ button,label,summary{touch-action:manipulation;-webkit-tap-highlight-color:trans
 .tib{margin:0 0 6px;padding:4px 0}.rtop{margin-top:-6px}.rtop.stk{position:sticky;top:56px;z-index:15;background:var(--bg);margin-inline:-16px;padding:4px 16px 0}.rtop.stk::after{content:'';position:absolute;inset-inline:0;top:100%;height:10px;background:linear-gradient(var(--bg),transparent);pointer-events:none}.srow{display:flex;gap:8px;align-items:center;margin-bottom:6px}.srow .fld{flex:1;margin-bottom:0}.pbtn{flex:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--in);background:var(--sf);color:var(--pt);font-size:26px;line-height:1;font-weight:600}.rtop .fld{height:42px}.rtop .fld input{font-size:15px}.rtop .tic{margin-bottom:6px}.tic{display:flex;flex-wrap:wrap;gap:5px;max-height:70px;overflow-y:auto;padding-bottom:4px}.tib .chip{min-height:32px;padding:0 10px;font-size:13px}.tia{display:flex;gap:6px;flex-wrap:wrap}
 .ar #notify,.ar #fbtn{flex:none;width:46px;min-width:46px;padding:0;border-radius:50%;position:relative}.ar{justify-content:flex-start}.bdg.fb{position:absolute;top:-4px;inset-inline-end:-4px;box-shadow:0 0 0 2px var(--bg)}
 .rbar{display:flex;align-items:center;gap:8px;margin:2px 0 8px}.rbar #fbtn,.rbar #notify{flex:none;width:44px;min-width:44px;height:44px;min-height:44px;padding:0;border-radius:50%;position:relative}.rbar select{height:44px;min-width:92px;background:var(--sf);border:1px solid var(--bd);border-radius:12px;padding:0 8px}.rbar .cnt{margin-inline-start:auto;font-size:15px;white-space:nowrap}
-</style>
+.tirow{display:flex;gap:8px;align-items:center}.tirow .gsw{flex:1}.tiplus{width:44px;height:44px;border-radius:12px;border:0;background:var(--p);color:#fff;font-size:26px;line-height:1}</style>
 </head>
 <body>
 <div id="offline" class="off" hidden>أنت غير متصل. بنعرض آخر وظائف اتحمّلت.</div>
@@ -358,7 +358,9 @@ function filterBody(el,f,live){
  const dt=[['day','آخر 24 ساعة'],['d3','آخر 3 أيام'],['week','آخر أسبوع'],['month','آخر شهر'],['all','الكل']];
  const dchips=dt.map(([v,l])=>`<label class="chip2${f.date===v?' on':''}"><input type="radio" hidden name="dt${live?'l':''}" data-dt="${v}" ${f.date===v?'checked':''}><span>${l}</span><small>(${n(C.d[v])})</small></label>`).join('');
  const ysum=(f.emin>0||f.emax<20)?n(f.emin)+'–'+n(f.emax)+' سنة':'';
- el.innerHTML=`<div class="gh">الموقع</div>
+const ae0=!!S.ae&&!live;
+ const tiTop=()=>{const sel=f.ti||[];const q0=(gq.ti||'').trim();return `<div class="gh">المسمى الوظيفي (اكتب أكتر من واحد)</div><div class="grp"><div class="gb"><div class="tirow"><label class="gsw">${ic('search')}<input class="gs" data-gs="ti" placeholder="اكتب المسمى واضغط +" value="${esc(gq.ti||'')}" enterkeyhint="done" autocomplete="off"></label><button type="button" class="tiplus" id="tiplus" aria-label="أضف مسمى">+</button></div>${chips('ti',tiItems,{all:C.tiAll,hint:sel.length?'الوظايف بتظهر لو طابقت أي مسمى من اللي اخترتهم':'اختار من الاقتراحات أو اكتب مسمى واضغط +'}).replace(/^<label class="gsw">[\s\S]*?<\/label>/,'')}${tiAdd()}</div></div>`};
+  el.innerHTML=`${ae0?tiTop():''}<div class="gh">الموقع</div>
  ${grp('country','الدولة','',`<div class="chs"><label class="chip2 on"><input type="checkbox" hidden checked disabled><span>مصر</span><small>(${n(C.govAll)})</small></label></div>`)}
  ${grp('gov','المحافظة',sum('gov'),chips('gov',govItems,{searchable:true,all:C.govAll,fixed:true}))}
  ${grp('area','المنطقة',sum('area'),chips('area',areaItems,{searchable:true,all:C.areaAll,pool:areaAll,hint:f.gov.length?'':'اختار محافظة عشان تظهر مناطقها، أو اكتب اسم المنطقة'}))}
@@ -370,7 +372,7 @@ function filterBody(el,f,live){
  ${grp('date','تاريخ النشر',f.date!=='all'?DL[f.date]:'',`<div class="chs">${dchips}</div>`)}
  ${grp('ed','المستوى التعليمي',sum('ed'),chips('ed',edItems,{all:C.edAll,hint:'الوظايف اللي مش مكتوب فيها مؤهل بتختفي لما تختار مستوى'}))}
  ${grp('gd','النوع',f.gd&&f.gd!=='all'?GD[f.gd]:'',`<div class="chs">${gchips}</div><div class="hint">الوظايف اللي مش محدد فيها النوع بتفضل ظاهرة</div>`)}
- ${grp('ti','المسمى الوظيفي (تقدر تختار كذا واحد)',sum('ti'),chips('ti',tiItems,{searchable:true,all:C.tiAll,hint:'الوظايف بتظهر لو طابقت أي مسمى من اللي اخترتهم'})+tiAdd())}
+ ${ae0?'':grp('ti','المسمى الوظيفي (تقدر تختار كذا واحد)',sum('ti'),chips('ti',tiItems,{searchable:true,all:C.tiAll,hint:'الوظايف بتظهر لو طابقت أي مسمى من اللي اخترتهم'})+tiAdd())}
  ${grp('cat','التصنيف (المهنة)',sum('cat'),chips('cat',catItems,{searchable:true,all:C.catAll}))}
  <div class="grp"><div class="gb" style="padding-top:12px"><b>استبعاد كلمات</b><input class="gs" style="margin-top:6px" id="excl" placeholder="مثال: سائق كاشير" value="${esc(f.excl)}"></div></div>`;
  el._live=live;el.scrollTop=st;
@@ -426,6 +428,7 @@ function handleTap(e){
  if(x=c('#tabs [data-v]')){S.f=S.f;go(x.dataset.v);return}
  if(c('#bell')){S.onlyNew=true;S.view='results';history.pushState(null,'','#results');S.last=Date.now();ls.set('last',S.last);const keep=S.f;S.f=emptyF();S.shown=12;S._keep=keep;draw();return}
  if(c('#dark')||c('#tdark')){const d=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=d;ls.set('theme',d);draw();return}
+ if(c('#tiplus')){const i=document.querySelector('[data-gs=ti]'),v=i&&i.value.trim();if(v){if(!F.ti.includes(v))F.ti.push(v);gq.ti='';filterBody($('#fb'),F,false);fCount();const i2=document.querySelector('[data-gs=ti]');if(i2)i2.focus()}return}
  if(c('#addti2')){const q=$('#q2');if(q){if(q.value.trim())addTi2(q);else q.focus()}return}
  if(c('#addti1')){const q=$('#q'),v=q&&q.value.trim();if(v){if(!S.f.ti.includes(v))S.f.ti.push(v);S.f.q='';draw();return}more.home=!more.home;draw();return}
  if(c('#go2')){S.f.q=$('#q').value.trim();S.sort='new';search();return}
