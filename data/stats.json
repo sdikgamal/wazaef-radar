@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T16:18:38.900Z",
- "total": 882,
- "new": 5,
+ "updated": "2026-12-04T16:23:28.832Z",
+ "total": 884,
+ "new": 7,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 314,
+   "ms": 191,
    "sample": [
     "اخصائي مشتريات",
     "مودريتور",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 387,
-   "ms": 447,
+   "ms": 461,
    "sample": [
     "Junior Graphic Designer Everlast",
     "Financial Manager",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
@@ -35,8 +35,8 @@
   },
   "telegram": {
    "ok": true,
-   "n": 257,
-   "ms": 34256,
+   "n": 206,
+   "ms": 44099,
    "sample": [
     "For a Leading Fintech Company 🚨",
     "شغال كوبي رايتر ونفسك تروّق وتشتغل من بيتك؟",
@@ -46,19 +46,19 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1150,
+   "ms": 5996,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 1,
-   "ms": 19794,
+   "ms": 19996,
    "sample": [
     "وظائف صيدلي صيدلية داخلية (Inpatient Pharmacist) حديث التخرج - المنصورة"
    ]
@@ -66,7 +66,7 @@
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 573,
+   "ms": 1040,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -76,7 +76,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 288,
+   "ms": 10391,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -86,7 +86,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 19,
-   "ms": 222,
+   "ms": 296,
    "sample": [
     "وظائف وزارة العمل توفير 11562 فرصة عمل في 116 شركة بالقطاع الخاص ووظائف لذوي الهمم برواتب مجزية وتأمينات",
     "وظائف أكاديمية في المعهد العالي للحاسب الآلي وإدارة الأعمال بدمياط فرص أعضاء هيئة التدريس والهيئة المعاونة",
@@ -96,7 +96,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 178,
+   "ms": 170,
    "sample": [
     "مساعد طباخ في فيرمونت نايل سيتي بالقاهرة",
     "موظف مكتب استقبال في سوفيتيل القاهرة داون تاون النيل",
@@ -106,7 +106,7 @@
   "tawzeefy": {
    "ok": true,
    "n": 1,
-   "ms": 1576,
+   "ms": 1241,
    "sample": [
     "وظائف شركة REGYPT العقارية 2026 في المعادي – 3 فرص للخريجين"
    ]
@@ -114,12 +114,12 @@
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27473
+   "ms": 27449
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1808,
+   "ms": 1715,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -129,7 +129,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 33,
+   "ms": 82,
    "sample": [
     "Freelance Copywriter",
     "Full-Stack Developer",
@@ -139,7 +139,7 @@
  },
  "stored": {
   "وظائف العرب": 41,
-  "Telegram: فرص شغل": 14,
+  "Telegram: فرص شغل": 16,
   "Telegram: سيراس": 48,
   "Telegram: هنوظفك": 25,
   "Telegram: وظائف بنها": 14,
