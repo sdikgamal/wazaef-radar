@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T19:18:55.721Z",
+ "updated": "2026-12-04T19:23:16.858Z",
  "total": 924,
  "new": 5,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 376,
+   "ms": 460,
    "sample": [
     "اخصائي مشتريات",
     "مودريتور",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 387,
-   "ms": 499,
+   "ms": 487,
    "sample": [
     "Junior Graphic Designer Everlast",
     "Financial Manager",
@@ -26,17 +26,17 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "telegram": {
    "ok": true,
    "n": 273,
-   "ms": 26877,
+   "ms": 26868,
    "sample": [
     "شغال كوبي رايتر ونفسك تروّق وتشتغل من بيتك؟",
     "فرص عمل عن بُعد بمرتب  25,300 جنيه شهرًيا",
@@ -46,19 +46,19 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 0,
+   "ms": 1,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1784,
+   "ms": 1712,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 1,
-   "ms": 19876,
+   "ms": 20161,
    "sample": [
     "وظائف صيدلي صيدلية داخلية (Inpatient Pharmacist) حديث التخرج - المنصورة"
    ]
@@ -66,7 +66,7 @@
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 695,
+   "ms": 582,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -76,7 +76,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 293,
+   "ms": 330,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -86,7 +86,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 20,
-   "ms": 423,
+   "ms": 333,
    "sample": [
     "عدد (15) وظيفة خالية بشركة بازوكا فرايد تشكن اند برجر في العبور بدون رسوم",
     "وظائف وزارة العمل توفير 11562 فرصة عمل في 116 شركة بالقطاع الخاص ووظائف لذوي الهمم برواتب مجزية وتأمينات",
@@ -96,7 +96,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 576,
+   "ms": 535,
    "sample": [
     "مساعد طباخ في فيرمونت نايل سيتي بالقاهرة",
     "موظف مكتب استقبال في سوفيتيل القاهرة داون تاون النيل",
@@ -106,7 +106,7 @@
   "tawzeefy": {
    "ok": true,
    "n": 1,
-   "ms": 2013,
+   "ms": 2221,
    "sample": [
     "وظائف شركة REGYPT العقارية 2026 في المعادي – 3 فرص للخريجين"
    ]
@@ -114,7 +114,7 @@
   "tanqeeb": {
    "ok": true,
    "n": 3,
-   "ms": 2521,
+   "ms": 2423,
    "sample": [
     "Potato factory worker",
     "Production Worker",
@@ -124,7 +124,7 @@
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1934,
+   "ms": 1792,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -134,7 +134,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 75,
+   "ms": 55,
    "sample": [
     "Freelance Copywriter",
     "Full-Stack Developer",
