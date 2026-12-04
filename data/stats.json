@@ -1,0 +1,53 @@
+{
+ "updated": "2026-12-04T09:45:35.772Z",
+ "total": 510,
+ "new": 510,
+ "sources": {
+  "hiremenow": {
+   "ok": true,
+   "n": 40,
+   "ms": 523,
+   "sample": [
+    "اخصائي مشتريات",
+    "مودريتور",
+    "كاشير"
+   ]
+  },
+  "wuzzuf": {
+   "ok": true,
+   "n": 387,
+   "ms": 3313,
+   "sample": [
+    "Junior Graphic Designer Everlast",
+    "Financial Manager",
+    "Investor Relations Officer Alexandria New Medical Center"
+   ]
+  },
+  "jsearch": {
+   "ok": false,
+   "error": "RAPIDAPI_KEY not set (skipped)",
+   "ms": 0
+  },
+  "serpapi": {
+   "ok": false,
+   "error": "SERPAPI_KEY not set (skipped)",
+   "ms": 0
+  },
+  "telegram": {
+   "ok": true,
+   "n": 83,
+   "ms": 15127,
+   "sample": [
+    "CONCENTRIX EGYPT IS HIRING! 🔥",
+    "هام وعاجل",
+    "تعلن معامل ميترا للتحاليل الطبية عن فرص توظيف متميزة بمحافظه القاهره ( اكتوبر و الف مسكن و"
+   ]
+  },
+  "custom": {
+   "ok": true,
+   "n": 0,
+   "ms": 0,
+   "sample": []
+  }
+ }
+}
