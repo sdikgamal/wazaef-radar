@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T10:38:18.547Z",
- "total": 564,
- "new": 8,
+ "updated": "2026-12-04T11:39:09.483Z",
+ "total": 573,
+ "new": 9,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 504,
+   "ms": 2394,
    "sample": [
     "اخصائي مشتريات",
     "مودريتور",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 387,
-   "ms": 665,
+   "ms": 1096,
    "sample": [
     "Junior Graphic Designer Everlast",
     "Financial Manager",
@@ -36,33 +36,33 @@
   "telegram": {
    "ok": true,
    "n": 102,
-   "ms": 16290,
+   "ms": 15556,
    "sample": [
-    "تعلن معامل ميترا للتحاليل الطبية عن فرص توظيف متميزة بمحافظه القاهره ( اكتوبر و الف مسكن و",
-    "مطلوب Indoor Sales Representatives",
-    "For a Leading Fintech Company 🚨"
+    "For a Leading Fintech Company 🚨",
+    "For a Leading Fintech Company 🚨",
+    "شغال كوبي رايتر ونفسك تروّق وتشتغل من بيتك؟"
    ]
   },
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 2258,
+   "ms": 2021,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 6,
-   "ms": 34906,
+   "ms": 30874,
    "sample": [
-    "وظيفة مهندس موقع – حديث التخرج",
-    "مطلوب كول سنتر فى شركة Silver Eagle",
-    "وظائف مهندس مدني موقع - الزقازيق"
+    "وظائف محاسب خزينة (Treasury Accountant)",
+    "وظائف مهندس معماري فى شركة Innovations Egypt",
+    "وظائف مهندس MEP موقع (Electrical)"
    ]
   }
  }
