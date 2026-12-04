@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T18:48:01.856Z",
- "total": 900,
- "new": 5,
+ "updated": "2026-12-04T19:09:54.582Z",
+ "total": 921,
+ "new": 26,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 514,
+   "ms": 737,
    "sample": [
     "اخصائي مشتريات",
     "مودريتور",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 387,
-   "ms": 489,
+   "ms": 571,
    "sample": [
     "Junior Graphic Designer Everlast",
     "Financial Manager",
@@ -26,39 +26,39 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "telegram": {
    "ok": true,
    "n": 273,
-   "ms": 25305,
+   "ms": 26759,
    "sample": [
-    "For a Leading Fintech Company 🚨",
     "شغال كوبي رايتر ونفسك تروّق وتشتغل من بيتك؟",
-    "فرص عمل عن بُعد بمرتب  25,300 جنيه شهرًيا"
+    "فرص عمل عن بُعد بمرتب  25,300 جنيه شهرًيا",
+    "For a Leading Fintech Company 🚨"
    ]
   },
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 0,
+   "ms": 1,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 2648,
+   "ms": 3611,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 1,
-   "ms": 19627,
+   "ms": 19990,
    "sample": [
     "وظائف صيدلي صيدلية داخلية (Inpatient Pharmacist) حديث التخرج - المنصورة"
    ]
@@ -66,7 +66,7 @@
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 724,
+   "ms": 909,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -76,7 +76,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 2389,
+   "ms": 402,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -86,7 +86,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 20,
-   "ms": 354,
+   "ms": 598,
    "sample": [
     "عدد (15) وظيفة خالية بشركة بازوكا فرايد تشكن اند برجر في العبور بدون رسوم",
     "وظائف وزارة العمل توفير 11562 فرصة عمل في 116 شركة بالقطاع الخاص ووظائف لذوي الهمم برواتب مجزية وتأمينات",
@@ -96,7 +96,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 257,
+   "ms": 1153,
    "sample": [
     "مساعد طباخ في فيرمونت نايل سيتي بالقاهرة",
     "موظف مكتب استقبال في سوفيتيل القاهرة داون تاون النيل",
@@ -106,20 +106,25 @@
   "tawzeefy": {
    "ok": true,
    "n": 1,
-   "ms": 1863,
+   "ms": 1963,
    "sample": [
     "وظائف شركة REGYPT العقارية 2026 في المعادي – 3 فرص للخريجين"
    ]
   },
   "tanqeeb": {
-   "ok": false,
-   "error": "no urls",
-   "ms": 27342
+   "ok": true,
+   "n": 20,
+   "ms": 12356,
+   "sample": [
+    "Potato factory worker",
+    "Production Worker",
+    "Paint factory worker"
+   ]
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1822,
+   "ms": 1774,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -129,7 +134,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 64,
+   "ms": 80,
    "sample": [
     "Freelance Copywriter",
     "Full-Stack Developer",
@@ -138,6 +143,8 @@
   }
  },
  "stored": {
+  "تنقيب": 20,
+  "Telegram: هنوظفك": 26,
   "Telegram: سيراس": 50,
   "Telegram: وظائف هندسية": 17,
   "Telegram: وظائف بنها": 16,
@@ -146,7 +153,6 @@
   "وظائف العرب": 42,
   "Telegram: فرص شغل": 16,
   "Telegram: شغلانة": 16,
-  "Telegram: هنوظفك": 25,
   "Telegram: وظائف.كوم": 20,
   "Telegram: وظائف صعيد مصر": 20,
   "Telegram: وظائف فرصنا": 20,
