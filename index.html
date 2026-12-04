@@ -277,7 +277,7 @@ function rbody(){
  <div class="chips" style="flex-wrap:wrap">${f.q?`<button class="chip on" data-rm="q">${esc(f.q)} ✕</button>`:''}${chipsActive(f)}</div>${list}`}
 function vResults(){
  return `<label class="fld">${ic('search')}<input id="q2" placeholder="المهنة أو الكلمة المفتاحية" value="${esc(S.f.q)}" enterkeyhint="search" autocomplete="off"></label>${tiBar()}<div id="rbody">${rbody()}</div>`}
-function tiBar(){const t=S.f.ti||[];return `<div class="chips" style="flex-wrap:wrap;margin:0 0 8px;align-items:center"><button class="chip" id="addti2" style="border-style:dashed;color:var(--pt);font-weight:600">+ أضف مسمى</button></div>`}
+function tiBar(){const t=S.f.ti||[];return `<div class="chips" style="flex-wrap:wrap;margin:0 0 8px;align-items:center"><button class="chip" id="addti2" style="border-style:dashed;color:var(--pt);font-weight:600">+ أضف مسمى</button>${(activeCount(S.f)+(S.f.q?1:0))>=2?'<button class="chip" id="reset" style="color:var(--err)">مسح كل الفلاتر</button>':''}</div>`}
 function vAlerts(){
  const D={day:'آخر 24 ساعة',d3:'آخر 3 أيام',week:'آخر أسبوع',month:'آخر شهر'};
  const fs=a=>{const f=a.f,t=[(f.ti||[]).join('، '),f.q,f.cat.map(x=>CAT[x]).join('، ')].filter(Boolean).join(' · ');const o=[f.gov.map(govName).join('، '),f.area.map(areaName).join('، '),f.type.map(x=>TYPES[x]).join('، '),f.lvl.map(x=>LVL[x]).join('، '),f.date!=='all'?D[f.date]:'',(f.ed||[]).map(x=>ED[x]).join('، '),f.gd&&f.gd!=='all'?GD[f.gd]:''].filter(Boolean).join(' · ');return [t||'كل الوظائف',o]};
@@ -457,14 +457,15 @@ function handleTap(e){
 /* touch-safe taps: run actions on pointerup so chips/steppers answer on phones, and stop the
    follow-up click from firing the same action twice */
 let _pd=null,_tapped=null,_lastTap=0;
-document.addEventListener('pointerdown',e=>{_pd={x:e.clientX,y:e.clientY,t:Date.now(),id:e.pointerId}},{passive:true});
+document.addEventListener('pointerdown',e=>{_pd={x:e.clientX,y:e.clientY,t:Date.now(),id:e.pointerId,tg:e.target}},{passive:true});
 document.addEventListener('pointercancel',()=>{_pd=null},{passive:true});
 document.addEventListener('pointerup',e=>{
  const p=_pd;_pd=null;if(!p||e.pointerId!==p.id)return;
  if(Math.abs(e.clientX-p.x)>12||Math.abs(e.clientY-p.y)>12)return;
  if(Date.now()-p.t>900)return;
  _tapped={t:Date.now(),x:e.clientX,y:e.clientY};_lastTap=Date.now();
- try{handleTap(e)}catch(err){console.error(err)}
+ let ev=e;const g=p.tg;if(g&&g!==e.target&&g.isConnected&&g.closest&&g.closest('button,a,[data-d]')&&!(e.target.closest&&e.target.closest('button,a,[data-d]')&&g.closest('button,a,[data-d]')===e.target.closest('button,a,[data-d]')))ev={target:g};
+ try{handleTap(ev)}catch(err){console.error(err)}
 },{passive:true});
 document.addEventListener('click',e=>{
  if(_tapped&&Date.now()-_tapped.t<900&&Math.abs(e.clientX-_tapped.x)<14&&Math.abs(e.clientY-_tapped.y)<14){_tapped=null;const tl=e.target&&e.target.closest?e.target.closest('label.chip2'):null;if(tl)e.preventDefault();return}
