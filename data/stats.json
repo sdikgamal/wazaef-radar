@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T11:39:09.483Z",
- "total": 573,
- "new": 9,
+ "updated": "2026-12-04T12:47:22.426Z",
+ "total": 578,
+ "new": 5,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 2394,
+   "ms": 391,
    "sample": [
     "اخصائي مشتريات",
     "مودريتور",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 387,
-   "ms": 1096,
+   "ms": 471,
    "sample": [
     "Junior Graphic Designer Everlast",
     "Financial Manager",
@@ -31,12 +31,12 @@
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "telegram": {
    "ok": true,
    "n": 102,
-   "ms": 15556,
+   "ms": 15223,
    "sample": [
     "For a Leading Fintech Company 🚨",
     "For a Leading Fintech Company 🚨",
@@ -46,23 +46,23 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 0,
+   "ms": 1,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 2021,
+   "ms": 1106,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
-   "n": 6,
-   "ms": 30874,
+   "n": 5,
+   "ms": 26416,
    "sample": [
-    "وظائف محاسب خزينة (Treasury Accountant)",
-    "وظائف مهندس معماري فى شركة Innovations Egypt",
-    "وظائف مهندس MEP موقع (Electrical)"
+    "مطلوب مندوب تسليم فى شركة رائدة في مجال الأغذية",
+    "مطلوب إداريون وسكرتارية | Admin 003",
+    "وظائف Restaurant Manager / Assistant Manager / Supervisor / Cashier / Delivery / Front Crew / Back Crew / صنايعي سكينة / محاسب / كول سنتر / فني صيانة مطاعم - الاسكندرية"
    ]
   }
  }
