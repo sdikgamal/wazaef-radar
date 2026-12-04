@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T12:47:22.426Z",
- "total": 578,
- "new": 5,
+ "updated": "2026-12-04T13:58:59.918Z",
+ "total": 837,
+ "new": 259,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 391,
+   "ms": 425,
    "sample": [
     "اخصائي مشتريات",
     "مودريتور",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 387,
-   "ms": 471,
+   "ms": 1412,
    "sample": [
     "Junior Graphic Designer Everlast",
     "Financial Manager",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
@@ -35,8 +35,8 @@
   },
   "telegram": {
    "ok": true,
-   "n": 102,
-   "ms": 15223,
+   "n": 272,
+   "ms": 26404,
    "sample": [
     "For a Leading Fintech Company 🚨",
     "For a Leading Fintech Company 🚨",
@@ -46,24 +46,129 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1106,
+   "ms": 970,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
-   "n": 5,
-   "ms": 26416,
+   "n": 6,
+   "ms": 32502,
    "sample": [
-    "مطلوب مندوب تسليم فى شركة رائدة في مجال الأغذية",
-    "مطلوب إداريون وسكرتارية | Admin 003",
-    "وظائف Restaurant Manager / Assistant Manager / Supervisor / Cashier / Delivery / Front Crew / Back Crew / صنايعي سكينة / محاسب / كول سنتر / فني صيانة مطاعم - الاسكندرية"
+    "وظائف سائق فى الإسكندرية - الاسكندرية",
+    "وظائف صيدلي صيدلية داخلية (Inpatient Pharmacist) حديث التخرج - المنصورة",
+    "وظائف صيدلي صيدلية داخلية (Inpatient Pharmacist) حديث التخرج - المنصورة"
+   ]
+  },
+  "wzaeif": {
+   "ok": true,
+   "n": 11,
+   "ms": 642,
+   "sample": [
+    "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
+    "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
+    "وظائف عيادات العبد للأسنان 2026 | مطلوب مدير تسويق في مصر الجديدة"
+   ]
+  },
+  "shoghlanah": {
+   "ok": true,
+   "n": 15,
+   "ms": 482,
+   "sample": [
+    "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
+    "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
+    "وظيفة فني إلكترونيات في جازان لدى مستوفي للأمن والسلامة 2026"
+   ]
+  },
+  "egyptyjobs": {
+   "ok": true,
+   "n": 19,
+   "ms": 363,
+   "sample": [
+    "وظائف وزارة العمل توفير 11562 فرصة عمل في 116 شركة بالقطاع الخاص ووظائف لذوي الهمم برواتب مجزية وتأمينات",
+    "وظائف أكاديمية في المعهد العالي للحاسب الآلي وإدارة الأعمال بدمياط فرص أعضاء هيئة التدريس والهيئة المعاونة",
+    "وظائف هندسية في التكييف والتبريد بمصر: فرص عمل للمهندسين عبر لجنة التوظيف"
+   ]
+  },
+  "egyjob": {
+   "ok": true,
+   "n": 10,
+   "ms": 1002,
+   "sample": [
+    "مساعد طباخ في فيرمونت نايل سيتي بالقاهرة",
+    "موظف مكتب استقبال في سوفيتيل القاهرة داون تاون النيل",
+    "أخصائي تسويق في شركة المستقبل بمدينة نصر"
+   ]
+  },
+  "tawzeefy": {
+   "ok": true,
+   "n": 1,
+   "ms": 3992,
+   "sample": [
+    "وظائف شركة REGYPT العقارية 2026 في المعادي – 3 فرص للخريجين"
+   ]
+  },
+  "tanqeeb": {
+   "ok": false,
+   "error": "no urls",
+   "ms": 28140
+  },
+  "boards": {
+   "ok": true,
+   "n": 58,
+   "ms": 1963,
+   "sample": [
+    "Senior Tech Talent Partner",
+    "Senior Revenue Accountant",
+    "Senior Information Security Specialist - GRC"
+   ]
+  },
+  "remotive": {
+   "ok": true,
+   "n": 7,
+   "ms": 79,
+   "sample": [
+    "Freelance Copywriter",
+    "Full-Stack Developer",
+    "Produktspezialist:in (German-speaking)"
    ]
   }
+ },
+ "stored": {
+  "Telegram: وظائف هندسية": 16,
+  "Telegram: وظائف.كوم": 20,
+  "Telegram: وظائف بنها": 12,
+  "Telegram: فرص شغل": 12,
+  "Telegram: وظائف طنطا": 14,
+  "Telegram: هنوظفك": 24,
+  "Telegram: وظائف صعيد مصر": 20,
+  "Telegram: وظائف فرصنا": 20,
+  "Telegram: سيراس": 20,
+  "Telegram: وظائف مصر": 19,
+  "وظائف العرب": 29,
+  "توظيفي": 1,
+  "إيجيبتي جوبز": 19,
+  "Wuzzuf": 387,
+  "Telegram: شغلانة": 15,
+  "إيجي جوب": 10,
+  "Telegram: Job offers": 15,
+  "HireMeNow": 40,
+  "Telegram: وظايف يوميا": 8,
+  "Thndr (وظائف الشركة)": 10,
+  "Telegram: إيجينكس": 13,
+  "Telegram: EgyINCS": 17,
+  "Telegram: إيجينكس تدريب": 13,
+  "Remotive (عن بعد)": 7,
+  "وظائف دوت كوم": 9,
+  "Robusta (وظائف الشركة)": 22,
+  "Telegram: وظائف مالية ومحاسبية": 19,
+  "Jumia (وظائف الشركة)": 3,
+  "بنك الوظائف": 20,
+  "شغلانة": 3
  }
 }
