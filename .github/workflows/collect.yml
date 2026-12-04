@@ -11,23 +11,27 @@ permissions:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 58
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Collect jobs
+      - name: Collect jobs (one pass every ~5 minutes for about 50 minutes)
         env:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
           RAPIDAPI_KEY: ${{ secrets.RAPIDAPI_KEY }}
           TG_TOKEN: ${{ secrets.TG_TOKEN }}
           TG_CHAT: ${{ secrets.TG_CHAT }}
           ALERT_KEYWORDS: ${{ secrets.ALERT_KEYWORDS }}
-        run: node fetch.mjs
-      - name: Commit data
         run: |
           git config user.name "wazaef-radar-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data
-          git diff --cached --quiet || (git commit -m "data: update jobs" && git pull --rebase -q && git push)
+          for i in 1 2 3 4 5 6 7 8 9 10; do
+            node fetch.mjs > /tmp/pass.log 2>&1 || echo "pass $i failed"
+            tail -n 3 /tmp/pass.log | cut -c1-200
+            git add data
+            git diff --cached --quiet || (git commit -q -m "data: update jobs" && git pull --rebase -q && git push -q) || echo "push skipped"
+            [ "$i" -lt 10 ] && sleep 190
+          done
+          true
