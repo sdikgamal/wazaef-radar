@@ -1,1 +1,2587 @@
-{"_note":"Phase 1 dataset. Governorates are the official 27. Areas cover Greater Cairo and main cities. Aliases come from common job-site spellings; verify against real job-site text. Source: list of governorates of Egypt (Wikipedia) and Wuzzuf location strings.","country":{"ar":"مصر","en":"Egypt"},"govs":[{"s":"cairo","ar":"القاهرة","en":"Cairo","al":["cairo","القاهره"],"areas":[["new-cairo","القاهرة الجديدة","New Cairo",["new cairo","tagamoa","التجمع","التجمع الخامس","fifth settlement","5th settlement","rehab","الرحاب","madinaty","مدينتي"]],["nasr-city","مدينة نصر","Nasr City",["nasr city","مدينه نصر"]],["heliopolis","مصر الجديدة","Heliopolis",["heliopolis","مصر الجديده","korba"]],["maadi","المعادي","Maadi",["maadi","المعادى","new maadi"]],["downtown","وسط البلد","Downtown",["downtown","وسط البلد","garden city","جاردن سيتي","zamalek","الزمالك"]],["shorouk","الشروق","El Shorouk",["shorouk","el shorouk","الشروق"]],["badr","بدر","Badr City",["badr","مدينة بدر"]],["new-capital","العاصمة الإدارية","New Capital",["new capital","administrative capital","العاصمة الادارية"]],["obour","العبور","Obour",["obour","el obour","العبور"]],["10th-ramadan","العاشر من رمضان","10th of Ramadan",["10th of ramadan","tenth of ramadan","العاشر من رمضان"]],["shubra","شبرا","Shubra",["shubra","شبرا"]],["abbasia","العباسية","Abbasia",["abbasia","العباسية"]],["mokattam","المقطم","Mokattam",["mokattam","المقطم"]],["helwan","حلوان","Helwan",["helwan","حلوان"]],["ain-shams","عين شمس","Ain Shams",["ain shams","عين شمس"]],["sheraton","الشيراتون","Sheraton",["sheraton","الشيراتون"]]]},{"s":"giza","ar":"الجيزة","en":"Giza","al":["giza","الجيزه"],"areas":[["6-october","6 أكتوبر","6th of October",["6th of october","6 october","6th october","october city","السادس من اكتوبر","6 اكتوبر","اكتوبر"]],["hadayek-october","حدائق أكتوبر","Hadayek October",["hadayek october","hadayek el october","حدائق اكتوبر"]],["sheikh-zayed","الشيخ زايد","Sheikh Zayed",["sheikh zayed","el sheikh zayed","الشيخ زايد"]],["dokki","الدقي","Dokki",["dokki","الدقي"]],["mohandessin","المهندسين","Mohandessin",["mohandessin","mohandseen","المهندسين"]],["agouza","العجوزة","Agouza",["agouza","العجوزة"]],["haram","الهرم","Haram",["haram","al haram","الهرم","pyramids"]],["faisal","فيصل","Faisal",["faisal","فيصل"]],["imbaba","إمبابة","Imbaba",["imbaba","امبابة"]],["smart-village","القرية الذكية","Smart Village",["smart village","القرية الذكية"]],["abu-rawash","أبو رواش","Abu Rawash",["abu rawash","ابو رواش"]]]},{"s":"qalyubia","ar":"القليوبية","en":"Qalyubia","al":["qalyubia","qalyoubia","القليوبيه"],"areas":[["banha","بنها","Banha",["banha","بنها"]],["khanka","الخانكة","Khanka",["khanka","الخانكة"]],["shubra-el-kheima","شبرا الخيمة","Shubra El Kheima",["shubra el kheima","شبرا الخيمة"]]]},{"s":"alexandria","ar":"الإسكندرية","en":"Alexandria","al":["alexandria","الاسكندرية","اسكندرية"],"areas":[["smouha","سموحة","Smouha",["smouha","سموحة"]],["borg-el-arab","برج العرب","Borg El Arab",["borg el arab","برج العرب"]],["sidi-gaber","سيدي جابر","Sidi Gaber",["sidi gaber","سيدي جابر"]],["miami","ميامي","Miami",["miami","ميامي"]],["agamy","العجمي","Agamy",["agamy","العجمي"]],["montaza","المنتزه","Montaza",["montaza","المنتزه"]]]},{"s":"dakahlia","ar":"الدقهلية","en":"Dakahlia","al":["dakahlia","الدقهليه"],"areas":[["mansoura","المنصورة","Mansoura",["mansoura","المنصورة"]],["mit-ghamr","ميت غمر","Mit Ghamr",["mit ghamr","ميت غمر"]]]},{"s":"sharqia","ar":"الشرقية","en":"Sharqia","al":["sharqia","sharkia","الشرقيه"],"areas":[["zagazig","الزقازيق","Zagazig",["zagazig","الزقازيق"]],["belbeis","بلبيس","Belbeis",["belbeis","بلبيس"]],["10th-ramadan-sh","العاشر من رمضان","10th of Ramadan",["10th of ramadan","العاشر من رمضان"]]]},{"s":"gharbia","ar":"الغربية","en":"Gharbia","al":["gharbia","الغربيه"],"areas":[["tanta","طنطا","Tanta",["tanta","طنطا"]],["mahalla","المحلة الكبرى","El Mahalla",["mahalla","المحلة"]]]},{"s":"monufia","ar":"المنوفية","en":"Monufia","al":["monufia","menofia","المنوفيه"],"areas":[["sadat-city","مدينة السادات","Sadat City",["sadat city","السادات"]],["shebin","شبين الكوم","Shebin El Kom",["shebin el kom","شبين الكوم"]]]},{"s":"beheira","ar":"البحيرة","en":"Beheira","al":["beheira","البحيره"],"areas":[["damanhour","دمنهور","Damanhour",["damanhour","دمنهور"]]]},{"s":"kafr-el-sheikh","ar":"كفر الشيخ","en":"Kafr El Sheikh","al":["kafr el sheikh","kafr elsheikh","كفر الشيخ"],"areas":[]},{"s":"damietta","ar":"دمياط","en":"Damietta","al":["damietta","دمياط"],"areas":[]},{"s":"port-said","ar":"بورسعيد","en":"Port Said","al":["port said","بورسعيد"],"areas":[]},{"s":"ismailia","ar":"الإسماعيلية","en":"Ismailia","al":["ismailia","الاسماعيلية"],"areas":[]},{"s":"suez","ar":"السويس","en":"Suez","al":["suez","السويس"],"areas":[["ain-sokhna","العين السخنة","Ain Sokhna",["ain sokhna","العين السخنة"]]]},{"s":"north-sinai","ar":"شمال سيناء","en":"North Sinai","al":["north sinai","شمال سيناء","arish"],"areas":[]},{"s":"south-sinai","ar":"جنوب سيناء","en":"South Sinai","al":["south sinai","جنوب سيناء","dahab"],"areas":[["sharm","شرم الشيخ","Sharm El Sheikh",["sharm el sheikh","شرم الشيخ"]]]},{"s":"red-sea","ar":"البحر الأحمر","en":"Red Sea","al":["red sea","البحر الاحمر","el gouna","الجونة"],"areas":[["hurghada","الغردقة","Hurghada",["hurghada","الغردقة"]]]},{"s":"faiyum","ar":"الفيوم","en":"Faiyum","al":["faiyum","fayoum","الفيوم"],"areas":[]},{"s":"beni-suef","ar":"بني سويف","en":"Beni Suef","al":["beni suef","بني سويف"],"areas":[]},{"s":"minya","ar":"المنيا","en":"Minya","al":["minya","menia","المنيا"],"areas":[]},{"s":"asyut","ar":"أسيوط","en":"Asyut","al":["asyut","assiut","اسيوط"],"areas":[]},{"s":"sohag","ar":"سوهاج","en":"Sohag","al":["sohag","سوهاج"],"areas":[]},{"s":"qena","ar":"قنا","en":"Qena","al":["qena","قنا"],"areas":[]},{"s":"luxor","ar":"الأقصر","en":"Luxor","al":["luxor","الاقصر"],"areas":[]},{"s":"aswan","ar":"أسوان","en":"Aswan","al":["aswan","اسوان"],"areas":[]},{"s":"matrouh","ar":"مطروح","en":"Matrouh","al":["matrouh","marsa matrouh","مطروح","north coast","الساحل الشمالي"],"areas":[]},{"s":"new-valley","ar":"الوادي الجديد","en":"New Valley","al":["new valley","الوادي الجديد"],"areas":[]}]}
+{
+"_note": "Phase 1 dataset. Governorates are the official 27. Areas cover Greater Cairo and main cities. Aliases come from common job-site spellings; verify against real job-site text. Source: list of governorates of Egypt (Wikipedia) and Wuzzuf location strings.",
+"country": {
+"ar": "مصر",
+"en": "Egypt"
+},
+"govs": [
+{
+"s": "cairo",
+"ar": "القاهرة",
+"en": "Cairo",
+"al": [
+"cairo",
+"القاهره"
+],
+"areas": [
+[
+"new-cairo",
+"القاهرة الجديدة",
+"New Cairo",
+[
+"new cairo",
+"tagamoa",
+"التجمع",
+"التجمع الخامس",
+"fifth settlement",
+"5th settlement",
+"rehab",
+"الرحاب",
+"madinaty",
+"مدينتي"
+]
+],
+[
+"nasr-city",
+"مدينة نصر",
+"Nasr City",
+[
+"nasr city",
+"مدينه نصر"
+]
+],
+[
+"heliopolis",
+"مصر الجديدة",
+"Heliopolis",
+[
+"heliopolis",
+"مصر الجديده",
+"korba"
+]
+],
+[
+"maadi",
+"المعادي",
+"Maadi",
+[
+"maadi",
+"المعادى",
+"new maadi"
+]
+],
+[
+"downtown",
+"وسط البلد",
+"Downtown",
+[
+"downtown",
+"وسط البلد",
+"garden city",
+"جاردن سيتي",
+"zamalek",
+"الزمالك"
+]
+],
+[
+"shorouk",
+"الشروق",
+"El Shorouk",
+[
+"shorouk",
+"el shorouk",
+"الشروق"
+]
+],
+[
+"badr",
+"بدر",
+"Badr City",
+[
+"badr",
+"مدينة بدر"
+]
+],
+[
+"new-capital",
+"العاصمة الإدارية",
+"New Capital",
+[
+"new capital",
+"administrative capital",
+"العاصمة الادارية"
+]
+],
+[
+"obour",
+"العبور",
+"Obour",
+[
+"obour",
+"el obour",
+"العبور"
+]
+],
+[
+"10th-ramadan",
+"العاشر من رمضان",
+"10th of Ramadan",
+[
+"10th of ramadan",
+"tenth of ramadan",
+"العاشر من رمضان"
+]
+],
+[
+"shubra",
+"شبرا",
+"Shubra",
+[
+"shubra",
+"شبرا"
+]
+],
+[
+"abbasia",
+"العباسية",
+"Abbasia",
+[
+"abbasia",
+"العباسية"
+]
+],
+[
+"mokattam",
+"المقطم",
+"Mokattam",
+[
+"mokattam",
+"المقطم"
+]
+],
+[
+"helwan",
+"حلوان",
+"Helwan",
+[
+"helwan",
+"حلوان"
+]
+],
+[
+"ain-shams",
+"عين شمس",
+"Ain Shams",
+[
+"ain shams",
+"عين شمس"
+]
+],
+[
+"sheraton",
+"الشيراتون",
+"Sheraton",
+[
+"sheraton",
+"الشيراتون"
+]
+],
+[
+"fifth-settlement",
+"التجمع الخامس",
+"Fifth Settlement",
+[
+"new cairo fifth"
+]
+],
+[
+"first-settlement",
+"التجمع الأول",
+"First Settlement",
+[]
+],
+[
+"third-settlement",
+"التجمع الثالث",
+"Third Settlement",
+[]
+],
+[
+"rehab-city",
+"الرحاب",
+"Rehab City",
+[
+"el rehab",
+"al rehab"
+]
+],
+[
+"madinaty",
+"مدينتي",
+"Madinaty",
+[]
+],
+[
+"zamalek",
+"الزمالك",
+"Zamalek",
+[]
+],
+[
+"garden-city",
+"جاردن سيتي",
+"Garden City",
+[]
+],
+[
+"maasara",
+"المعصرة",
+"Maasara",
+[
+"el maasara"
+]
+],
+[
+"el-marg",
+"المرج",
+"El Marg",
+[
+"marg"
+]
+],
+[
+"nozha",
+"النزهة",
+"Nozha",
+[
+"el nozha"
+]
+],
+[
+"zeitoun",
+"الزيتون",
+"Zeitoun",
+[
+"el zeitoun"
+]
+],
+[
+"hadayek-el-kobba",
+"حدائق القبة",
+"Hadayek El Kobba",
+[]
+],
+[
+"el-zahir",
+"الظاهر",
+"El Zahir",
+[]
+],
+[
+"azbakeya",
+"الأزبكية",
+"Azbakeya",
+[]
+],
+[
+"bab-el-sheria",
+"باب الشعرية",
+"Bab El Sheria",
+[]
+],
+[
+"sayeda-zeinab",
+"السيدة زينب",
+"Sayeda Zeinab",
+[]
+],
+[
+"darb-el-ahmar",
+"الدرب الأحمر",
+"Darb El Ahmar",
+[]
+],
+[
+"el-khalifa",
+"الخليفة",
+"El Khalifa",
+[]
+],
+[
+"matareya",
+"المطرية",
+"Matareya",
+[
+"el matareya"
+]
+],
+[
+"el-amiriya",
+"الأميرية",
+"El Amiriya",
+[]
+],
+[
+"el-salam",
+"السلام",
+"El Salam",
+[]
+],
+[
+"15th-of-may",
+"15 مايو",
+"15th of May",
+[
+"15 may",
+"مدينة 15 مايو"
+]
+],
+[
+"tora",
+"طره",
+"Tora",
+[]
+],
+[
+"basatin",
+"البساتين",
+"Basatin",
+[
+"el basatin"
+]
+],
+[
+"manial",
+"المنيل",
+"Manial",
+[
+"el manial"
+]
+],
+[
+"old-cairo",
+"مصر القديمة",
+"Old Cairo",
+[
+"masr el qadima"
+]
+],
+[
+"rod-el-farag",
+"روض الفرج",
+"Rod El Farag",
+[]
+],
+[
+"el-weili",
+"الوايلي",
+"El Weili",
+[]
+],
+[
+"el-sharabia",
+"الشرابية",
+"El Sharabia",
+[]
+],
+[
+"helwan-gardens",
+"حدائق حلوان",
+"Helwan Gardens",
+[]
+],
+[
+"el-tebbin",
+"التبين",
+"El Tebbin",
+[]
+],
+[
+"katameya",
+"القطامية",
+"Katameya",
+[
+"new cairo katameya"
+]
+],
+[
+"al-andalus",
+"الأندلس",
+"Al Andalus",
+[]
+],
+[
+"lotus",
+"لوتس",
+"Lotus",
+[
+"el lotus"
+]
+],
+[
+"beit-el-watan",
+"بيت الوطن",
+"Beit El Watan",
+[]
+],
+[
+"el-narges",
+"النرجس",
+"El Narges",
+[]
+],
+[
+"el-khosous",
+"الخصوص",
+"El Khosous",
+[]
+]
+]
+},
+{
+"s": "giza",
+"ar": "الجيزة",
+"en": "Giza",
+"al": [
+"giza",
+"الجيزه"
+],
+"areas": [
+[
+"6-october",
+"6 أكتوبر",
+"6th of October",
+[
+"6th of october",
+"6 october",
+"6th october",
+"october city",
+"السادس من اكتوبر",
+"6 اكتوبر",
+"اكتوبر"
+]
+],
+[
+"hadayek-october",
+"حدائق أكتوبر",
+"Hadayek October",
+[
+"hadayek october",
+"hadayek el october",
+"حدائق اكتوبر"
+]
+],
+[
+"sheikh-zayed",
+"الشيخ زايد",
+"Sheikh Zayed",
+[
+"sheikh zayed",
+"el sheikh zayed",
+"الشيخ زايد"
+]
+],
+[
+"dokki",
+"الدقي",
+"Dokki",
+[
+"dokki",
+"الدقي"
+]
+],
+[
+"mohandessin",
+"المهندسين",
+"Mohandessin",
+[
+"mohandessin",
+"mohandseen",
+"المهندسين"
+]
+],
+[
+"agouza",
+"العجوزة",
+"Agouza",
+[
+"agouza",
+"العجوزة"
+]
+],
+[
+"haram",
+"الهرم",
+"Haram",
+[
+"haram",
+"al haram",
+"الهرم",
+"pyramids"
+]
+],
+[
+"faisal",
+"فيصل",
+"Faisal",
+[
+"faisal",
+"فيصل"
+]
+],
+[
+"imbaba",
+"إمبابة",
+"Imbaba",
+[
+"imbaba",
+"امبابة"
+]
+],
+[
+"smart-village",
+"القرية الذكية",
+"Smart Village",
+[
+"smart village",
+"القرية الذكية"
+]
+],
+[
+"abu-rawash",
+"أبو رواش",
+"Abu Rawash",
+[
+"abu rawash",
+"ابو رواش"
+]
+],
+[
+"omraniya",
+"العمرانية",
+"Omraniya",
+[
+"el omraniya"
+]
+],
+[
+"bulaq-el-dakrour",
+"بولاق الدكرور",
+"Bulaq El Dakrour",
+[
+"boulaq"
+]
+],
+[
+"el-warraq",
+"الوراق",
+"El Warraq",
+[
+"warraq"
+]
+],
+[
+"ausim",
+"أوسيم",
+"Ausim",
+[]
+],
+[
+"kit-kat",
+"الكيت كات",
+"Kit Kat",
+[
+"kitkat"
+]
+],
+[
+"mit-okba",
+"ميت عقبة",
+"Mit Okba",
+[]
+],
+[
+"el-moneeb",
+"المنيب",
+"El Moneeb",
+[]
+],
+[
+"talbiya",
+"الطالبية",
+"Talbiya",
+[]
+],
+[
+"kerdasa",
+"كرداسة",
+"Kerdasa",
+[]
+],
+[
+"badrashin",
+"البدرشين",
+"Badrashin",
+[]
+],
+[
+"el-saf",
+"الصف",
+"El Saf",
+[]
+],
+[
+"el-ayat",
+"العياط",
+"El Ayat",
+[]
+],
+[
+"atfih",
+"أطفيح",
+"Atfih",
+[]
+],
+[
+"hawamdeya",
+"الحوامدية",
+"Hawamdeya",
+[]
+],
+[
+"bahariya-oasis",
+"الواحات البحرية",
+"Bahariya Oasis",
+[
+"bahariya"
+]
+],
+[
+"monshaat-el-qanater",
+"منشأة القناطر",
+"Monshaat El Qanater",
+[]
+],
+[
+"el-hosary",
+"الحصري",
+"El Hosary",
+[]
+],
+[
+"dahshur",
+"دهشور",
+"Dahshur",
+[]
+],
+[
+"saqqara",
+"سقارة",
+"Saqqara",
+[]
+],
+[
+"nahya",
+"ناهيا",
+"Nahya",
+[]
+],
+[
+"kafr-tohormos",
+"كفر طهرمس",
+"Kafr Tohormos",
+[]
+],
+[
+"el-remaya",
+"الرماية",
+"El Remaya",
+[]
+],
+[
+"mariouteya",
+"المريوطية",
+"Mariouteya",
+[]
+],
+[
+"giza-city",
+"الجيزة",
+"Giza City",
+[]
+]
+]
+},
+{
+"s": "qalyubia",
+"ar": "القليوبية",
+"en": "Qalyubia",
+"al": [
+"qalyubia",
+"qalyoubia",
+"القليوبيه"
+],
+"areas": [
+[
+"banha",
+"بنها",
+"Banha",
+[
+"banha",
+"بنها"
+]
+],
+[
+"khanka",
+"الخانكة",
+"Khanka",
+[
+"khanka",
+"الخانكة"
+]
+],
+[
+"shubra-el-kheima",
+"شبرا الخيمة",
+"Shubra El Kheima",
+[
+"shubra el kheima",
+"شبرا الخيمة"
+]
+],
+[
+"qalyub",
+"قليوب",
+"Qalyub",
+[]
+],
+[
+"qanater-el-khayreya",
+"القناطر الخيرية",
+"Qanater El Khayreya",
+[]
+],
+[
+"tukh",
+"طوخ",
+"Tukh",
+[]
+],
+[
+"kafr-shukr",
+"كفر شكر",
+"Kafr Shukr",
+[]
+],
+[
+"shibin-el-qanater",
+"شبين القناطر",
+"Shibin El Qanater",
+[]
+],
+[
+"mostorod",
+"مسطرد",
+"Mostorod",
+[]
+],
+[
+"khosous",
+"الخصوص",
+"Khosous",
+[]
+]
+]
+},
+{
+"s": "alexandria",
+"ar": "الإسكندرية",
+"en": "Alexandria",
+"al": [
+"alexandria",
+"الاسكندرية",
+"اسكندرية"
+],
+"areas": [
+[
+"smouha",
+"سموحة",
+"Smouha",
+[
+"smouha",
+"سموحة"
+]
+],
+[
+"borg-el-arab",
+"برج العرب",
+"Borg El Arab",
+[
+"borg el arab",
+"برج العرب"
+]
+],
+[
+"sidi-gaber",
+"سيدي جابر",
+"Sidi Gaber",
+[
+"sidi gaber",
+"سيدي جابر"
+]
+],
+[
+"miami",
+"ميامي",
+"Miami",
+[
+"miami",
+"ميامي"
+]
+],
+[
+"agamy",
+"العجمي",
+"Agamy",
+[
+"agamy",
+"العجمي"
+]
+],
+[
+"montaza",
+"المنتزه",
+"Montaza",
+[
+"montaza",
+"المنتزه"
+]
+],
+[
+"el-mandara",
+"المندرة",
+"El Mandara",
+[]
+],
+[
+"sidi-bishr",
+"سيدي بشر",
+"Sidi Bishr",
+[]
+],
+[
+"asafra",
+"العصافرة",
+"Asafra",
+[]
+],
+[
+"stanley",
+"ستانلي",
+"Stanley",
+[]
+],
+[
+"san-stefano",
+"سان ستيفانو",
+"San Stefano",
+[]
+],
+[
+"cleopatra",
+"كليوباترا",
+"Cleopatra",
+[]
+],
+[
+"ibrahimiya",
+"الإبراهيمية",
+"Ibrahimiya",
+[]
+],
+[
+"moharam-bek",
+"محرم بك",
+"Moharam Bek",
+[]
+],
+[
+"raml-station",
+"محطة الرمل",
+"Raml Station",
+[]
+],
+[
+"attarin",
+"العطارين",
+"Attarin",
+[]
+],
+[
+"karmouz",
+"كرموز",
+"Karmouz",
+[]
+],
+[
+"el-labban",
+"اللبان",
+"El Labban",
+[]
+],
+[
+"wardian",
+"الورديان",
+"Wardian",
+[]
+],
+[
+"el-max",
+"المكس",
+"El Max",
+[]
+],
+[
+"abu-qir",
+"أبو قير",
+"Abu Qir",
+[
+"abu kir"
+]
+],
+[
+"new-borg-el-arab",
+"برج العرب الجديدة",
+"New Borg El Arab",
+[]
+],
+[
+"shatby",
+"الشاطبي",
+"Shatby",
+[]
+],
+[
+"roushdy",
+"رشدي",
+"Roushdy",
+[]
+],
+[
+"laurent",
+"لوران",
+"Laurent",
+[]
+],
+[
+"gleem",
+"جليم",
+"Gleem",
+[]
+],
+[
+"fleming",
+"فلمنج",
+"Fleming",
+[]
+],
+[
+"el-seyouf",
+"السيوف",
+"El Seyouf",
+[]
+],
+[
+"amreya",
+"العامرية",
+"Amreya",
+[]
+],
+[
+"dekheila",
+"الدخيلة",
+"Dekheila",
+[]
+],
+[
+"abees",
+"أبيس",
+"Abees",
+[]
+]
+]
+},
+{
+"s": "dakahlia",
+"ar": "الدقهلية",
+"en": "Dakahlia",
+"al": [
+"dakahlia",
+"الدقهليه"
+],
+"areas": [
+[
+"mansoura",
+"المنصورة",
+"Mansoura",
+[
+"mansoura",
+"المنصورة"
+]
+],
+[
+"mit-ghamr",
+"ميت غمر",
+"Mit Ghamr",
+[
+"mit ghamr",
+"ميت غمر"
+]
+],
+[
+"talkha",
+"طلخا",
+"Talkha",
+[]
+],
+[
+"aga",
+"أجا",
+"Aga",
+[]
+],
+[
+"senbellawein",
+"السنبلاوين",
+"Senbellawein",
+[]
+],
+[
+"dekernes",
+"دكرنس",
+"Dekernes",
+[]
+],
+[
+"belqas",
+"بلقاس",
+"Belqas",
+[]
+],
+[
+"minyat-el-nasr",
+"منية النصر",
+"Minyat El Nasr",
+[]
+],
+[
+"sherbin",
+"شربين",
+"Sherbin",
+[]
+],
+[
+"bani-ubayd",
+"بني عبيد",
+"Bani Ubayd",
+[]
+],
+[
+"timi-el-amdid",
+"تمي الأمديد",
+"Timi El Amdid",
+[]
+],
+[
+"gamasa",
+"جمصة",
+"Gamasa",
+[]
+],
+[
+"el-manzala",
+"المنزلة",
+"El Manzala",
+[]
+],
+[
+"nabaroh",
+"نبروه",
+"Nabaroh",
+[]
+]
+]
+},
+{
+"s": "sharqia",
+"ar": "الشرقية",
+"en": "Sharqia",
+"al": [
+"sharqia",
+"sharkia",
+"الشرقيه"
+],
+"areas": [
+[
+"zagazig",
+"الزقازيق",
+"Zagazig",
+[
+"zagazig",
+"الزقازيق"
+]
+],
+[
+"belbeis",
+"بلبيس",
+"Belbeis",
+[
+"belbeis",
+"بلبيس"
+]
+],
+[
+"10th-ramadan-sh",
+"العاشر من رمضان",
+"10th of Ramadan",
+[
+"10th of ramadan",
+"العاشر من رمضان"
+]
+],
+[
+"10th-of-ramadan-city",
+"العاشر",
+"10th of Ramadan City",
+[]
+],
+[
+"abu-hammad",
+"أبو حماد",
+"Abu Hammad",
+[]
+],
+[
+"hihya",
+"ههيا",
+"Hihya",
+[]
+],
+[
+"faqous",
+"فاقوس",
+"Faqous",
+[]
+],
+[
+"minya-el-qamh",
+"منيا القمح",
+"Minya El Qamh",
+[]
+],
+[
+"abu-kabir",
+"أبو كبير",
+"Abu Kabir",
+[]
+],
+[
+"diarb-negm",
+"ديرب نجم",
+"Diarb Negm",
+[]
+],
+[
+"husseiniya",
+"الحسينية",
+"Husseiniya",
+[]
+],
+[
+"ibrahimia-sharqia",
+"الإبراهيمية",
+"Ibrahimia Sharqia",
+[]
+],
+[
+"el-qurain",
+"القرين",
+"El Qurain",
+[]
+],
+[
+"kafr-saqr",
+"كفر صقر",
+"Kafr Saqr",
+[]
+],
+[
+"mashtoul-el-souk",
+"مشتول السوق",
+"Mashtoul El Souk",
+[]
+],
+[
+"san-el-hagar",
+"صان الحجر",
+"San El Hagar",
+[]
+],
+[
+"new-salhia",
+"الصالحية الجديدة",
+"New Salhia",
+[]
+]
+]
+},
+{
+"s": "gharbia",
+"ar": "الغربية",
+"en": "Gharbia",
+"al": [
+"gharbia",
+"الغربيه"
+],
+"areas": [
+[
+"tanta",
+"طنطا",
+"Tanta",
+[
+"tanta",
+"طنطا"
+]
+],
+[
+"mahalla",
+"المحلة الكبرى",
+"El Mahalla",
+[
+"mahalla",
+"المحلة"
+]
+],
+[
+"kafr-el-zayat",
+"كفر الزيات",
+"Kafr El Zayat",
+[]
+],
+[
+"zefta",
+"زفتى",
+"Zefta",
+[]
+],
+[
+"el-santa",
+"السنطة",
+"El Santa",
+[]
+],
+[
+"basyoun",
+"بسيون",
+"Basyoun",
+[]
+],
+[
+"qutur",
+"قطور",
+"Qutur",
+[]
+],
+[
+"samannoud",
+"سمنود",
+"Samannoud",
+[]
+]
+]
+},
+{
+"s": "monufia",
+"ar": "المنوفية",
+"en": "Monufia",
+"al": [
+"monufia",
+"menofia",
+"المنوفيه"
+],
+"areas": [
+[
+"sadat-city",
+"مدينة السادات",
+"Sadat City",
+[
+"sadat city",
+"السادات"
+]
+],
+[
+"shebin",
+"شبين الكوم",
+"Shebin El Kom",
+[
+"shebin el kom",
+"شبين الكوم"
+]
+],
+[
+"menouf",
+"منوف",
+"Menouf",
+[]
+],
+[
+"ashmoun",
+"أشمون",
+"Ashmoun",
+[]
+],
+[
+"el-bagour",
+"الباجور",
+"El Bagour",
+[]
+],
+[
+"quesna",
+"قويسنا",
+"Quesna",
+[]
+],
+[
+"berket-el-sab",
+"بركة السبع",
+"Berket El Sab",
+[]
+],
+[
+"tala",
+"تلا",
+"Tala",
+[]
+],
+[
+"el-shohada",
+"الشهداء",
+"El Shohada",
+[]
+],
+[
+"sers-el-lyan",
+"سرس الليان",
+"Sers El Lyan",
+[]
+]
+]
+},
+{
+"s": "beheira",
+"ar": "البحيرة",
+"en": "Beheira",
+"al": [
+"beheira",
+"البحيره"
+],
+"areas": [
+[
+"damanhour",
+"دمنهور",
+"Damanhour",
+[
+"damanhour",
+"دمنهور"
+]
+],
+[
+"kafr-el-dawwar",
+"كفر الدوار",
+"Kafr El Dawwar",
+[]
+],
+[
+"rashid",
+"رشيد",
+"Rashid",
+[
+"rosetta"
+]
+],
+[
+"edku",
+"إدكو",
+"Edku",
+[]
+],
+[
+"abu-hummus",
+"أبو حمص",
+"Abu Hummus",
+[]
+],
+[
+"abu-el-matamir",
+"أبو المطامير",
+"Abu El Matamir",
+[]
+],
+[
+"hosh-essa",
+"حوش عيسى",
+"Hosh Essa",
+[]
+],
+[
+"delengat",
+"الدلنجات",
+"Delengat",
+[]
+],
+[
+"kom-hamada",
+"كوم حمادة",
+"Kom Hamada",
+[]
+],
+[
+"itay-el-barud",
+"إيتاي البارود",
+"Itay El Barud",
+[]
+],
+[
+"mahmoudiyah",
+"المحمودية",
+"Mahmoudiyah",
+[]
+],
+[
+"wadi-el-natrun",
+"وادي النطرون",
+"Wadi El Natrun",
+[]
+],
+[
+"nubaria",
+"النوبارية",
+"Nubaria",
+[
+"el nubaria"
+]
+],
+[
+"shubrakhit",
+"شبراخيت",
+"Shubrakhit",
+[]
+],
+[
+"rahmaniya",
+"الرحمانية",
+"Rahmaniya",
+[]
+]
+]
+},
+{
+"s": "kafr-el-sheikh",
+"ar": "كفر الشيخ",
+"en": "Kafr El Sheikh",
+"al": [
+"kafr el sheikh",
+"kafr elsheikh",
+"كفر الشيخ"
+],
+"areas": [
+[
+"kafr-el-sheikh-city",
+"كفر الشيخ",
+"Kafr El Sheikh City",
+[]
+],
+[
+"desouk",
+"دسوق",
+"Desouk",
+[]
+],
+[
+"baltim",
+"بلطيم",
+"Baltim",
+[]
+],
+[
+"bella",
+"بيلا",
+"Bella",
+[]
+],
+[
+"fuwwah",
+"فوه",
+"Fuwwah",
+[]
+],
+[
+"metoubes",
+"مطوبس",
+"Metoubes",
+[]
+],
+[
+"el-hamool",
+"الحامول",
+"El Hamool",
+[]
+],
+[
+"sidi-salem",
+"سيدي سالم",
+"Sidi Salem",
+[]
+],
+[
+"qallin",
+"قلين",
+"Qallin",
+[]
+],
+[
+"riyad",
+"الرياض",
+"Riyad",
+[]
+],
+[
+"burj-al-burullus",
+"برج البرلس",
+"Burj Al Burullus",
+[]
+]
+]
+},
+{
+"s": "damietta",
+"ar": "دمياط",
+"en": "Damietta",
+"al": [
+"damietta",
+"دمياط"
+],
+"areas": [
+[
+"new-damietta",
+"دمياط الجديدة",
+"New Damietta",
+[]
+],
+[
+"damietta-city",
+"دمياط",
+"Damietta City",
+[]
+],
+[
+"ras-el-bar",
+"رأس البر",
+"Ras El Bar",
+[]
+],
+[
+"faraskur",
+"فارسكور",
+"Faraskur",
+[]
+],
+[
+"kafr-saad",
+"كفر سعد",
+"Kafr Saad",
+[]
+],
+[
+"el-zarqa",
+"الزرقا",
+"El Zarqa",
+[]
+],
+[
+"kafr-el-batikh",
+"كفر البطيخ",
+"Kafr El Batikh",
+[]
+],
+[
+"ezbet-el-borg",
+"عزبة البرج",
+"Ezbet El Borg",
+[]
+]
+]
+},
+{
+"s": "port-said",
+"ar": "بورسعيد",
+"en": "Port Said",
+"al": [
+"port said",
+"بورسعيد"
+],
+"areas": [
+[
+"port-fouad",
+"بورفؤاد",
+"Port Fouad",
+[]
+],
+[
+"port-said-city",
+"بورسعيد",
+"Port Said City",
+[]
+],
+[
+"el-sharq-district",
+"حي الشرق",
+"El Sharq District",
+[]
+],
+[
+"el-dawahy-district",
+"حي الضواحي",
+"El Dawahy District",
+[]
+],
+[
+"el-zohour-district",
+"حي الزهور",
+"El Zohour District",
+[]
+],
+[
+"el-manakh-district",
+"حي المناخ",
+"El Manakh District",
+[]
+]
+]
+},
+{
+"s": "ismailia",
+"ar": "الإسماعيلية",
+"en": "Ismailia",
+"al": [
+"ismailia",
+"الاسماعيلية"
+],
+"areas": [
+[
+"ismailia-city",
+"الإسماعيلية",
+"Ismailia City",
+[]
+],
+[
+"qantara-east",
+"القنطرة شرق",
+"Qantara East",
+[]
+],
+[
+"qantara-west",
+"القنطرة غرب",
+"Qantara West",
+[]
+],
+[
+"tell-el-kebir",
+"التل الكبير",
+"Tell El Kebir",
+[]
+],
+[
+"fayed",
+"فايد",
+"Fayed",
+[]
+],
+[
+"el-qassasin",
+"القصاصين",
+"El Qassasin",
+[]
+],
+[
+"abu-suwir",
+"أبو صوير",
+"Abu Suwir",
+[]
+]
+]
+},
+{
+"s": "suez",
+"ar": "السويس",
+"en": "Suez",
+"al": [
+"suez",
+"السويس"
+],
+"areas": [
+[
+"ain-sokhna",
+"العين السخنة",
+"Ain Sokhna",
+[
+"ain sokhna",
+"العين السخنة"
+]
+],
+[
+"el-arbaeen",
+"الأربعين",
+"El Arbaeen",
+[]
+],
+[
+"el-ganayen",
+"الجناين",
+"El Ganayen",
+[]
+],
+[
+"attaka",
+"عتاقة",
+"Attaka",
+[]
+]
+]
+},
+{
+"s": "north-sinai",
+"ar": "شمال سيناء",
+"en": "North Sinai",
+"al": [
+"north sinai",
+"شمال سيناء",
+"arish"
+],
+"areas": [
+[
+"arish",
+"العريش",
+"Arish",
+[
+"El Arish"
+]
+],
+[
+"sheikh-zuweid",
+"الشيخ زويد",
+"Sheikh Zuweid",
+[]
+],
+[
+"rafah",
+"رفح",
+"Rafah",
+[]
+],
+[
+"bir-al-abd",
+"بئر العبد",
+"Bir al-Abd",
+[]
+],
+[
+"el-hasana",
+"الحسنة",
+"El Hasana",
+[]
+],
+[
+"nakhl",
+"نخل",
+"Nakhl",
+[]
+]
+]
+},
+{
+"s": "south-sinai",
+"ar": "جنوب سيناء",
+"en": "South Sinai",
+"al": [
+"south sinai",
+"جنوب سيناء",
+"dahab"
+],
+"areas": [
+[
+"sharm",
+"شرم الشيخ",
+"Sharm El Sheikh",
+[
+"sharm el sheikh",
+"شرم الشيخ"
+]
+],
+[
+"dahab",
+"دهب",
+"Dahab",
+[]
+],
+[
+"nuweiba",
+"نويبع",
+"Nuweiba",
+[]
+],
+[
+"taba",
+"طابا",
+"Taba",
+[]
+],
+[
+"saint-catherine",
+"سانت كاترين",
+"Saint Catherine",
+[]
+],
+[
+"ras-sedr",
+"رأس سدر",
+"Ras Sedr",
+[]
+],
+[
+"abu-rudeis",
+"أبو رديس",
+"Abu Rudeis",
+[]
+],
+[
+"el-tor",
+"الطور",
+"El Tor",
+[]
+]
+]
+},
+{
+"s": "red-sea",
+"ar": "البحر الأحمر",
+"en": "Red Sea",
+"al": [
+"red sea",
+"البحر الاحمر",
+"el gouna",
+"الجونة"
+],
+"areas": [
+[
+"hurghada",
+"الغردقة",
+"Hurghada",
+[
+"hurghada",
+"الغردقة"
+]
+],
+[
+"safaga",
+"سفاجا",
+"Safaga",
+[]
+],
+[
+"el-quseir",
+"القصير",
+"El Quseir",
+[]
+],
+[
+"marsa-alam",
+"مرسى علم",
+"Marsa Alam",
+[]
+],
+[
+"ras-gharib",
+"رأس غارب",
+"Ras Gharib",
+[]
+],
+[
+"el-gouna",
+"الجونة",
+"El Gouna",
+[
+"gouna"
+]
+],
+[
+"shalateen",
+"الشلاتين",
+"Shalateen",
+[]
+],
+[
+"sahl-hasheesh",
+"سهل حشيش",
+"Sahl Hasheesh",
+[]
+],
+[
+"makadi-bay",
+"مكادي",
+"Makadi Bay",
+[]
+]
+]
+},
+{
+"s": "faiyum",
+"ar": "الفيوم",
+"en": "Faiyum",
+"al": [
+"faiyum",
+"fayoum",
+"الفيوم"
+],
+"areas": [
+[
+"faiyum-city",
+"الفيوم",
+"Faiyum City",
+[
+"fayoum"
+]
+],
+[
+"sinnuris",
+"سنورس",
+"Sinnuris",
+[]
+],
+[
+"itsa",
+"إطسا",
+"Itsa",
+[]
+],
+[
+"tamiya",
+"طامية",
+"Tamiya",
+[]
+],
+[
+"ibsheway",
+"إبشواي",
+"Ibsheway",
+[]
+],
+[
+"yusuf-el-seddik",
+"يوسف الصديق",
+"Yusuf El Seddik",
+[]
+],
+[
+"new-faiyum",
+"الفيوم الجديدة",
+"New Faiyum",
+[]
+]
+]
+},
+{
+"s": "beni-suef",
+"ar": "بني سويف",
+"en": "Beni Suef",
+"al": [
+"beni suef",
+"بني سويف"
+],
+"areas": [
+[
+"beni-suef-city",
+"بني سويف",
+"Beni Suef City",
+[]
+],
+[
+"el-wasta",
+"الواسطى",
+"El Wasta",
+[]
+],
+[
+"nasser",
+"ناصر",
+"Nasser",
+[]
+],
+[
+"biba",
+"ببا",
+"Biba",
+[]
+],
+[
+"el-fashn",
+"الفشن",
+"El Fashn",
+[]
+],
+[
+"sumusta",
+"سمسطا",
+"Sumusta",
+[]
+],
+[
+"ihnasya",
+"إهناسيا",
+"Ihnasya",
+[]
+],
+[
+"new-beni-suef",
+"بني سويف الجديدة",
+"New Beni Suef",
+[]
+]
+]
+},
+{
+"s": "minya",
+"ar": "المنيا",
+"en": "Minya",
+"al": [
+"minya",
+"menia",
+"المنيا"
+],
+"areas": [
+[
+"minya-city",
+"المنيا",
+"Minya City",
+[]
+],
+[
+"mallawi",
+"ملوي",
+"Mallawi",
+[]
+],
+[
+"samalut",
+"سمالوط",
+"Samalut",
+[]
+],
+[
+"maghagha",
+"مغاغة",
+"Maghagha",
+[]
+],
+[
+"bani-mazar",
+"بني مزار",
+"Bani Mazar",
+[]
+],
+[
+"abu-qurqas",
+"أبو قرقاص",
+"Abu Qurqas",
+[]
+],
+[
+"matai",
+"مطاي",
+"Matai",
+[]
+],
+[
+"el-idwa",
+"العدوة",
+"El Idwa",
+[]
+],
+[
+"deir-mawas",
+"دير مواس",
+"Deir Mawas",
+[]
+],
+[
+"new-minya",
+"المنيا الجديدة",
+"New Minya",
+[]
+]
+]
+},
+{
+"s": "asyut",
+"ar": "أسيوط",
+"en": "Asyut",
+"al": [
+"asyut",
+"assiut",
+"اسيوط"
+],
+"areas": [
+[
+"asyut-city",
+"أسيوط",
+"Asyut City",
+[
+"assiut"
+]
+],
+[
+"dairut",
+"ديروط",
+"Dairut",
+[]
+],
+[
+"manfalut",
+"منفلوط",
+"Manfalut",
+[]
+],
+[
+"el-qusiya",
+"القوصية",
+"El Qusiya",
+[]
+],
+[
+"abnub",
+"أبنوب",
+"Abnub",
+[]
+],
+[
+"el-ghanayem",
+"الغنايم",
+"El Ghanayem",
+[]
+],
+[
+"abu-tig",
+"أبو تيج",
+"Abu Tig",
+[]
+],
+[
+"el-fateh",
+"الفتح",
+"El Fateh",
+[]
+],
+[
+"sodfa",
+"صدفا",
+"Sodfa",
+[]
+],
+[
+"el-badari",
+"البداري",
+"El Badari",
+[]
+],
+[
+"sahel-selim",
+"ساحل سليم",
+"Sahel Selim",
+[]
+],
+[
+"new-asyut",
+"أسيوط الجديدة",
+"New Asyut",
+[]
+]
+]
+},
+{
+"s": "sohag",
+"ar": "سوهاج",
+"en": "Sohag",
+"al": [
+"sohag",
+"سوهاج"
+],
+"areas": [
+[
+"sohag-city",
+"سوهاج",
+"Sohag City",
+[]
+],
+[
+"girga",
+"جرجا",
+"Girga",
+[]
+],
+[
+"akhmim",
+"أخميم",
+"Akhmim",
+[]
+],
+[
+"el-maragha",
+"المراغة",
+"El Maragha",
+[]
+],
+[
+"tama",
+"طما",
+"Tama",
+[]
+],
+[
+"tahta",
+"طهطا",
+"Tahta",
+[]
+],
+[
+"el-balyana",
+"البلينا",
+"El Balyana",
+[]
+],
+[
+"dar-el-salam-sohag",
+"دار السلام",
+"Dar El Salam Sohag",
+[]
+],
+[
+"juhayna",
+"جهينة",
+"Juhayna",
+[]
+],
+[
+"new-sohag",
+"سوهاج الجديدة",
+"New Sohag",
+[]
+]
+]
+},
+{
+"s": "qena",
+"ar": "قنا",
+"en": "Qena",
+"al": [
+"qena",
+"قنا"
+],
+"areas": [
+[
+"qena-city",
+"قنا",
+"Qena City",
+[]
+],
+[
+"nag-hammadi",
+"نجع حمادي",
+"Nag Hammadi",
+[]
+],
+[
+"dishna",
+"دشنا",
+"Dishna",
+[]
+],
+[
+"qus",
+"قوص",
+"Qus",
+[]
+],
+[
+"abu-tesht",
+"أبو تشت",
+"Abu Tesht",
+[]
+],
+[
+"farshut",
+"فرشوط",
+"Farshut",
+[]
+],
+[
+"naqada",
+"نقادة",
+"Naqada",
+[]
+],
+[
+"el-waqf",
+"الوقف",
+"El Waqf",
+[]
+],
+[
+"qift",
+"قفط",
+"Qift",
+[]
+],
+[
+"new-qena",
+"قنا الجديدة",
+"New Qena",
+[]
+]
+]
+},
+{
+"s": "luxor",
+"ar": "الأقصر",
+"en": "Luxor",
+"al": [
+"luxor",
+"الاقصر"
+],
+"areas": [
+[
+"luxor-city",
+"الأقصر",
+"Luxor City",
+[]
+],
+[
+"esna",
+"إسنا",
+"Esna",
+[]
+],
+[
+"armant",
+"أرمنت",
+"Armant",
+[]
+],
+[
+"el-tod",
+"الطود",
+"El Tod",
+[]
+],
+[
+"el-bayadeya",
+"البياضية",
+"El Bayadeya",
+[]
+],
+[
+"el-qurna",
+"القرنة",
+"El Qurna",
+[]
+],
+[
+"el-zeiniya",
+"الزينية",
+"El Zeiniya",
+[]
+],
+[
+"new-luxor",
+"الأقصر الجديدة",
+"New Luxor",
+[]
+]
+]
+},
+{
+"s": "aswan",
+"ar": "أسوان",
+"en": "Aswan",
+"al": [
+"aswan",
+"اسوان"
+],
+"areas": [
+[
+"aswan-city",
+"أسوان",
+"Aswan City",
+[]
+],
+[
+"kom-ombo",
+"كوم أمبو",
+"Kom Ombo",
+[]
+],
+[
+"edfu",
+"إدفو",
+"Edfu",
+[]
+],
+[
+"daraw",
+"دراو",
+"Daraw",
+[]
+],
+[
+"nasr-el-nuba",
+"نصر النوبة",
+"Nasr El Nuba",
+[]
+],
+[
+"abu-simbel",
+"أبو سمبل",
+"Abu Simbel",
+[]
+],
+[
+"kalabsha",
+"كلابشة",
+"Kalabsha",
+[]
+],
+[
+"new-aswan",
+"أسوان الجديدة",
+"New Aswan",
+[]
+]
+]
+},
+{
+"s": "matrouh",
+"ar": "مطروح",
+"en": "Matrouh",
+"al": [
+"matrouh",
+"marsa matrouh",
+"مطروح",
+"north coast",
+"الساحل الشمالي"
+],
+"areas": [
+[
+"marsa-matrouh",
+"مرسى مطروح",
+"Marsa Matrouh",
+[]
+],
+[
+"el-alamein",
+"العلمين",
+"El Alamein",
+[
+"alamein"
+]
+],
+[
+"el-hamam",
+"الحمام",
+"El Hamam",
+[]
+],
+[
+"el-dabaa",
+"الضبعة",
+"El Dabaa",
+[]
+],
+[
+"sidi-barrani",
+"سيدي براني",
+"Sidi Barrani",
+[]
+],
+[
+"salloum",
+"السلوم",
+"Salloum",
+[]
+],
+[
+"siwa",
+"سيوة",
+"Siwa",
+[]
+],
+[
+"north-coast",
+"الساحل الشمالي",
+"North Coast",
+[
+"sahel",
+"الساحل"
+]
+],
+[
+"ras-el-hekma",
+"رأس الحكمة",
+"Ras El Hekma",
+[]
+]
+]
+},
+{
+"s": "new-valley",
+"ar": "الوادي الجديد",
+"en": "New Valley",
+"al": [
+"new valley",
+"الوادي الجديد"
+],
+"areas": [
+[
+"el-kharga",
+"الخارجة",
+"El Kharga",
+[]
+],
+[
+"el-dakhla",
+"الداخلة",
+"El Dakhla",
+[]
+],
+[
+"farafra",
+"الفرافرة",
+"Farafra",
+[]
+],
+[
+"paris-oasis",
+"باريس",
+"Paris Oasis",
+[]
+],
+[
+"balat",
+"بلاط",
+"Balat",
+[]
+]
+]
+}
+]
+}
