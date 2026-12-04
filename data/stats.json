@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T15:02:15.461Z",
+ "updated": "2026-12-04T15:07:34.872Z",
  "total": 855,
  "new": 5,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 10714,
+   "ms": 10579,
    "sample": [
     "اخصائي مشتريات",
     "مودريتور",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 387,
-   "ms": 1126,
+   "ms": 866,
    "sample": [
     "Junior Graphic Designer Everlast",
     "Financial Manager",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 271,
-   "ms": 26773,
+   "ms": 25778,
    "sample": [
     "For a Leading Fintech Company 🚨",
     "For a Leading Fintech Company 🚨",
@@ -46,19 +46,19 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 2505,
+   "ms": 946,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 1,
-   "ms": 20467,
+   "ms": 20370,
    "sample": [
     "وظائف صيدلي صيدلية داخلية (Inpatient Pharmacist) حديث التخرج - المنصورة"
    ]
@@ -66,7 +66,7 @@
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 1042,
+   "ms": 1052,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -76,7 +76,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 10786,
+   "ms": 10689,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -86,7 +86,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 19,
-   "ms": 11028,
+   "ms": 10588,
    "sample": [
     "وظائف وزارة العمل توفير 11562 فرصة عمل في 116 شركة بالقطاع الخاص ووظائف لذوي الهمم برواتب مجزية وتأمينات",
     "وظائف أكاديمية في المعهد العالي للحاسب الآلي وإدارة الأعمال بدمياط فرص أعضاء هيئة التدريس والهيئة المعاونة",
@@ -96,7 +96,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 1086,
+   "ms": 1253,
    "sample": [
     "مساعد طباخ في فيرمونت نايل سيتي بالقاهرة",
     "موظف مكتب استقبال في سوفيتيل القاهرة داون تاون النيل",
@@ -106,7 +106,7 @@
   "tawzeefy": {
    "ok": true,
    "n": 1,
-   "ms": 1781,
+   "ms": 1809,
    "sample": [
     "وظائف شركة REGYPT العقارية 2026 في المعادي – 3 فرص للخريجين"
    ]
@@ -114,12 +114,12 @@
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27792
+   "ms": 27700
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1885,
+   "ms": 1881,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -129,7 +129,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 194,
+   "ms": 180,
    "sample": [
     "Freelance Copywriter",
     "Full-Stack Developer",
