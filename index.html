@@ -201,6 +201,214 @@ function fm(j,f,p){let m=0;
  if(f.date!=='all'&&p.now-(j._ts??(j._ts=+new Date(j.d)))>DAYS[f.date])m|=128;
  if((f.emin>0||f.emax<20)&&(!j.ex||j.ex[1]<f.emin||j.ex[0]>f.emax))m|=256;
  if(f.gd&&f.gd!=='all'){const g=gdOf(j);if(g&&g!==f.gd)m|=512}
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>رادار وظائف | Wazaef Radar</title>
+<meta name="description" content="وظيفتك أول ما تنزل: بندوّر لك في مواقع وقنوات التوظيف في مصر مرة واحدة">
+<meta name="theme-color" content="#0B3FA8">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+@font-face{font-family:Cairo;font-style:normal;font-weight:400 700;font-display:swap;src:url(cairo-arabic.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:Cairo;font-style:normal;font-weight:400 700;font-display:swap;src:url(cairo-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+:root{--p:#0B3FA8;--pd:#082C75;--a:#FF7A1A;--ok:#12A150;--err:#D92D20;--bg:#F6F7F9;--sf:#fff;--tx:#101828;--mu:#667085;--bd:#E4E7EC;--in:#D0D5DD;--pt:#0B3FA8;--chip:#EEF2FB}
+[data-theme=dark]{--bg:#0C111D;--sf:#161B26;--tx:#F5F5F6;--mu:#94969C;--bd:#333741;--in:#475467;--pt:#7FA6F5;--chip:#1F2A44}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0}
+body{background:var(--bg);color:var(--tx);font:16px/1.6 Cairo,"Segoe UI",Tahoma,system-ui,sans-serif;padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
+input,select,textarea{font:inherit;color:inherit}
+svg{flex:none}
+.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+#top{position:sticky;top:0;z-index:20;height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;background:var(--sf);border-bottom:1px solid var(--bd)}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:18px;color:var(--pt)}
+.tb{display:flex}
+.ib{position:relative;width:44px;height:44px;display:grid;place-items:center;border-radius:12px}
+.ib i{position:absolute;top:4px;left:4px;background:var(--err);color:#fff;font:700 11px system-ui;border-radius:9px;padding:1px 5px;font-style:normal}
+main{max-width:720px;margin:0 auto;padding:16px}
+h1{margin:0;font-size:28px;line-height:1.4;color:var(--pt)}
+.sub{margin:4px 0 12px;color:var(--mu);font-size:14px}
+.fld{height:48px;background:var(--sf);border:1px solid var(--in);border-radius:12px;display:flex;align-items:center;gap:8px;padding:0 12px;color:var(--mu);margin-bottom:12px}
+.fld input{flex:1;border:0;background:none;outline:0;height:100%;min-width:0;color:var(--tx)}
+.btn{text-decoration:none;min-height:44px;padding:0 20px;border-radius:12px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.bp{background:var(--p);color:#fff}.bo{background:var(--a);color:#fff}
+.bs{border:1px solid var(--in);background:var(--sf)}
+.big{width:100%;height:48px;font-size:17px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 8px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:36px;padding:0 14px;border-radius:18px;background:var(--sf);border:1px solid var(--bd);font-size:14px;display:inline-flex;align-items:center;gap:4px}
+.chip.on{background:var(--chip);border-color:var(--p);color:var(--pt)}
+.prof{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}.pf{min-height:44px;border-radius:12px;background:var(--sf);border:1px solid var(--bd);font-size:14px;padding:6px 10px;font-weight:600}.pf:active{background:var(--chip)}
+.sec{font-weight:700;margin:20px 0 8px}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:16px;padding:16px;margin-bottom:12px;box-shadow:0 1px 3px #1018281a;cursor:pointer}
+.r1{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.ttl{font-weight:700;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.co{color:var(--mu);font-size:14px;margin-top:2px}
+.new{background:var(--ok);color:#fff;border-radius:10px;font-size:12px;padding:1px 8px;margin-inline-start:6px;font-weight:600}
+.meta{display:flex;flex-wrap:wrap;gap:4px 14px;margin:8px 0;color:var(--mu);font-size:14px}
+.meta span{display:inline-flex;align-items:center;gap:4px}.meta .ic{width:16px;height:16px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.tag{font-size:13px;padding:0 10px;border-radius:10px;background:var(--chip);color:var(--pt);display:inline-flex;align-items:center;gap:5px;line-height:24px}
+.dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+.acts{display:flex;gap:8px}.acts .btn{flex:1}
+.bm.on{color:var(--a)}.bm.on .ic{fill:var(--a)}
+.rh{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px}
+.rh select{background:var(--sf);border:1px solid var(--bd);border-radius:10px;height:36px;padding:0 8px}
+.ar{display:flex;gap:8px;margin-bottom:8px;flex-wrap:wrap}
+.ar .btn{min-height:44px;flex:1;padding:0 8px;position:relative}
+.bdg{background:var(--a);color:#fff;border-radius:9px;font:700 11px system-ui;padding:1px 6px}
+nav#tabs{position:fixed;bottom:0;inset-inline:0;z-index:20;height:calc(60px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:var(--sf);border-top:1px solid var(--bd);display:flex}
+nav#tabs button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:12px;color:var(--mu);gap:2px}
+nav#tabs button.on{color:var(--pt);font-weight:700}
+.ov{position:fixed;inset:0;z-index:40;background:var(--bg);display:flex;flex-direction:column}
+.ovh{height:56px;display:flex;align-items:center;gap:8px;padding:0 8px;background:var(--sf);border-bottom:1px solid var(--bd);font-weight:700}
+.ovb{flex:1;overflow:auto;padding:0 0 16px}
+.gh{background:var(--bg);color:var(--mu);font-weight:700;font-size:14px;padding:12px 16px 4px}
+.grp{background:var(--sf);border-bottom:1px solid var(--bd)}
+.gt{width:100%;display:flex;justify-content:space-between;align-items:center;padding:12px 16px;min-height:48px;font-weight:600}
+.gb{padding:0 16px 8px}
+.gs{width:100%;height:44px;border:1px solid var(--in);border-radius:12px;padding:0 10px;background:var(--sf);outline:0}
+.gsw{display:flex;align-items:center;gap:8px;border:1px solid var(--in);border-radius:12px;padding:0 12px;margin:4px 0 8px;height:46px;color:var(--mu)}.gsw .gs{border:0;height:100%;padding:0;background:none;flex:1}.gsw:focus-within{border-color:var(--p)}
+.yr{display:grid;grid-template-columns:1fr 1fr;gap:12px}.yr small{color:var(--mu);display:block;margin-bottom:4px}
+.spn{display:flex;align-items:center;border:1px solid var(--in);border-radius:12px;height:48px;background:var(--sf)}.spn button{width:48px;height:100%;font-size:22px;color:var(--mu)}.spn b{flex:1;text-align:center;font-weight:500}
+.grp:not(:last-child) .gb{border-bottom:0}.gt{font-size:16px}.grp{border-bottom:1px solid var(--bd);margin:0 16px}.gh{margin:0;padding:12px 16px}.gb{padding:0 0 10px}
+.opt{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}
+.chs{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 6px}.chip2{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 14px;border:1.5px solid var(--in);border-radius:999px;background:var(--sf);color:var(--tx);font-size:14px;cursor:pointer}.chip2 small{color:var(--mu);font-size:12px}.chip2.on{background:var(--p);border-color:var(--p);color:#fff}.chip2.on small{color:#dbe4ff}.chip2.z{opacity:.5}.gtt{display:flex;flex-direction:column;align-items:flex-start;gap:2px}.sm{font-style:normal;font-weight:500;font-size:12px;color:var(--pt)}.lnk{color:var(--pt);font-weight:600;min-height:40px;padding:0 4px}.opt.z{opacity:.5}
+.hint{color:var(--mu);font-size:13px;padding:2px 0 8px}
+button,label,summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.chip2,.gt,.spn button,.card,.tg,.ib,.txt{-webkit-user-select:none;user-select:none}
+.spn button{min-width:56px}
+.opt input{width:20px;height:20px;accent-color:var(--p)}
+.opt .n{margin-inline-start:auto;color:var(--mu);font-size:14px;padding-inline:12px 8px;min-width:44px;text-align:start;font-variant-numeric:tabular-nums}
+.stp{display:flex;align-items:center;gap:12px;margin:6px 0 12px}
+.stp button{width:44px;height:44px;border:1px solid var(--in);border-radius:12px;font-size:22px;background:var(--sf)}
+.stp b{min-width:32px;text-align:center}
+.bar{display:flex;gap:12px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:var(--sf);border-top:1px solid var(--bd)}
+.bar .bp{flex:1}
+.txt{color:var(--pt);font-weight:600;padding:0 12px;min-height:44px}
+.sheetbg{position:fixed;inset:0;z-index:50;background:#0008;display:flex;align-items:flex-end;justify-content:center}
+.sheet{background:var(--sf);width:100%;max-width:640px;max-height:88vh;overflow:auto;border-radius:20px 20px 0 0;padding:20px 16px calc(20px + env(safe-area-inset-bottom))}
+.sheet p{color:var(--mu);font-size:14px;overflow-wrap:anywhere}
+.sk{height:150px;border-radius:16px;margin-bottom:12px;background:linear-gradient(90deg,var(--bd),var(--bg),var(--bd));background-size:200% 100%;animation:sh 1.2s infinite}
+@keyframes sh{to{background-position:-200% 0}}
+.empty{text-align:center;color:var(--mu);padding:40px 16px}
+.empty b{display:block;color:var(--tx);font-size:18px;margin-bottom:6px}
+.off{background:#FEF0C7;color:#7A2E0E;text-align:center;font-size:14px;padding:6px}
+.al{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.tg{position:relative;width:48px;height:28px;border-radius:14px;background:var(--in);flex:none}
+.tg i{position:absolute;top:3px;inset-inline-start:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:.15s}
+.tg.on{background:var(--ok)}.tg.on i{inset-inline-start:23px}
+.row{display:flex;justify-content:space-between;align-items:center;min-height:48px;gap:8px}
+.ptr{text-align:center;color:var(--mu);font-size:13px;height:0;overflow:hidden}
+#toast{position:fixed;bottom:80px;inset-inline:16px;z-index:60;margin:auto;max-width:400px;background:#101828;color:#fff;border-radius:12px;padding:10px 14px;text-align:center;display:none}
+.side{display:none}
+@media(min-width:900px){
+ main.wide{max-width:1100px;display:grid;grid-template-columns:320px 1fr;gap:20px;align-items:start}
+ main.wide .side{display:block;background:var(--sf);border:1px solid var(--bd);border-radius:16px;position:sticky;top:72px;max-height:calc(100vh - 90px);overflow:auto}
+ #fbtn{display:none}
+}
+.aed{padding:8px 16px;background:var(--sf);border-bottom:1px solid var(--bd);display:grid;gap:8px}.aed label,.frl{display:grid;gap:4px;font-size:13px;color:var(--mu)}.aed select,.frl select{height:44px;border:1px solid var(--in);border-radius:12px;background:var(--sf);padding:0 10px;font-size:15px;color:var(--tx)}.aed .gs{margin:0;height:44px;border:1px solid var(--in);border-radius:12px;padding:0 10px;width:100%;background:var(--sf)}
+.hist{margin-top:6px;border-top:1px solid var(--bd)}.hrow{display:grid;gap:2px;width:100%;text-align:start;padding:10px 0;border-bottom:1px solid var(--bd)}.hrow .ht{font-weight:600;font-size:14px;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<div id="offline" class="off" hidden>أنت غير متصل. بنعرض آخر وظائف اتحمّلت.</div>
+<header id="top"></header>
+<main id="app"></main>
+<nav id="tabs"></nav>
+<div id="layer"></div>
+<div id="toast"></div>
+<script>
+'use strict';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const n=x=>Number(x).toLocaleString('en-US');
+const P={search:'<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',filter:'<path d="M4 6h16M7 12h10M10 18h4"/>',bell:'<path d="M6 17V11a6 6 0 1112 0v6l2 2H4zM10 21h4"/>',bm:'<path d="M6 4h12v17l-6-4-6 4z"/>',pin:'<path d="M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/>',job:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',share:'<circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8 11l8-4M8 13l8 4"/>',ext:'<path d="M14 4h6v6M20 4l-9 9M18 14v5H5V6h5"/>',check:'<path d="M5 12l5 5 9-10"/>',close:'<path d="M6 6l12 12M18 6L6 18"/>',chev:'<path d="M6 9l6 6 6-6"/>',home:'<path d="M4 11l8-7 8 7v9H4z"/>',set:'<circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/>',moon:'<path d="M20 14A8 8 0 1110 4a7 7 0 0010 10z"/>',back:'<path d="M9 6l6 6-6 6" transform="scale(-1 1) translate(-24 0)"/><path d="M4 12h0"/>',plus:'<path d="M12 5v14M5 12h14"/>',trash:'<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/>'};
+const ic=k=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${P[k]}</svg>`;
+const LOGO=`<svg width="32" height="32" viewBox="0 0 32 32" role="img" aria-label="رادار وظائف"><rect width="32" height="32" rx="9" fill="#0B3FA8"/><rect x="7" y="13" width="15" height="11" rx="2" fill="#fff"/><path d="M12 13v-2h5v2" stroke="#fff" stroke-width="1.6" fill="none"/><path d="M19 9a6 6 0 016 6M19 5a10 10 0 0110 10" stroke="#FF7A1A" stroke-width="2" fill="none" stroke-linecap="round"/></svg>`;
+const TYPES={full:'دوام كامل',part:'دوام جزئي',contract:'عقد / مؤقت',free:'فريلانس',intern:'تدريب',remote:'عن بعد'};
+const LVL={grad:'طالب / خريج',junior:'مبتدئ',mid:'متوسط',mgr:'مدير',exec:'إدارة عليا'};
+const CAT={acc:'محاسبة ومالية',eng:'هندسة',sales:'مبيعات',admin:'سكرتارية وإدارية',it:'تكنولوجيا المعلومات',hr:'موارد بشرية',mkt:'تسويق وتصميم',cs:'خدمة عملاء',med:'طب وصيدلة',log:'مشتريات ومخازن ولوجستيات',other:'أخرى'};
+const CATS_SEARCH={acc:'محاسبه حسابات accountant',eng:'مهندس engineer',sales:'مبيعات sales',admin:'سكرتاريه admin',it:'it developer'};
+const SYN=[['محاسب','محاسبه','حسابات','accountant','accounting','accounts','financial'],['مهندس','engineer','هندسه','engineering'],['مدني','civil'],['مبيعات','sales','مندوب'],['سكرتاريه','سكرتير','سكرتيره','secretary','اداري','اداريه','administrative','admin','receptionist','استقبال'],['ميكانيكا','ميكانيكي','mechanical'],['كهرباء','كهربائي','electrical'],['معماري','عماره','architect','architecture'],['مبرمج','developer','programmer','software'],['تسويق','marketing'],['موارد','hr','human'],['مدير','manager'],['طبيب','doctor','medical'],['صيدلي','pharmacist','pharmacy']];
+const SRC={Wuzzuf:'#0B3FA8',HireMeNow:'#FF7A1A',LinkedIn:'#0A66C2','Google Jobs':'#12A150'};
+const srcColor=s=>s.startsWith('Telegram')?'#229ED9':SRC[s]||'#667085';
+const norm=(s='')=>String(s).toLowerCase().replace(/[\u064B-\u065F\u0670\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[^a-z0-9\u0600-\u06FF ]+/g,' ').replace(/\s+/g,' ').trim();
+const ls={get:(k,d)=>{try{return JSON.parse(localStorage.getItem('wr.'+k))??d}catch{return d}},set:(k,v)=>{try{localStorage.setItem('wr.'+k,JSON.stringify(v))}catch{}}};
+const emptyF=()=>({q:'',gov:[],area:[],lvl:[],type:[],cat:[],date:'all',excl:'',emin:0,emax:20,gd:'all',ed:[],ti:[]});
+const S={jobs:[],loc:null,stats:null,state:'loading',f:emptyF(),sort:'new',bm:new Set(ls.get('bm',[])),al:ls.get('al',[]),last:ls.get('last',0),onlyNew:false,shown:12,view:'home',theme:ls.get('theme',null)};
+let govMap={},areaMap={};
+/* ---------- data ---------- */
+async function load(force){
+ S.state='loading';draw();
+ try{
+  const idx=await (await fetch('data/index.json',{cache:force?'reload':'default'})).json();
+  let jobs=[];
+  for(const sh of idx.shards.slice(0,2)){jobs.push(...await (await fetch('data/'+sh)).json());if(jobs.length>=200)break}
+  S.jobs=jobs.sort((a,b)=>b.d.localeCompare(a.d));S.upd=idx.updated;S.state='ok';if(govMap.cairo)warm();
+  fetch('data/stats.json').then(r=>r.json()).then(x=>S.stats=x).catch(()=>{});
+ }catch(e){S.state=navigator.onLine?'err':'off'}
+ syncLogs();draw();notifyNew();
+}
+const hist={};
+function syncLogs(){if(S.state!=='ok'||!S.al.length)return;let ch=0;for(const a of S.al){const seed=!a.log;if(seed){a.log={};ch=1}const m=S.jobs.filter(j=>pass(j,a.f));for(const j of m)if(!(j.id in a.log)){a.log[j.id]=seed?+new Date(j.d):Date.now();ch=1}const k=Object.keys(a.log);if(k.length>150){k.sort((x,y)=>a.log[y]-a.log[x]).slice(150).forEach(x=>delete a.log[x]);ch=1}}if(ch)saveAlerts()}
+function allLog(){const byId=new Map(S.jobs.map(j=>[j.id,j]));const rows=[];for(const a of S.al)for(const [id,t] of Object.entries(a.log||{}))if(byId.has(id))rows.push([a,id,t]);rows.sort((x,y)=>y[2]-x[2]);const lim=hist._all==='all'?60:8;const h=rows.slice(0,lim).map(([a,id,t])=>{const j=byId.get(id);return `<button class="hrow" data-d="${esc(id)}" type="button"><span class="ht">${esc(j.t)}</span><span class="co">${esc(a.name)} · ${esc((j.src||[])[0]||'')} · وصل ${rel(t)}${t>S.last?' · <b style="color:var(--a)">جديدة</b>':''}</span></button>`}).join('');return (h||'<div class="co" style="padding:8px 0">لسه مفيش وظايف وصلت.</div>')+(rows.length>8?`<button type="button" class="lnk" data-hall="_all">${hist._all==='all'?'اخفاء':'عرض أكتر'}</button>`:'')}
+function histHtml(a){const byId=new Map(S.jobs.map(j=>[j.id,j]));const all=Object.entries(a.log||{}).filter(([id])=>byId.has(id)).sort((x,y)=>y[1]-x[1]);const lim=hist[a.id]==='all'?40:6;const rows=all.slice(0,lim).map(([id,t])=>{const j=byId.get(id);return `<button class="hrow" data-d="${esc(id)}" type="button"><span class="ht">${esc(j.t)}</span><span class="co">${esc((j.src||[])[0]||'')} · وصل ${rel(t)}${t>S.last?' · <b style="color:var(--a)">جديدة</b>':''}</span></button>`}).join('');return `<div class="hist">${rows||'<div class="co" style="padding:8px 0">مفيش وظايف مطابقة لسه. هتظهر هنا أول ما تنزل.</div>'}${all.length>6?`<button type="button" class="lnk" data-hall="${a.id}">${hist[a.id]==='all'?'اخفاء':'عرض أكتر ('+n(Math.min(all.length,40)-6)+')'}</button>`:''}</div>`}
+function quickAlert(f){if(!f.q&&!activeCount(f)){toast('اختار مسمى أو اكتب كلمة بحث الأول');return}const key=JSON.stringify(f);if(S.al.some(a=>JSON.stringify(a.f)===key)){toast('التنبيه ده موجود قبل كده في تبويب التنبيهات');return}newAlert(f,autoName(f));syncLogs();draw();toast('اتحفظ تنبيه «'+S.al[0].name+'». هتلاقيه في تبويب التنبيهات')}
+let _pn;function notifyNew(){if(S.state!=='ok')return;const c=newCount();if(_pn!==undefined&&c>_pn&&'Notification' in window&&Notification.permission==='granted'&&S.al.some(a=>a.on)){const t='رادار وظائف',o={body:n(c-_pn)+' وظيفة جديدة بتطابق بحثك المحفوظ',icon:'icon-192.png',tag:'new-jobs',data:'#alerts'};navigator.serviceWorker?.ready.then(r=>r.showNotification(t,o)).catch(()=>{try{new Notification(t,o)}catch{}})}_pn=c}
+let _wt;function warm(){clearTimeout(_wt);let i=0;const step=()=>{const e=Math.min(i+120,S.jobs.length);for(;i<e;i++){const j=S.jobs[i];hay(j);j._ts=+new Date(j.d)}if(i<S.jobs.length)_wt=setTimeout(step,20)};_wt=setTimeout(step,250)}
+async function loadLoc(){try{S.loc=await (await fetch('egypt-locations.json')).json();for(const g of S.loc.govs){govMap[g.s]=g;for(const a of g.areas)areaMap[a[0]]={g:g.s,ar:a[1],en:a[2]}}S.jobs.forEach(j=>{j._h=undefined});warm();draw()}catch{}}
+const govName=s=>govMap[s]?.ar||'';const areaName=s=>areaMap[s]?.ar||'';
+const jobLoc=j=>j.a?areaName(j.a)+(govMap[j.g]?' ، '+govName(j.g):''):govName(j.g);
+/* ---------- filtering ---------- */
+const _tc=new Map();function terms(q){let r=_tc.get(q);if(r)return r;r=terms0(q);if(_tc.size>50)_tc.clear();_tc.set(q,r);return r}
+function terms0(q){return norm(q).split(' ').filter(Boolean).map(t=>{const g=SYN.find(x=>x.some(w=>norm(w)===t));return g?g.map(norm):[t]})}
+function hay(j){return j._h??(j._h=norm(j.t+' '+j.c+' '+j.s+' '+(CAT[j.cat]||'')+' '+(CATS_SEARCH[j.cat]||'')+' '+jobLoc(j)))}
+const ED={none:'بدون مؤهل',mid:'مؤهل متوسط',above:'فوق المتوسط',bach:'بكالوريوس / ليسانس',master:'ماجستير',phd:'دكتوراه'};
+const GD={m:'ذكر',f:'أنثى'};
+function txt(j){return j._x??(j._x=norm(j.t+' '+(j.s||'')))}
+function gdOf(j){if(j._g!==undefined)return j._g;const x=txt(j);const fe=/للاناث|اناث|انسه|انسات|سيدات|فتيات|بنات|سكرتيره|female|\bwomen\b/.test(x),ma=/للذكور|ذكور|رجال|شباب|(^|[^e])male\b|\bmen only\b/.test(x.replace(/female/g,' '));return j._g=fe&&!ma?'f':ma&&!fe?'m':null}
+function edOf(j){if(j._e!==undefined)return j._e;const x=txt(j);let r=null;
+ if(/دكتوراه|phd|doctorate/.test(x))r='phd';else if(/ماجستير|\bmaster|\bmba\b/.test(x))r='master';
+ else if(/بكالوريوس|ليسانس|bachelor|\bbsc\b|مؤهل عالي|خريج(ي)? كليه|كليه (تجاره|هندسه|حقوق|اداب|علوم|طب|صيدله|اعلام|سياحه|حاسبات|زراعه|تربيه|الالسن)/.test(x))r='bach';
+ else if(/فوق المتوسط|معهد|دبلوم|diploma/.test(x)&&!/دبلوم (صنايع|تجاره|زراعه|فني)/.test(x))r='above';
+ else if(/مؤهل متوسط|ثانويه|دبلوم (صنايع|تجاره|زراعه|فني)/.test(x))r='mid';
+ else if(/بدون مؤهل|لا يشترط (مؤهل|شهاده)|يجيد القراءه والكتابه|محو اميه/.test(x))r='none';
+ return j._e=r}
+const TITLES=['محاسب','محاسب عام','مدير حسابات','رئيس حسابات','مراجع حسابات','محاسب تكاليف','محاسب ضرائب','مدير مالي','سكرتيرة','سكرتير تنفيذي','مساعد إداري','موظف استقبال','أخصائي موارد بشرية','مدير مكتب','مدخل بيانات','مهندس مدني','مهندس موقع','مهندس مكتب فني','مهندس ميكانيكا','مهندس كهرباء','مهندس معماري','مهندس صيانة','مهندس جودة','مهندس مشروعات','مندوب مبيعات','مدير مبيعات','مسؤول مبيعات','مدير تسويق','مصمم جرافيك','مبرمج','مطور ويب','مهندس برمجيات','دعم فني','خدمة عملاء','كول سنتر','مسؤول مشتريات','أمين مخزن','مدير لوجستيات','سائق','طبيب','صيدلي','ممرض','مدرس','مدير مشروع'];
+const _tm=new Map();
+function tiHit(j,t){let m=_tm.get(t);if(!m){m=new WeakMap();_tm.set(t,m)}let r=m.get(j);if(r===undefined){const h=hay(j);r=terms(t).every(g=>g.some(w=>h.includes(w)));m.set(j,r)}return r}
+function qMatch(j,f){const l=(f.ti||[]).slice();if(f.q)l.push(f.q);if(!l.length)return true;return l.some(t=>tiHit(j,t))}
+const DAYS={day:864e5,d3:2592e5,week:6048e5,month:2592e6};
+function pass(j,f,skip){
+ if(skip!=='q'&&(f.q||(f.ti&&f.ti.length))&&!qMatch(j,f))return false;
+ if(skip!=='excl'&&f.excl){const h=hay(j);if(norm(f.excl).split(' ').some(w=>w&&h.includes(w)))return false}
+ if(skip!=='gov'&&f.gov.length&&!f.gov.includes(j.g))return false;
+ if(skip!=='area'&&f.area.length&&!f.area.includes(j.a))return false;
+ if(skip!=='lvl'&&f.lvl.length&&!f.lvl.includes(j.lv))return false;
+ if(skip!=='type'&&f.type.length&&!f.type.includes(j.ty))return false;
+ if(skip!=='cat'&&f.cat.length&&!f.cat.includes(j.cat))return false;
+ if(skip!=='date'&&f.date!=='all'&&Date.now()-new Date(j.d)>DAYS[f.date])return false;
+ if(skip!=='exp'&&(f.emin>0||f.emax<20)){if(!j.ex||j.ex[1]<f.emin||j.ex[0]>f.emax)return false}
+ if(f.gd&&f.gd!=='all'){const g=gdOf(j);if(g&&g!==f.gd)return false}
+ if(f.ed&&f.ed.length&&!f.ed.includes(edOf(j)))return false;
+ return true;
+}
+/* fast one-pass counts: bit mask of failed filters per job */
+const B={q:1,excl:2,gov:4,area:8,lvl:16,type:32,cat:64,date:128,exp:256};
+function mkPre(f){return {t:(f.q||(f.ti&&f.ti.length))?1:null,ex:f.excl?norm(f.excl).split(' ').filter(Boolean):null,now:Date.now()}}
+function fm(j,f,p){let m=0;
+ if(p.t&&!qMatch(j,f))m|=1;if(p.ex){const h=hay(j);if(p.ex.some(w=>h.includes(w)))m|=2}
+ if(f.gov.length&&!f.gov.includes(j.g))m|=4;
+ if(f.area.length&&!f.area.includes(j.a))m|=8;
+ if(f.lvl.length&&!f.lvl.includes(j.lv))m|=16;
+ if(f.type.length&&!f.type.includes(j.ty))m|=32;
+ if(f.cat.length&&!f.cat.includes(j.cat))m|=64;
+ if(f.date!=='all'&&p.now-(j._ts??(j._ts=+new Date(j.d)))>DAYS[f.date])m|=128;
+ if((f.emin>0||f.emax<20)&&(!j.ex||j.ex[1]<f.emin||j.ex[0]>f.emax))m|=256;
+ if(f.gd&&f.gd!=='all'){const g=gdOf(j);if(g&&g!==f.gd)m|=512}
  if(f.ed&&f.ed.length&&!f.ed.includes(edOf(j)))m|=1024;
  return m}
 function facets(f){const p=mkPre(f),C={gov:{},area:{},lvl:{},type:{},cat:{},d:{all:0,month:0,week:0,d3:0,day:0},total:0,govAll:0,areaAll:0,lvlAll:0,typeAll:0,catAll:0,gd:{m:0,f:0,all:0},ed:{},edAll:0,ti:{}};
@@ -249,9 +457,9 @@ function vHome(){
  return `<h1>وظيفتك أول ما تنزل</h1><p class="sub">بندوّر لك في كل مواقع التوظيف في مصر مرة واحدة</p>
  <label class="fld">${ic('search')}<input id="q" placeholder="المهنة أو الكلمة المفتاحية" value="${esc(f.q)}" enterkeyhint="search"></label>
  <label class="fld">${ic('pin')}<input id="loc" placeholder="المحافظة / المنطقة" value="${esc(S.locText||'')}" enterkeyhint="search"></label>
- <button class="btn bo big" id="go">ابحث</button>
+ <div class="acts"><button class="btn bo big" id="go" style="flex:2">ابحث</button><button class="btn bs big" id="notify1" style="flex:1">${ic('bell')} نبّهني</button></div>
  <div class="chips"><button class="chip" data-chip="@day">وظائف اليوم</button><button class="chip" data-chip="@remote">عن بعد</button></div>
- <div class="sec">اختار مسمى وظيفي أو أكتر</div><div class="chips" style="flex-wrap:wrap">${TITLES.slice(0,14).concat(f.ti.filter(t=>!TITLES.slice(0,14).includes(t))).map(t=>`<button class="chip${f.ti.includes(t)?' on':''}" data-hti="${esc(t)}" aria-pressed="${f.ti.includes(t)}">${esc(t)}</button>`).join('')}</div>${f.ti.length?`<button class="btn bo big" id="go2" style="margin-top:10px">ابحث في ${n(f.ti.length)} مسمى</button>`:''}
+ <div class="sec">اختار مسمى وظيفي أو أكتر</div><div class="chips" style="flex-wrap:wrap">${(more.home?TITLES:TITLES.slice(0,14)).concat(f.ti.filter(t=>!(more.home?TITLES:TITLES.slice(0,14)).includes(t))).map(t=>`<button class="chip${f.ti.includes(t)?' on':''}" data-hti="${esc(t)}" aria-pressed="${f.ti.includes(t)}">${esc(t)}</button>`).join('')}<button class="chip" id="addti1" style="border-style:dashed;color:var(--pt);font-weight:600">${more.home?'اخفاء':'+ أضف مسمى'}</button></div><div class="hint" style="margin-top:4px">اكتب أي مسمى في خانة البحث واضغط «+ أضف مسمى» عشان تضيفه للقايمة</div>${f.ti.length?`<button class="btn bo big" id="go2" style="margin-top:10px">ابحث في ${n(f.ti.length)} مسمى</button>`:''}
  <div class="sec">اختار مهنتك</div><div class="prof">${Object.entries(CAT).filter(([k])=>k!=='other').map(([k,l])=>`<button class="pf" data-cat="${k}">${l}</button>`).join('')}</div>
  <div class="sec" style="font-size:14px;color:var(--mu)">هندسة بالتخصص</div><div class="chips">${['مهندس مدني','مهندس ميكانيكا','مهندس كهرباء','مهندس معماري','مهندس موقع'].map(x=>`<button class="chip" data-chip="${x}">${x}</button>`).join('')}</div>
  <div class="sec">وظائف جديدة اليوم</div>${stateBox()||(today.length?today.map(card).join('')+`<button class="btn bs big" id="all">عرض كل الوظائف (${n(S.jobs.length)})</button>`:'<div class="empty"><b>مفيش وظايف جديدة النهارده لسه</b>هنبلغك أول ما تنزل وظيفة</div>')}`}
@@ -269,7 +477,8 @@ function rbody(){
  <div class="ar"><button class="btn bs" id="fbtn">${ic('filter')} فلتر ${ac?`<span class="bdg">${n(ac)}</span>`:''}</button><button class="btn bs" id="notify">${ic('bell')} نبّهني</button></div>
  <div class="chips" style="flex-wrap:wrap">${f.q?`<button class="chip on" data-rm="q">${esc(f.q)} ✕</button>`:''}${chipsActive(f)}</div>${list}`}
 function vResults(){
- return `<label class="fld">${ic('search')}<input id="q2" placeholder="المهنة أو الكلمة المفتاحية" value="${esc(S.f.q)}" enterkeyhint="search" autocomplete="off"></label><div id="rbody">${rbody()}</div>`}
+ return `<label class="fld">${ic('search')}<input id="q2" placeholder="المهنة أو الكلمة المفتاحية" value="${esc(S.f.q)}" enterkeyhint="search" autocomplete="off"></label>${tiBar()}<div id="rbody">${rbody()}</div>`}
+function tiBar(){const t=S.f.ti||[];return `<div class="chips" style="flex-wrap:wrap;margin:0 0 8px;align-items:center"><button class="chip" id="addti2" style="border-style:dashed;color:var(--pt);font-weight:600">+ أضف مسمى</button></div>`}
 function vAlerts(){
  const D={day:'آخر 24 ساعة',d3:'آخر 3 أيام',week:'آخر أسبوع',month:'آخر شهر'};
  const fs=a=>{const f=a.f,t=[(f.ti||[]).join('، '),f.q,f.cat.map(x=>CAT[x]).join('، ')].filter(Boolean).join(' · ');const o=[f.gov.map(govName).join('، '),f.area.map(areaName).join('، '),f.type.map(x=>TYPES[x]).join('، '),f.lvl.map(x=>LVL[x]).join('، '),f.date!=='all'?D[f.date]:'',(f.ed||[]).map(x=>ED[x]).join('، '),f.gd&&f.gd!=='all'?GD[f.gd]:''].filter(Boolean).join(' · ');return [t||'كل الوظائف',o]};
@@ -278,10 +487,12 @@ function vAlerts(){
  <div style="margin:6px 0 2px;font-weight:600;overflow-wrap:anywhere">${esc(t)}</div>${o?`<div class="co">${esc(o)}</div>`:''}
  <div class="co" style="margin:4px 0 8px">${n(all)} وظيفة مطابقة${nw?` · <b style="color:var(--a)">${n(nw)} جديدة</b>`:''}</div>
  <label class="frl">التكرار<select data-fr="${a.id}" aria-label="التكرار">${[['now','فوري'],['day','يوميًا'],['week','أسبوعيًا']].map(([v,l])=>`<option value="${v}" ${a.fr===v?'selected':''}>${l}</option>`).join('')}</select></label>
+ <button class="btn bs big" data-hist="${a.id}" style="margin-top:8px" aria-expanded="${!!hist[a.id]}">سجل التنبيه (${n(Object.keys(a.log||{}).length)})</button>${hist[a.id]?histHtml(a):''}
  <div class="acts" style="margin-top:10px"><button class="btn bs" data-run="${a.id}">عرض النتائج</button><button class="btn bs" data-edal="${a.id}">تعديل</button></div>
  <button class="btn bs big" data-del="${a.id}" style="margin-top:8px;color:var(--pt)">إزالة التنبيه</button></div>`};
  const bn='Notification' in window?Notification.permission:'unsupported';
  return `<h2 style="margin:0 0 4px">إدارة التنبيهات</h2><p class="sub" style="margin-top:0">كل تنبيه له مسميات وظيفية ومكان وفلاتر خاصة بيه. تقدر تعمل أكتر من تنبيه.</p>
+ ${S.al.length?`<div class="card" style="cursor:default"><b>سجل التنبيهات</b><div class="hist">${allLog()}</div></div>`:''}
  ${S.al.length?S.al.map(card).join(''):'<div class="empty"><b>مفيش تنبيهات لسه</b>اضغط «تنبيه جديد» واختار المسميات اللي تهمك</div>'}
  <button class="btn bp big" id="newal">${ic('plus')} تنبيه جديد</button>
  ${bn==='default'?'<button class="btn bs big" id="pushon" style="margin-top:8px">فعّل إشعارات المتصفح</button>':''}
@@ -412,6 +623,8 @@ function handleTap(e){
  if(x=c('#tabs [data-v]')){S.f=S.f;go(x.dataset.v);return}
  if(c('#bell')){S.onlyNew=true;S.view='results';history.pushState(null,'','#results');S.last=Date.now();ls.set('last',S.last);const keep=S.f;S.f=emptyF();S.shown=12;S._keep=keep;draw();return}
  if(c('#dark')||c('#tdark')){const d=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=d;ls.set('theme',d);draw();return}
+ if(c('#addti2')){const q=$('#q2'),v=q&&q.value.trim();if(v){if(!S.f.ti.includes(v))S.f.ti.push(v);S.f.q='';S.shown=12;draw();toast('اتضاف «'+v+'». اضغط «+ أضف مسمى» تاني لإضافة غيره');return}open.ti=true;more.ti=true;openFilter();setTimeout(()=>{const e=document.querySelector('#fb [data-open=ti]');if(e)e.scrollIntoView()},50);return}
+ if(c('#addti1')){const q=$('#q'),v=q&&q.value.trim();if(v){if(!S.f.ti.includes(v))S.f.ti.push(v);S.f.q='';draw();return}more.home=!more.home;draw();return}
  if(c('#go2')){S.f.q=$('#q').value.trim();S.sort='new';search();return}
  if(c('#go')){S.f.q=$('#q').value.trim();S.locText=$('#loc').value.trim();locFromText(S.locText);S.sort='new';search();return}
  if(x=c('[data-cat]')){S.f=emptyF();S.locText='';S.f.cat=[x.dataset.cat];search();return}
@@ -422,15 +635,17 @@ function handleTap(e){
  if(c('#reset')){S.f=emptyF();S.locText='';draw();return}
  if(c('#fbtn')){openFilter();return}
  if(c('#fback')){S.ae=null;$('#layer').innerHTML='';return}
- if(c('#fshow')&&S.ae){const ae=S.ae;if(!(F.ti.length||F.q||activeCount(F))){toast('اختار مسمى وظيفي أو فلتر الأول');return}const nm=($('#aname').value||'').trim()||autoName(F),fr=$('#afr').value;if(ae.id){const a=S.al.find(x=>x.id===ae.id);a.name=nm;a.f=JSON.parse(JSON.stringify(F));a.fr=fr}else{newAlert(F,nm);S.al[0].fr=fr}saveAlerts();S.ae=null;$('#layer').innerHTML='';S.last=S.last;draw();toast('اتحفظ التنبيه');return}
+ if(c('#fshow')&&S.ae){const ae=S.ae;if(!(F.ti.length||F.q||activeCount(F))){toast('اختار مسمى وظيفي أو فلتر الأول');return}const nm=($('#aname').value||'').trim()||autoName(F),fr=$('#afr').value;if(ae.id){const a=S.al.find(x=>x.id===ae.id);a.name=nm;a.f=JSON.parse(JSON.stringify(F));a.fr=fr;a.log=null}else{newAlert(F,nm);S.al[0].fr=fr}syncLogs();saveAlerts();S.ae=null;$('#layer').innerHTML='';S.last=S.last;draw();toast('اتحفظ التنبيه');return}
  if(c('#fshow')){S.f=F;$('#layer').innerHTML='';S.shown=12;draw();return}
  if(c('#freset')){F=emptyF();Object.keys(gq).forEach(k=>delete gq[k]);renderFilter();return}
  if(x=c('[data-more]')){const k=x.dataset.more;more[k]=!more[k];const root=x.closest('#fb,#side');filterBody(root,root.id==='side'?S.f:F,root.id==='side');return}
  if(x=c('[data-open]')){open[x.dataset.open]=!open[x.dataset.open];const root=x.closest('#fb,#side');filterBody(root,root.id==='side'?S.f:F,root.id==='side');return}
  if(x=c('[data-st]')){const live=!!c('#side'),f=live?S.f:F,k=x.dataset.st;const fld=k.slice(0,4),d=k.endsWith('+')?1:-1;f[fld]=Math.max(0,Math.min(20,f[fld]+d));if(f.emin>f.emax)f[fld==='emin'?'emax':'emin']=f[fld];filterBody(live?$('#side'):$('#fb'),f,live);applyF(live);return}
- if(c('#notify')){const f=S.f;if(!f.q&&!activeCount(f)){toast('اختار كلمة بحث أو فلتر الأول');return}newAlert(f,autoName(f));toast('اتحفظ البحث. هيظهر في «بحثي المحفوظ»');return}
+ if(c('#notify')||c('#notify1')){const home=!!c('#notify1');if(home){S.f.q=$('#q').value.trim();S.locText=$('#loc').value.trim();locFromText(S.locText)}quickAlert(S.f);return}
  if(c('#pushon')){Notification.requestPermission().then(r=>{toast(r==='granted'?'تمام، هيجيلك إشعار لما تفتح الموقع وتنزل وظيفة جديدة':'الإشعارات مقفولة من إعدادات المتصفح');draw()});return}
  if(c('#newal')){openAlertEditor();return}
+ if(x=c('[data-hist]')){const id=x.dataset.hist;hist[id]=hist[id]?0:1;draw();return}
+ if(x=c('[data-hall]')){const id=x.dataset.hall;hist[id]=hist[id]==='all'?(id==='_all'?0:1):'all';draw();return}
  if(x=c('[data-edal]')){openAlertEditor(x.dataset.edal);return}
  if(x=c('[data-tg]')){const a=S.al.find(a=>a.id===x.dataset.tg);a.on=!a.on;saveAlerts();draw();return}
  if(x=c('[data-del]')){S.al=S.al.filter(a=>a.id!==x.dataset.del);saveAlerts();draw();return}
@@ -490,7 +705,7 @@ const QP=new URLSearchParams(location.search);if(QP.get('theme'))document.docume
 if(location.hash==='#filter'){S.view='results';load().then(()=>loadLoc()).then(()=>openFilter())}
 addEventListener('pagehide',()=>{if(S.view!=='results'||!S.onlyNew)return});
 setInterval(()=>{if(document.visibilityState==='visible'&&navigator.onLine)load(true)},300000);
-if('serviceWorker' in navigator){const had=!!navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!window._rl){window._rl=1;location.reload()}});addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}
+if('serviceWorker' in navigator){const had=!!navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!window._rl){window._rl=1;location.reload()}});addEventListener('load',()=>navigator.serviceWorker.register('sw.js').then(r=>{document.addEventListener('visibilitychange',()=>{if(!document.hidden)r.update().catch(()=>{})});setInterval(()=>r.update().catch(()=>{}),600000)}).catch(()=>{}))}
 </script>
 </body>
 </html>
