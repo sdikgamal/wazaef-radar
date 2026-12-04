@@ -148,7 +148,7 @@ async function load(force){
  try{
   const idx=await (await fetch('data/index.json',{cache:force?'reload':'default'})).json();
   let jobs=[];
-  for(const sh of idx.shards.slice(0,2)){jobs.push(...await (await fetch('data/'+sh)).json());if(jobs.length>=200)break}
+  for(const x of await Promise.all(idx.shards.slice(0,2).map(sh=>fetch('data/'+sh).then(r=>r.json()).catch(()=>[]))))jobs.push(...x)
   S.jobs=jobs.sort((a,b)=>b.d.localeCompare(a.d));S.upd=idx.updated;S.state='ok';if(govMap.cairo)warm();
   fetch('data/stats.json').then(r=>r.json()).then(x=>S.stats=x).catch(()=>{});
  }catch(e){S.state=navigator.onLine?'err':'off'}
@@ -305,7 +305,7 @@ function vSettings(){
  const st=S.stats;
  return `<h2 style="margin:0 0 12px">الإعدادات</h2><div class="card" style="cursor:default"><div class="row"><span>الوضع الداكن</span><button class="tg ${document.documentElement.dataset.theme==='dark'?'on':''}" id="tdark" role="switch" aria-label="الوضع الداكن"><i></i></button></div>
  <div class="row"><span>آخر تحديث للوظائف</span><span class="co">${S.upd?rel(S.upd):'-'}</span></div><div class="row"><span>عدد الوظائف</span><span class="co">${n(S.jobs.length)}</span></div></div>
- ${st?`<div class="sec">المصادر</div><div class="card" style="cursor:default">${Object.entries(st.sources).map(([k,v])=>`<div class="row"><span>${esc(k)}</span><span class="co">${v.ok?n(v.n)+' وظيفة':'متوقف مؤقتًا'}</span></div>`).join('')}</div>`:''}
+ ${st?`<div class="sec">المصادر (${n(Object.keys(st.stored||{}).length)} مصدر)</div><div class="card" style="cursor:default">${Object.entries(st.stored||{}).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div class="row"><span>${esc(k)}</span><span class="co">${n(v)} وظيفة</span></div>`).join('')||Object.entries(st.sources).map(([k,v])=>`<div class="row"><span>${esc(k)}</span><span class="co">${v.ok?n(v.n)+' وظيفة':'متوقف مؤقتًا'}</span></div>`).join('')}${Object.entries(st.sources).filter(([k,v])=>!v.ok).map(([k])=>`<div class="row"><span>${esc(k)}</span><span class="co">متوقف (محتاج مفتاح)</span></div>`).join('')}</div>`:''}
  <div class="sec">نسخ احتياطي للتنبيهات</div><div class="card" style="cursor:default"><div class="acts"><button class="btn bs" id="exp">نسخ الكود</button><button class="btn bs" id="imp">لصق كود</button></div><p class="sub">الكود بيحفظ بحثك المحفوظ عشان تنقله لجهاز تاني.</p></div>
  <button class="btn bs big" id="clear">مسح البيانات المحفوظة على الجهاز</button>`}
 function draw(){
