@@ -132,7 +132,7 @@ const SRC={Wuzzuf:'#0B3FA8',HireMeNow:'#FF7A1A',LinkedIn:'#0A66C2','Google Jobs'
 const srcColor=s=>s.startsWith('Telegram')?'#229ED9':SRC[s]||'#667085';
 const norm=(s='')=>String(s).toLowerCase().replace(/[\u064B-\u065F\u0670\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[^a-z0-9\u0600-\u06FF ]+/g,' ').replace(/\s+/g,' ').trim();
 const ls={get:(k,d)=>{try{return JSON.parse(localStorage.getItem('wr.'+k))??d}catch{return d}},set:(k,v)=>{try{localStorage.setItem('wr.'+k,JSON.stringify(v))}catch{}}};
-const emptyF=()=>({q:'',gov:[],area:[],lvl:[],type:[],cat:[],date:'all',excl:'',emin:0,emax:20});
+const emptyF=()=>({q:'',gov:[],area:[],lvl:[],type:[],cat:[],date:'all',excl:'',emin:0,emax:20,gd:'all',ed:[]});
 const S={jobs:[],loc:null,stats:null,state:'loading',f:emptyF(),sort:'new',bm:new Set(ls.get('bm',[])),al:ls.get('al',[]),last:ls.get('last',0),onlyNew:false,shown:12,view:'home',theme:ls.get('theme',null)};
 let govMap={},areaMap={};
 /* ---------- data ---------- */
@@ -156,6 +156,17 @@ const jobLoc=j=>j.a?areaName(j.a)+(govMap[j.g]?' ، '+govName(j.g):''):govName(j
 const _tc=new Map();function terms(q){let r=_tc.get(q);if(r)return r;r=terms0(q);if(_tc.size>50)_tc.clear();_tc.set(q,r);return r}
 function terms0(q){return norm(q).split(' ').filter(Boolean).map(t=>{const g=SYN.find(x=>x.some(w=>norm(w)===t));return g?g.map(norm):[t]})}
 function hay(j){return j._h??(j._h=norm(j.t+' '+j.c+' '+j.s+' '+(CAT[j.cat]||'')+' '+(CATS_SEARCH[j.cat]||'')+' '+jobLoc(j)))}
+const ED={none:'بدون مؤهل',mid:'مؤهل متوسط',above:'فوق المتوسط',bach:'بكالوريوس / ليسانس',master:'ماجستير',phd:'دكتوراه'};
+const GD={m:'ذكر',f:'أنثى'};
+function txt(j){return j._x??(j._x=norm(j.t+' '+(j.s||'')))}
+function gdOf(j){if(j._g!==undefined)return j._g;const x=txt(j);const fe=/للاناث|اناث|انسه|انسات|سيدات|فتيات|بنات|سكرتيره|female|\bwomen\b/.test(x),ma=/للذكور|ذكور|رجال|شباب|(^|[^e])male\b|\bmen only\b/.test(x.replace(/female/g,' '));return j._g=fe&&!ma?'f':ma&&!fe?'m':null}
+function edOf(j){if(j._e!==undefined)return j._e;const x=txt(j);let r=null;
+ if(/دكتوراه|phd|doctorate/.test(x))r='phd';else if(/ماجستير|\bmaster|\bmba\b/.test(x))r='master';
+ else if(/بكالوريوس|ليسانس|bachelor|\bbsc\b|مؤهل عالي|خريج(ي)? كليه|كليه (تجاره|هندسه|حقوق|اداب|علوم|طب|صيدله|اعلام|سياحه|حاسبات|زراعه|تربيه|الالسن)/.test(x))r='bach';
+ else if(/فوق المتوسط|معهد|دبلوم|diploma/.test(x)&&!/دبلوم (صنايع|تجاره|زراعه|فني)/.test(x))r='above';
+ else if(/مؤهل متوسط|ثانويه|دبلوم (صنايع|تجاره|زراعه|فني)/.test(x))r='mid';
+ else if(/بدون مؤهل|لا يشترط (مؤهل|شهاده)|يجيد القراءه والكتابه|محو اميه/.test(x))r='none';
+ return j._e=r}
 const DAYS={day:864e5,d3:2592e5,week:6048e5,month:2592e6};
 function pass(j,f,skip){
  if(skip!=='q'&&f.q){const t=terms(f.q),h=hay(j);if(!t.every(g=>g.some(w=>h.includes(w))))return false}
@@ -167,6 +178,8 @@ function pass(j,f,skip){
  if(skip!=='cat'&&f.cat.length&&!f.cat.includes(j.cat))return false;
  if(skip!=='date'&&f.date!=='all'&&Date.now()-new Date(j.d)>DAYS[f.date])return false;
  if(skip!=='exp'&&(f.emin>0||f.emax<20)){if(!j.ex||j.ex[1]<f.emin||j.ex[0]>f.emax)return false}
+ if(f.gd&&f.gd!=='all'){const g=gdOf(j);if(g&&g!==f.gd)return false}
+ if(f.ed&&f.ed.length&&!f.ed.includes(edOf(j)))return false;
  return true;
 }
 /* fast one-pass counts: bit mask of failed filters per job */
@@ -181,8 +194,10 @@ function fm(j,f,p){let m=0;
  if(f.cat.length&&!f.cat.includes(j.cat))m|=64;
  if(f.date!=='all'&&p.now-(j._ts??(j._ts=+new Date(j.d)))>DAYS[f.date])m|=128;
  if((f.emin>0||f.emax<20)&&(!j.ex||j.ex[1]<f.emin||j.ex[0]>f.emax))m|=256;
+ if(f.gd&&f.gd!=='all'){const g=gdOf(j);if(g&&g!==f.gd)m|=512}
+ if(f.ed&&f.ed.length&&!f.ed.includes(edOf(j)))m|=1024;
  return m}
-function facets(f){const p=mkPre(f),C={gov:{},area:{},lvl:{},type:{},cat:{},d:{all:0,month:0,week:0,d3:0,day:0},total:0,govAll:0,areaAll:0,lvlAll:0,typeAll:0,catAll:0};
+function facets(f){const p=mkPre(f),C={gov:{},area:{},lvl:{},type:{},cat:{},d:{all:0,month:0,week:0,d3:0,day:0},total:0,govAll:0,areaAll:0,lvlAll:0,typeAll:0,catAll:0,gd:{m:0,f:0,all:0},ed:{},edAll:0};
  const inc=(o,k)=>{o[k]=(o[k]||0)+1};
  for(const j of S.jobs){const m=fm(j,f,p);
   if(!m)C.total++;
@@ -191,11 +206,13 @@ function facets(f){const p=mkPre(f),C={gov:{},area:{},lvl:{},type:{},cat:{},d:{a
   if(!(m&~16)){inc(C.lvl,j.lv);C.lvlAll++}
   if(!(m&~32)){inc(C.type,j.ty);C.typeAll++}
   if(!(m&~64)){inc(C.cat,j.cat);C.catAll++}
+  if(!(m&~512)){const g=gdOf(j);C.gd.all++;if(g!=='f')C.gd.m++;if(g!=='m')C.gd.f++}
+  if(!(m&~1024)){const e=edOf(j);if(e)inc(C.ed,e);C.edAll++}
   if(!(m&~128)){const a=p.now-(j._ts??(j._ts=+new Date(j.d)));C.d.all++;if(a<=DAYS.month)C.d.month++;if(a<=DAYS.week)C.d.week++;if(a<=DAYS.d3)C.d.d3++;if(a<=DAYS.day)C.d.day++}}
  return C}
 function results(f=S.f){let r=S.jobs.filter(j=>pass(j,f));if(S.onlyNew)r=r.filter(j=>new Date(j.d)>S.last&&alertMatch(j));
  if(S.sort==='rel'&&f.q){const t=terms(f.q);const sc=j=>t.reduce((a,g)=>a+(g.some(w=>norm(j.t).includes(w))?2:0),0);r=[...r].sort((a,b)=>sc(b)-sc(a)||b.d.localeCompare(a.d))}return r}
-const activeCount=f=>[f.gov.length,f.area.length,f.lvl.length,f.type.length,f.cat.length,f.date!=='all',f.excl,f.emin>0||f.emax<20].filter(Boolean).length;
+const activeCount=f=>[f.gov.length,f.area.length,f.lvl.length,f.type.length,f.cat.length,f.date!=='all',f.excl,f.emin>0||f.emax<20,(f.ed||[]).length,f.gd&&f.gd!=='all'].filter(Boolean).length;
 const alertMatch=j=>{const on=S.al.filter(a=>a.on);return on.length?on.some(a=>pass(j,a.f)):true};
 const newCount=()=>S.jobs.filter(j=>new Date(j.d)>S.last&&alertMatch(j)).length;
 /* ---------- ui bits ---------- */
@@ -234,6 +251,7 @@ function chipsActive(f){const c=[];
  f.gov.forEach(g=>c.push([`gov:${g}`,govName(g)]));f.area.forEach(a=>c.push([`area:${a}`,areaName(a)]));
  f.lvl.forEach(x=>c.push([`lvl:${x}`,LVL[x]]));f.type.forEach(x=>c.push([`type:${x}`,TYPES[x]]));f.cat.forEach(x=>c.push([`cat:${x}`,CAT[x]]));
  if(f.date!=='all')c.push(['date',{day:'آخر 24 ساعة',d3:'آخر 3 أيام',week:'آخر أسبوع',month:'آخر شهر'}[f.date]]);
+ (f.ed||[]).forEach(x=>c.push([`ed:${x}`,ED[x]]));if(f.gd&&f.gd!=='all')c.push(['gd',GD[f.gd]]);
  if(f.emin>0||f.emax<20)c.push(['exp','خبرة '+n(f.emin)+'–'+n(f.emax)]);if(f.excl)c.push(['excl','بدون: '+f.excl]);
  return c.map(([k,l])=>`<button class="chip on" data-rm="${esc(k)}">${esc(l)} ✕</button>`).join('')}
 function rbody(){
@@ -281,7 +299,7 @@ const TOP=8;
 function filterBody(el,f,live){
  if(!el)return;const loc=S.loc;const st=el.scrollTop;const C=facets(f);
  const DL={day:'آخر 24 ساعة',d3:'آخر 3 أيام',week:'آخر أسبوع',month:'آخر شهر'};
- const sum=k=>{const a=f[k];if(!a.length)return '';const nm={gov:govName,area:areaName,lvl:x=>LVL[x],type:x=>TYPES[x],cat:x=>CAT[x]}[k];return esc(nm(a[0])||'')+(a.length>1?' +'+n(a.length-1):'')};
+ const sum=k=>{const a=f[k]||[];if(!a.length)return '';const nm={gov:govName,area:areaName,lvl:x=>LVL[x],type:x=>TYPES[x],cat:x=>CAT[x],ed:x=>ED[x]}[k];return esc(nm(a[0])||'')+(a.length>1?' +'+n(a.length-1):'')};
  const grp=(id,title,sm,body)=>`<div class="grp"><button class="gt" type="button" data-open="${id}" aria-expanded="${!!open[id]}"><span class="gtt">${title}${sm?`<em class="sm">${sm}</em>`:''}</span><span style="${open[id]?'transform:rotate(180deg)':''}">${ic('chev')}</span></button>${open[id]?`<div class="gb">${body}</div>`:''}</div>`;
  const srch=(k,ph)=>`<label class="gsw">${ic('search')}<input class="gs" data-gs="${k}" placeholder="${ph||'بحث'}" value="${esc(gq[k]||'')}" autocomplete="off"></label>`;
  const chip=(k,v,l,c,on,z)=>`<label class="chip2${on?' on':''}${z?' z':''}"><input type="checkbox" hidden data-k="${k}" value="${esc(v)}" ${on?'checked':''}><span>${l}</span>${c==null?'':`<small>(${n(c)})</small>`}</label>`;
@@ -300,6 +318,8 @@ function filterBody(el,f,live){
  const lvlItems=Object.entries(LVL).map(([v,l])=>[v,l,C.lvl[v]||0]);
  const typeItems=Object.entries(TYPES).map(([v,l])=>[v,l,C.type[v]||0]);
  const catItems=Object.entries(CAT).map(([v,l])=>[v,l,C.cat[v]||0]);
+ const edItems=Object.entries(ED).map(([v,l])=>[v,l,C.ed[v]||0]);
+ const gchips=[['all','الكل',C.gd.all],['m','ذكر',C.gd.m],['f','أنثى',C.gd.f]].map(([v,l,c])=>`<label class="chip2${(f.gd||'all')===v?' on':''}"><input type="radio" hidden name="gd${live?'l':''}" data-gd="${v}" ${(f.gd||'all')===v?'checked':''}><span>${l}</span><small>(${n(c)})</small></label>`).join('');
  const dt=[['day','آخر 24 ساعة'],['d3','آخر 3 أيام'],['week','آخر أسبوع'],['month','آخر شهر'],['all','الكل']];
  const dchips=dt.map(([v,l])=>`<label class="chip2${f.date===v?' on':''}"><input type="radio" hidden name="dt${live?'l':''}" data-dt="${v}" ${f.date===v?'checked':''}><span>${l}</span><small>(${n(C.d[v])})</small></label>`).join('');
  const ysum=(f.emin>0||f.emax<20)?n(f.emin)+'–'+n(f.emax)+' سنة':'';
@@ -313,6 +333,8 @@ function filterBody(el,f,live){
  <div class="gh">تفاصيل الوظيفة</div>
  ${grp('type','نوع الوظيفة',sum('type'),chips('type',typeItems,{all:C.typeAll}))}
  ${grp('date','تاريخ النشر',f.date!=='all'?DL[f.date]:'',`<div class="chs">${dchips}</div>`)}
+ ${grp('ed','المستوى التعليمي',sum('ed'),chips('ed',edItems,{all:C.edAll,hint:'الوظايف اللي مش مكتوب فيها مؤهل بتختفي لما تختار مستوى'}))}
+ ${grp('gd','النوع',f.gd&&f.gd!=='all'?GD[f.gd]:'',`<div class="chs">${gchips}</div><div class="hint">الوظايف اللي مش محدد فيها النوع بتفضل ظاهرة</div>`)}
  ${grp('cat','التصنيف (المهنة)',sum('cat'),chips('cat',catItems,{searchable:true,all:C.catAll}))}
  <div class="grp"><div class="gb" style="padding-top:12px"><b>استبعاد كلمات</b><input class="gs" style="margin-top:6px" id="excl" placeholder="مثال: سائق كاشير" value="${esc(f.excl)}"></div></div>`;
  el._live=live;el.scrollTop=st;
@@ -355,7 +377,7 @@ document.addEventListener('click',e=>{
  if(x=c('[data-chip]')){const v=x.dataset.chip;S.f=emptyF();S.locText='';if(v==='@day')S.f.date='day';else if(v==='@remote')S.f.type=['remote'];else S.f.q=v;search();return}
  if(c('#all')){S.f=emptyF();S.locText='';search();return}
  if(c('#retry')){load(true);return}
- if(x=c('[data-rm]')){const k=x.dataset.rm,f=S.f;if(k==='q')f.q='';else if(k==='date')f.date='all';else if(k==='exp'){f.emin=0;f.emax=20}else if(k==='excl')f.excl='';else{const[a,b]=k.split(':');f[a]=f[a].filter(v=>v!==b)}S.shown=12;draw();return}
+ if(x=c('[data-rm]')){const k=x.dataset.rm,f=S.f;if(k==='q')f.q='';else if(k==='date')f.date='all';else if(k==='exp'){f.emin=0;f.emax=20}else if(k==='gd')f.gd='all';else if(k==='excl')f.excl='';else{const[a,b]=k.split(':');f[a]=f[a].filter(v=>v!==b)}S.shown=12;draw();return}
  if(c('#reset')){S.f=emptyF();S.locText='';draw();return}
  if(c('#fbtn')){openFilter();return}
  if(c('#fback')){$('#layer').innerHTML='';return}
@@ -380,7 +402,8 @@ document.addEventListener('change',e=>{
  if(t.id==='sort'){S.sort=t.value;draw()}
  else if(t.dataset.k){const a=f[t.dataset.k];t.checked?a.push(t.value):a.splice(a.indexOf(t.value),1);if(t.dataset.k==='gov')f.area=f.area.filter(x=>!areaMap[x]||!f.gov.length||f.gov.includes(areaMap[x].g));if(t.dataset.k==='area'&&t.checked&&f.gov.length&&areaMap[t.value]&&!f.gov.includes(areaMap[t.value].g))f.gov.push(areaMap[t.value].g);if(t.dataset.k==='area'){gq.area=''}filterBody(live?$('#side'):$('#fb'),f,live);applyF(live)}
  else if(t.dataset.all){if(t.dataset.all!=='__c'){f[t.dataset.all]=[];if(t.dataset.all==='gov')f.area=[]}filterBody(live?$('#side'):$('#fb'),f,live);applyF(live)}
- else if(t.dataset.dt){f.date=t.dataset.dt;applyF(live)}
+ else if(t.dataset.dt){f.date=t.dataset.dt;filterBody(live?$('#side'):$('#fb'),f,live);applyF(live)}
+ else if(t.dataset.gd){f.gd=t.dataset.gd;filterBody(live?$('#side'):$('#fb'),f,live);applyF(live)}
  else if(t.dataset.fr){S.al.find(a=>a.id===t.dataset.fr).fr=t.value;saveAlerts()}
 });
 document.addEventListener('input',e=>{
