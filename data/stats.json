@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T09:45:35.772Z",
- "total": 510,
- "new": 510,
+ "updated": "2026-12-04T10:07:53.126Z",
+ "total": 556,
+ "new": 46,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 523,
+   "ms": 2186,
    "sample": [
     "اخصائي مشتريات",
     "مودريتور",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 387,
-   "ms": 3313,
+   "ms": 1062,
    "sample": [
     "Junior Graphic Designer Everlast",
     "Financial Manager",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
@@ -35,8 +35,8 @@
   },
   "telegram": {
    "ok": true,
-   "n": 83,
-   "ms": 15127,
+   "n": 102,
+   "ms": 16106,
    "sample": [
     "CONCENTRIX EGYPT IS HIRING! 🔥",
     "هام وعاجل",
@@ -48,6 +48,26 @@
    "n": 0,
    "ms": 0,
    "sample": []
+  },
+  "egjobank": {
+   "ok": true,
+   "n": 20,
+   "ms": 23166,
+   "sample": [
+    "موظف استقبال",
+    "مدير تسويق",
+    "عامل / عاملة بوفيه"
+   ]
+  },
+  "jobsarab": {
+   "ok": true,
+   "n": 7,
+   "ms": 34284,
+   "sample": [
+    "وظائف مهندسة ميكانيكا تنفيذ ومكتب فني",
+    "وظائف مهندس تنفيذ كهرباء (Electrical Site Engineer)",
+    "مطلوب مدير حسابات (Accounts Manager) - دمياط"
+   ]
   }
  }
 }
