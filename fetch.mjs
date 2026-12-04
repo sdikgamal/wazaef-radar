@@ -87,11 +87,11 @@ export function classify(title, text = '') {
   const t = norm(title), all = norm(title + ' ' + text);
   const cat = (CATS.find(([, re]) => re.test(t)) || CATS.find(([, re]) => re.test(all)) || ['other'])[0];
   let type = 'full';
-  if (/remote|عن بعد|work from home|wfh/.test(all)) type = 'remote';
-  else if (/part time|part-time|دوام جزئي|بارت تايم/.test(all)) type = 'part';
-  else if (/intern|تدريب|trainee/.test(all)) type = 'intern';
-  else if (/freelanc|فريلانس/.test(all)) type = 'free';
-  else if (/contract|عقد/.test(t)) type = 'contract';
+  if (/remote|عن بعد|ريموت|work from home|wfh|من المنزل|من البيت|hybrid/.test(all)) type = 'remote';
+  else if (/part time|part-time|دوام جزئي|بدوام جزئي|بارت تايم|نص يوم|نصف يوم/.test(all)) type = 'part';
+  else if (/intern\b|internship|تدريب|متدرب|trainee/.test(all)) type = 'intern';
+  else if (/freelanc|فريلانس|فري لانس|عمل حر|مشروع واحد/.test(all)) type = 'free';
+  else if (/contract|temporary|seasonal|عقد|مؤقت|موسمي/.test(all)) type = 'contract';
   let level = null;
   if (/fresh|graduate|حديث التخرج|خريج|student|طالب|intern|trainee/.test(all)) level = 'grad';
   else if (/junior|مبتدئ|entry/.test(t)) level = 'junior';
@@ -196,7 +196,7 @@ sources.serpapi = async (state) => {
 };
 
 // Public Telegram channels via the t.me/s/<channel> web preview (no login, no API key).
-const TG_CHANNELS = [['Freejobs5', 'هنوظفك'], ['QenaLuxorJobs', 'وظائف صعيد مصر'], ['jobsforegyptian', 'وظايف يوميا'], ['egyincs', 'EgyINCS'], ['ACCBBABNG', 'وظائف مالية ومحاسبية']];
+const TG_CHANNELS = [['Freejobs5', 'هنوظفك'], ['QenaLuxorJobs', 'وظائف صعيد مصر'], ['jobsforegyptian', 'وظايف يوميا'], ['egyincs', 'EgyINCS'], ['ACCBBABNG', 'وظائف مالية ومحاسبية'], ['wazaef_masr', 'وظائف مصر']];
 sources.telegram = async () => {
   const cfg = readJSON('custom.json', {}); const chans = [...TG_CHANNELS, ...(cfg.telegram || []).map(c => [c, c])];
   const out = []; const errs = [];
@@ -233,6 +233,56 @@ sources.custom = async () => {
   return out;
 };
 
+// ---------- schema.org JobPosting sources (egjobank, jobs-arab) ----------
+// List page/sitemap -> new job URLs -> detail page JSON-LD. Only pages we have not stored yet are opened (max per run).
+const knownUrls = () => new Set([...oldMap.values()].map(j => j.u));
+function parseJobPosting(html) {
+  for (const m of html.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/g)) {
+    try {
+      const d = JSON.parse(m[1].replace(/^\uFEFF/, ''));
+      for (const x of (Array.isArray(d) ? d : d['@graph'] || [d])) if (x && x['@type'] === 'JobPosting') return x;
+    } catch {}
+  }
+  return null;
+}
+async function jsonldSource(name, urls, max = 20) {
+  const known = knownUrls(), out = []; let opened = 0;
+  for (const u of urls) {
+    if (known.has(u.url) || opened >= max) continue;
+    opened++;
+    try {
+      const r = await get(u.url, { retries: 0 }); const p = parseJobPosting(r.text); if (!p || !p.title) continue;
+      const a = [].concat(p.jobLocation || [])[0]?.address || {};
+      if (a.addressCountry && !/^(EG|Egypt|مصر)$/i.test(String(a.addressCountry.name || a.addressCountry))) continue;
+      const loc = [a.addressLocality, a.addressRegion, a.streetAddress].filter(Boolean).join(' ');
+      const desc = strip(p.description || '');
+      const job1 = job({ title: strip(p.title), company: strip((p.hiringOrganization || {}).name || ''), loc: loc + ' ' + strip(p.title) + ' ' + desc.slice(0, 300), snippet: desc, url: u.url, date: new Date(p.datePosted || u.date || NOW).toISOString(), source: name });
+      if (/PART/i.test(JSON.stringify(p.employmentType || ''))) job1.ty = 'part'; else if (/CONTRACT|TEMP/i.test(JSON.stringify(p.employmentType || ''))) job1.ty = 'contract'; else if (/INTERN/i.test(JSON.stringify(p.employmentType || ''))) job1.ty = 'intern';
+      if (/remote/i.test(JSON.stringify(p.jobLocationType || ''))) job1.ty = 'remote';
+      out.push(job1);
+    } catch {}
+    await sleep(500);
+  }
+  return out;
+}
+sources.egjobank = async () => {
+  const urls = [];
+  for (const p of ['https://egjobank.com/', 'https://egjobank.com/jobs']) {
+    try { const r = await get(p); for (const m of r.text.matchAll(/href="(\/jobs\/[a-z0-9-]{20,})"/g)) { const u = 'https://egjobank.com' + m[1]; if (!urls.some(x => x.url === u)) urls.push({ url: u }); } } catch {}
+  }
+  if (!urls.length) throw new Error('no urls');
+  return jsonldSource('بنك الوظائف', urls, 25);
+};
+sources.jobsarab = async () => {
+  const urls = [];
+  for (const p of ['https://www.jobs-arab.com/eg/', 'https://www.jobs-arab.com/eg/page/2/']) {
+    try { const r = await get(p); for (const m of r.text.matchAll(/href="(https:\/\/www\.jobs-arab\.com\/eg\/jobs\/\d+\/)"/g)) if (!urls.some(x => x.url === m[1])) urls.push({ url: m[1] }); } catch {}
+  }
+  if (!urls.length) throw new Error('no urls');
+  urls.sort((a, b) => parseInt(b.url.match(/jobs\/(\d+)/)[1]) - parseInt(a.url.match(/jobs\/(\d+)/)[1]));
+  return jsonldSource('وظائف العرب', urls, 12);
+};
+
 // ---------- main ----------
 const shardName = d => 'data/jobs-' + d.slice(0, 7) + '.json';
 const old = []; // existing jobs from the last 2 months
@@ -256,7 +306,8 @@ for (const j of fresh) {
   if (j.wz) { delete j.wz; if (!firstRun) j.d = NOW.toISOString(); }  // Wuzzuf lastmod is a batch time: use first-seen time
   oldMap.set(j.id, j); newJobs.push(j);
 }
-const all = [...oldMap.values()].filter(j => new Date(j.d) >= cutoff).sort((a, b) => b.d.localeCompare(a.d)).slice(0, 2500);
+let wzKept = 0;  // keep the feed balanced: Wuzzuf (titles only) is capped so other sources are not pushed out
+const all = [...oldMap.values()].filter(j => new Date(j.d) >= cutoff).sort((a, b) => b.d.localeCompare(a.d)).filter(j => !(j.src[0] === 'Wuzzuf' && ++wzKept > 900)).slice(0, 2500);
 const byMonth = {};
 for (const j of all) (byMonth[j.d.slice(0, 7)] ??= []).push(j);
 const months = Object.keys(byMonth).sort().reverse();
