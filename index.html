@@ -22,7 +22,7 @@ input,select,textarea{font:inherit;color:inherit}
 svg{flex:none}
 .ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
 #top{position:sticky;top:0;z-index:20;height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;background:var(--sf);border-bottom:1px solid var(--bd)}
-.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:18px;color:var(--pt)}
+.brand{background:none;border:0;padding:0;font-family:inherit;display:flex;align-items:center;gap:8px;font-weight:700;font-size:18px;color:var(--pt)}
 .tb{display:flex}
 .ib{position:relative;width:44px;height:44px;display:grid;place-items:center;border-radius:12px}
 .ib i{position:absolute;top:4px;left:4px;background:var(--err);color:#fff;font:700 11px system-ui;border-radius:9px;padding:1px 5px;font-style:normal}
@@ -251,7 +251,7 @@ function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';cl
 /* ---------- views ---------- */
 function head(){
  const c=S.state==='ok'?newCount():0;
- $('#top').innerHTML=`<div class="brand">${LOGO}<span>رادار وظائف</span></div><div class="tb"><button class="ib" id="bell" aria-label="التنبيهات">${ic('bell')}${c?`<i>${n(Math.min(c,99))}</i>`:''}</button><button class="ib" id="dark" aria-label="الوضع الداكن">${ic('moon')}</button></div>`;
+ $('#top').innerHTML=`<button class="brand" id="brand" type="button" aria-label="الرئيسية" style="text-align:start">${LOGO}<span>رادار وظائف</span></button><div class="tb"><button class="ib" id="bell" aria-label="التنبيهات">${ic('bell')}${c?`<i>${n(Math.min(c,99))}</i>`:''}</button><button class="ib" id="dark" aria-label="الوضع الداكن">${ic('moon')}</button></div>`;
  const t=[['home','home','الرئيسية'],['alerts','bell','التنبيهات'],['saved','bm','المحفوظات'],['settings','set','الإعدادات']];
  $('#tabs').innerHTML=t.map(([v,i,l])=>`<button data-v="${v}" class="${S.view===v||(v==='home'&&S.view==='results')?'on':''}">${ic(i)}${l}</button>`).join('')}
 function vHome(){
@@ -436,6 +436,7 @@ function handleTap(e){
  if(c('#retry')){load(true);return}
  if(x=c('[data-rm]')){const k=x.dataset.rm,f=S.f;if(k==='q')f.q='';else if(k==='date')f.date='all';else if(k==='exp'){f.emin=0;f.emax=20}else if(k==='gd')f.gd='all';else if(k==='excl')f.excl='';else{const i=k.indexOf(':'),a=k.slice(0,i),b=k.slice(i+1);f[a]=f[a].filter(v=>v!==b)}S.shown=12;draw();return}
  if(c('#reset')){S.f=emptyF();S.locText='';draw();return}
+ if(c('#brand')){S.f=S.f;go('home');return}
  if(c('#fbtn')){openFilter();return}
  if(c('#fback')){S.ae=null;$('#layer').innerHTML='';return}
  if(c('#fshow')&&S.ae){const ae=S.ae;if(!(F.ti.length||F.q||activeCount(F))){toast('اختار مسمى وظيفي أو فلتر الأول');return}const nm=($('#aname').value||'').trim()||autoName(F),fr=$('#afr').value;if(ae.id){const a=S.al.find(x=>x.id===ae.id);a.name=nm;a.f=JSON.parse(JSON.stringify(F));a.fr=fr;a.log=null}else{newAlert(F,nm);S.al[0].fr=fr}syncLogs();saveAlerts();S.ae=null;$('#layer').innerHTML='';S.last=S.last;draw();toast('اتحفظ التنبيه');return}
