@@ -107,6 +107,7 @@ button,label,summary{touch-action:manipulation;-webkit-tap-highlight-color:trans
  main.wide .side{display:block;background:var(--sf);border:1px solid var(--bd);border-radius:16px;position:sticky;top:72px;max-height:calc(100vh - 90px);overflow:auto}
  #fbtn{display:none}
 }
+.aed{padding:8px 16px;background:var(--sf);border-bottom:1px solid var(--bd);display:grid;gap:8px}.aed label,.frl{display:grid;gap:4px;font-size:13px;color:var(--mu)}.aed select,.frl select{height:44px;border:1px solid var(--in);border-radius:12px;background:var(--sf);padding:0 10px;font-size:15px;color:var(--tx)}.aed .gs{margin:0;height:44px;border:1px solid var(--in);border-radius:12px;padding:0 10px;width:100%;background:var(--sf)}
 </style>
 </head>
 <body>
@@ -241,7 +242,7 @@ function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';cl
 function head(){
  const c=S.state==='ok'?newCount():0;
  $('#top').innerHTML=`<div class="brand">${LOGO}<span>رادار وظائف</span></div><div class="tb"><button class="ib" id="bell" aria-label="التنبيهات">${ic('bell')}${c?`<i>${n(Math.min(c,99))}</i>`:''}</button><button class="ib" id="dark" aria-label="الوضع الداكن">${ic('moon')}</button></div>`;
- const t=[['home','home','الرئيسية'],['alerts','bell','بحثي المحفوظ'],['saved','bm','المحفوظات'],['settings','set','الإعدادات']];
+ const t=[['home','home','الرئيسية'],['alerts','bell','التنبيهات'],['saved','bm','المحفوظات'],['settings','set','الإعدادات']];
  $('#tabs').innerHTML=t.map(([v,i,l])=>`<button data-v="${v}" class="${S.view===v||(v==='home'&&S.view==='results')?'on':''}">${ic(i)}${l}</button>`).join('')}
 function vHome(){
  const f=S.f,today=S.jobs.filter(j=>Date.now()-new Date(j.d)<864e5).slice(0,5);
@@ -270,12 +271,21 @@ function rbody(){
 function vResults(){
  return `<label class="fld">${ic('search')}<input id="q2" placeholder="المهنة أو الكلمة المفتاحية" value="${esc(S.f.q)}" enterkeyhint="search" autocomplete="off"></label><div id="rbody">${rbody()}</div>`}
 function vAlerts(){
- const fs=a=>{const f=a.f;return [(f.ti||[]).join('، '),f.q,f.gov.map(govName).join('، '),f.area.map(areaName).join('، '),f.cat.map(x=>CAT[x]).join('، '),f.type.map(x=>TYPES[x]).join('، '),f.date!=='all'?{day:'آخر 24 ساعة',d3:'آخر 3 أيام',week:'آخر أسبوع',month:'آخر شهر'}[f.date]:''].filter(Boolean).join(' · ')||'كل الوظائف'};
- return `<h2 style="margin:0 0 12px">بحثي المحفوظ</h2>${S.al.length?S.al.map(a=>`<div class="card" style="cursor:default"><div class="al"><b>${esc(a.name)}</b><button class="tg ${a.on?'on':''}" data-tg="${a.id}" role="switch" aria-checked="${a.on}" aria-label="تشغيل"><i></i></button></div><div class="co">${esc(fs(a))}</div>
- <div class="row"><select data-fr="${a.id}" aria-label="التكرار">${[['now','فوري'],['day','ملخص يومي 8 ص'],['week','أسبوعي']].map(([v,l])=>`<option value="${v}" ${a.fr===v?'selected':''}>${l}</option>`).join('')}</select><span><button class="btn bs" data-run="${a.id}">عرض النتائج</button> <button class="ib" data-del="${a.id}" aria-label="حذف">${ic('trash')}</button></span></div></div>`).join(''):'<div class="empty"><b>مفيش بحث محفوظ</b>ابحث عن حاجة واضغط «نبّهني»</div>'}
- ${'Notification' in window&&Notification.permission!=='granted'?'<button class="btn bs big" id="pushon" style="margin-bottom:8px">فعّل إشعارات المتصفح</button>':''}
+ const D={day:'آخر 24 ساعة',d3:'آخر 3 أيام',week:'آخر أسبوع',month:'آخر شهر'};
+ const fs=a=>{const f=a.f,t=[(f.ti||[]).join('، '),f.q,f.cat.map(x=>CAT[x]).join('، ')].filter(Boolean).join(' · ');const o=[f.gov.map(govName).join('، '),f.area.map(areaName).join('، '),f.type.map(x=>TYPES[x]).join('، '),f.lvl.map(x=>LVL[x]).join('، '),f.date!=='all'?D[f.date]:'',(f.ed||[]).map(x=>ED[x]).join('، '),f.gd&&f.gd!=='all'?GD[f.gd]:''].filter(Boolean).join(' · ');return [t||'كل الوظائف',o]};
+ const cnt=a=>{let all=0,nw=0;for(const j of S.jobs)if(pass(j,a.f)){all++;if(new Date(j.d)>S.last)nw++}return [all,nw]};
+ const card=a=>{const [t,o]=fs(a),[all,nw]=cnt(a);return `<div class="card" style="cursor:default"><div class="al"><b>${esc(a.name)}</b><button class="tg ${a.on?'on':''}" data-tg="${a.id}" role="switch" aria-checked="${a.on}" aria-label="تشغيل"><i></i></button></div>
+ <div style="margin:6px 0 2px;font-weight:600;overflow-wrap:anywhere">${esc(t)}</div>${o?`<div class="co">${esc(o)}</div>`:''}
+ <div class="co" style="margin:4px 0 8px">${n(all)} وظيفة مطابقة${nw?` · <b style="color:var(--a)">${n(nw)} جديدة</b>`:''}</div>
+ <label class="frl">التكرار<select data-fr="${a.id}" aria-label="التكرار">${[['now','فوري'],['day','يوميًا'],['week','أسبوعيًا']].map(([v,l])=>`<option value="${v}" ${a.fr===v?'selected':''}>${l}</option>`).join('')}</select></label>
+ <div class="acts" style="margin-top:10px"><button class="btn bs" data-run="${a.id}">عرض النتائج</button><button class="btn bs" data-edal="${a.id}">تعديل</button></div>
+ <button class="btn bs big" data-del="${a.id}" style="margin-top:8px;color:var(--pt)">إزالة التنبيه</button></div>`};
+ const bn='Notification' in window?Notification.permission:'unsupported';
+ return `<h2 style="margin:0 0 4px">إدارة التنبيهات</h2><p class="sub" style="margin-top:0">كل تنبيه له مسميات وظيفية ومكان وفلاتر خاصة بيه. تقدر تعمل أكتر من تنبيه.</p>
+ ${S.al.length?S.al.map(card).join(''):'<div class="empty"><b>مفيش تنبيهات لسه</b>اضغط «تنبيه جديد» واختار المسميات اللي تهمك</div>'}
  <button class="btn bp big" id="newal">${ic('plus')} تنبيه جديد</button>
- <p class="sub" style="margin-top:12px">التنبيه جوه التطبيق شغال دلوقتي: الجرس بيعدّ الوظائف الجديدة اللي بتطابق بحثك. تنبيهات تيليجرام والإيميل في المرحلة الجاية.</p>`}
+ ${bn==='default'?'<button class="btn bs big" id="pushon" style="margin-top:8px">فعّل إشعارات المتصفح</button>':''}
+ <div class="card" style="cursor:default;margin-top:12px"><b>إزاي توصلك التنبيهات؟</b><p class="sub" style="margin:6px 0 0">• الجرس وعدّاد «جديدة» جوه الموقع: شغال دلوقتي ومن غير أي خطوة.<br>• إشعار المتصفح: بيظهر لما الموقع يكون مفتوح (حتى في الخلفية على الموبايل) وتنزل وظيفة جديدة تطابق تنبيه شغال. لو الموقع اتقفل خالص مش هيوصل.<br>• تيليجرام وإيميل لما الموقع مقفول: محتاج إعداد لمرة واحدة من صاحب الموقع، ولسه مش مفعّل.<br>• التكرار (يوميًا/أسبوعيًا) هيتطبق على تيليجرام والإيميل. جوه الموقع كل التنبيهات فورية.</p></div>`}
 function vSaved(){const l=S.jobs.filter(j=>S.bm.has(j.id));return `<h2 style="margin:0 0 12px">المحفوظات</h2>`+(l.length?l.map(card).join(''):'<div class="empty"><b>مفيش وظايف محفوظة</b>اضغط على علامة الحفظ في أي وظيفة</div>')}
 function vSettings(){
  const st=S.stats;
@@ -295,11 +305,13 @@ function draw(){
 function observeMore(){const m=$('#more');if(!m)return;new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();S.shown+=12;const rb=$('#rbody');if(rb){rb.innerHTML=rbody();observeMore()}else draw()}},{rootMargin:'400px'}).observe(m)}
 /* ---------- filter screen ---------- */
 let F=null;
-function openFilter(){F=JSON.parse(JSON.stringify(S.f));renderFilter()}
+function openFilter(){S.ae=null;F=JSON.parse(JSON.stringify(S.f));renderFilter()}
+function openAlertEditor(id){const a=id?S.al.find(x=>x.id===id):null;S.ae={id:a?a.id:null,name:a?a.name:'',fr:a?a.fr:'now'};F=Object.assign(emptyF(),a?JSON.parse(JSON.stringify(a.f)):{});Object.keys(gq).forEach(k=>delete gq[k]);renderFilter()}
 function renderFilter(){
- $('#layer').innerHTML=`<div class="ov" role="dialog" aria-label="فلترة الوظائف"><div class="ovh"><button class="ib" id="fback" aria-label="رجوع">→</button>فلترة الوظائف</div><div class="ovb" id="fb"></div><div class="bar"><button class="txt" id="freset">إعادة ضبط</button><button class="btn bp" id="fshow"></button></div></div>`;
+ const ae=S.ae;
+ $('#layer').innerHTML=`<div class="ov" role="dialog" aria-label="${ae?'تنبيه':'فلترة الوظائف'}"><div class="ovh"><button class="ib" id="fback" aria-label="رجوع">→</button>${ae?(ae.id?'تعديل التنبيه':'تنبيه جديد'):'فلترة الوظائف'}</div>${ae?`<div class="aed"><label>اسم التنبيه (اختياري)<input class="gs" id="aname" placeholder="مثال: وظائف المحاسبة" value="${esc(ae.name)}" autocomplete="off"></label><label>التكرار<select id="afr">${[['now','فوري'],['day','يوميًا'],['week','أسبوعيًا']].map(([v,l])=>`<option value="${v}" ${ae.fr===v?'selected':''}>${l}</option>`).join('')}</select></label><div class="hint">اختار مسمى وظيفي أو أكتر من قسم «المسمى الوظيفي»، وحدد المكان والفلاتر اللي تحبها</div></div>`:''}<div class="ovb" id="fb"></div><div class="bar"><button class="txt" id="freset">إعادة ضبط</button><button class="btn bp" id="fshow"></button></div></div>`;
  filterBody($('#fb'),F,false);fCount()}
-function fCount(){const b=$('#fshow');if(!b)return;const p=mkPre(F);let c=0;for(const j of S.jobs)if(!fm(j,F,p))c++;b.textContent='عرض '+n(c)+' وظيفة'}
+function fCount(){const b=$('#fshow');if(!b)return;const p=mkPre(F);let c=0;for(const j of S.jobs)if(!fm(j,F,p))c++;b.textContent=S.ae?'احفظ التنبيه ('+n(c)+' وظيفة دلوقتي)':'عرض '+n(c)+' وظيفة'}
 const open={};const more={};const gq={};
 const stepper=(k,v)=>`<div class="spn"><button type="button" data-st="${k}-" aria-label="أقل">−</button><b>${n(v)}</b><button type="button" data-st="${k}+" aria-label="أكثر">+</button></div>`;
 const TOP=8;
@@ -349,7 +361,7 @@ function filterBody(el,f,live){
  <div class="grp"><div class="gb" style="padding-top:12px"><b>استبعاد كلمات</b><input class="gs" style="margin-top:6px" id="excl" placeholder="مثال: سائق كاشير" value="${esc(f.excl)}"></div></div>`;
  el._live=live;el.scrollTop=st;
 }
-function fCount(){const b=$('#fshow');if(!b)return;const p=mkPre(F);let c=0;for(const j of S.jobs)if(!fm(j,F,p))c++;b.textContent='عرض '+n(c)+' وظيفة'}
+function fCount(){const b=$('#fshow');if(!b)return;const p=mkPre(F);let c=0;for(const j of S.jobs)if(!fm(j,F,p))c++;b.textContent=S.ae?'احفظ التنبيه ('+n(c)+' وظيفة دلوقتي)':'عرض '+n(c)+' وظيفة'}
 let _ad;function applyF(live){if(live){S.shown=12;clearTimeout(_ad);_ad=setTimeout(draw,120)}else fCount()}
 /* ---------- alerts ---------- */
 function saveAlerts(){ls.set('al',S.al)}
@@ -409,7 +421,8 @@ function handleTap(e){
  if(x=c('[data-rm]')){const k=x.dataset.rm,f=S.f;if(k==='q')f.q='';else if(k==='date')f.date='all';else if(k==='exp'){f.emin=0;f.emax=20}else if(k==='gd')f.gd='all';else if(k==='excl')f.excl='';else{const[a,b]=k.split(':');f[a]=f[a].filter(v=>v!==b)}S.shown=12;draw();return}
  if(c('#reset')){S.f=emptyF();S.locText='';draw();return}
  if(c('#fbtn')){openFilter();return}
- if(c('#fback')){$('#layer').innerHTML='';return}
+ if(c('#fback')){S.ae=null;$('#layer').innerHTML='';return}
+ if(c('#fshow')&&S.ae){const ae=S.ae;if(!(F.ti.length||F.q||activeCount(F))){toast('اختار مسمى وظيفي أو فلتر الأول');return}const nm=($('#aname').value||'').trim()||autoName(F),fr=$('#afr').value;if(ae.id){const a=S.al.find(x=>x.id===ae.id);a.name=nm;a.f=JSON.parse(JSON.stringify(F));a.fr=fr}else{newAlert(F,nm);S.al[0].fr=fr}saveAlerts();S.ae=null;$('#layer').innerHTML='';S.last=S.last;draw();toast('اتحفظ التنبيه');return}
  if(c('#fshow')){S.f=F;$('#layer').innerHTML='';S.shown=12;draw();return}
  if(c('#freset')){F=emptyF();Object.keys(gq).forEach(k=>delete gq[k]);renderFilter();return}
  if(x=c('[data-more]')){const k=x.dataset.more;more[k]=!more[k];const root=x.closest('#fb,#side');filterBody(root,root.id==='side'?S.f:F,root.id==='side');return}
@@ -417,7 +430,8 @@ function handleTap(e){
  if(x=c('[data-st]')){const live=!!c('#side'),f=live?S.f:F,k=x.dataset.st;const fld=k.slice(0,4),d=k.endsWith('+')?1:-1;f[fld]=Math.max(0,Math.min(20,f[fld]+d));if(f.emin>f.emax)f[fld==='emin'?'emax':'emin']=f[fld];filterBody(live?$('#side'):$('#fb'),f,live);applyF(live);return}
  if(c('#notify')){const f=S.f;if(!f.q&&!activeCount(f)){toast('اختار كلمة بحث أو فلتر الأول');return}newAlert(f,autoName(f));toast('اتحفظ البحث. هيظهر في «بحثي المحفوظ»');return}
  if(c('#pushon')){Notification.requestPermission().then(r=>{toast(r==='granted'?'تمام، هيجيلك إشعار لما تفتح الموقع وتنزل وظيفة جديدة':'الإشعارات مقفولة من إعدادات المتصفح');draw()});return}
- if(c('#newal')){S.f=emptyF();S.locText='';go('home');toast('اكتب بحثك واضغط «نبّهني» في النتايج');return}
+ if(c('#newal')){openAlertEditor();return}
+ if(x=c('[data-edal]')){openAlertEditor(x.dataset.edal);return}
  if(x=c('[data-tg]')){const a=S.al.find(a=>a.id===x.dataset.tg);a.on=!a.on;saveAlerts();draw();return}
  if(x=c('[data-del]')){S.al=S.al.filter(a=>a.id!==x.dataset.del);saveAlerts();draw();return}
  if(x=c('[data-run]')){S.f=JSON.parse(JSON.stringify(S.al.find(a=>a.id===x.dataset.run).f));search();return}
