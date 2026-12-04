@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T14:38:25.757Z",
- "total": 854,
- "new": 5,
+ "updated": "2026-12-04T14:43:14.008Z",
+ "total": 855,
+ "new": 6,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 344,
+   "ms": 289,
    "sample": [
     "اخصائي مشتريات",
     "مودريتور",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 387,
-   "ms": 987,
+   "ms": 496,
    "sample": [
     "Junior Graphic Designer Everlast",
     "Financial Manager",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 271,
-   "ms": 26444,
+   "ms": 26359,
    "sample": [
     "For a Leading Fintech Company 🚨",
     "For a Leading Fintech Company 🚨",
@@ -52,13 +52,13 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 2708,
+   "ms": 1131,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 1,
-   "ms": 20149,
+   "ms": 20060,
    "sample": [
     "وظائف صيدلي صيدلية داخلية (Inpatient Pharmacist) حديث التخرج - المنصورة"
    ]
@@ -66,7 +66,7 @@
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 574,
+   "ms": 569,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -76,7 +76,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 2238,
+   "ms": 2024,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -86,7 +86,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 19,
-   "ms": 289,
+   "ms": 372,
    "sample": [
     "وظائف وزارة العمل توفير 11562 فرصة عمل في 116 شركة بالقطاع الخاص ووظائف لذوي الهمم برواتب مجزية وتأمينات",
     "وظائف أكاديمية في المعهد العالي للحاسب الآلي وإدارة الأعمال بدمياط فرص أعضاء هيئة التدريس والهيئة المعاونة",
@@ -96,7 +96,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 125,
+   "ms": 153,
    "sample": [
     "مساعد طباخ في فيرمونت نايل سيتي بالقاهرة",
     "موظف مكتب استقبال في سوفيتيل القاهرة داون تاون النيل",
@@ -106,7 +106,7 @@
   "tawzeefy": {
    "ok": true,
    "n": 1,
-   "ms": 1866,
+   "ms": 1809,
    "sample": [
     "وظائف شركة REGYPT العقارية 2026 في المعادي – 3 فرص للخريجين"
    ]
@@ -114,12 +114,12 @@
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 28217
+   "ms": 28165
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1853,
+   "ms": 1984,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -129,7 +129,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 141,
+   "ms": 66,
    "sample": [
     "Freelance Copywriter",
     "Full-Stack Developer",
@@ -138,11 +138,11 @@
   }
  },
  "stored": {
+  "Telegram: فرص شغل": 13,
   "Telegram: سيراس": 28,
   "Telegram: وظائف هندسية": 16,
   "Telegram: وظائف.كوم": 20,
   "Telegram: وظائف بنها": 12,
-  "Telegram: فرص شغل": 12,
   "Telegram: وظائف طنطا": 14,
   "Telegram: هنوظفك": 24,
   "Telegram: وظائف صعيد مصر": 20,
