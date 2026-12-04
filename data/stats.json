@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T10:07:53.126Z",
- "total": 556,
- "new": 46,
+ "updated": "2026-12-04T10:38:18.547Z",
+ "total": 564,
+ "new": 8,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 2186,
+   "ms": 504,
    "sample": [
     "اخصائي مشتريات",
     "مودريتور",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 387,
-   "ms": 1062,
+   "ms": 665,
    "sample": [
     "Junior Graphic Designer Everlast",
     "Financial Manager",
@@ -26,47 +26,43 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "telegram": {
    "ok": true,
    "n": 102,
-   "ms": 16106,
+   "ms": 16290,
    "sample": [
-    "CONCENTRIX EGYPT IS HIRING! 🔥",
-    "هام وعاجل",
-    "تعلن معامل ميترا للتحاليل الطبية عن فرص توظيف متميزة بمحافظه القاهره ( اكتوبر و الف مسكن و"
+    "تعلن معامل ميترا للتحاليل الطبية عن فرص توظيف متميزة بمحافظه القاهره ( اكتوبر و الف مسكن و",
+    "مطلوب Indoor Sales Representatives",
+    "For a Leading Fintech Company 🚨"
    ]
   },
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 0,
+   "ms": 1,
    "sample": []
   },
   "egjobank": {
    "ok": true,
-   "n": 20,
-   "ms": 23166,
-   "sample": [
-    "موظف استقبال",
-    "مدير تسويق",
-    "عامل / عاملة بوفيه"
-   ]
+   "n": 0,
+   "ms": 2258,
+   "sample": []
   },
   "jobsarab": {
    "ok": true,
-   "n": 7,
-   "ms": 34284,
+   "n": 6,
+   "ms": 34906,
    "sample": [
-    "وظائف مهندسة ميكانيكا تنفيذ ومكتب فني",
-    "وظائف مهندس تنفيذ كهرباء (Electrical Site Engineer)",
-    "مطلوب مدير حسابات (Accounts Manager) - دمياط"
+    "وظيفة مهندس موقع – حديث التخرج",
+    "مطلوب كول سنتر فى شركة Silver Eagle",
+    "وظائف مهندس مدني موقع - الزقازيق"
    ]
   }
  }
