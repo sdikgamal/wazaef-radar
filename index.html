@@ -145,8 +145,9 @@ async function load(force){
   S.jobs=jobs.sort((a,b)=>b.d.localeCompare(a.d));S.upd=idx.updated;S.state='ok';if(govMap.cairo)warm();
   fetch('data/stats.json').then(r=>r.json()).then(x=>S.stats=x).catch(()=>{});
  }catch(e){S.state=navigator.onLine?'err':'off'}
- draw();
+ draw();notifyNew();
 }
+let _pn;function notifyNew(){if(S.state!=='ok')return;const c=newCount();if(_pn!==undefined&&c>_pn&&'Notification' in window&&Notification.permission==='granted'&&S.al.some(a=>a.on)){const t='رادار وظائف',o={body:n(c-_pn)+' وظيفة جديدة بتطابق بحثك المحفوظ',icon:'icon-192.png',tag:'new-jobs',data:'#alerts'};navigator.serviceWorker?.ready.then(r=>r.showNotification(t,o)).catch(()=>{try{new Notification(t,o)}catch{}})}_pn=c}
 let _wt;function warm(){clearTimeout(_wt);let i=0;const step=()=>{const e=Math.min(i+120,S.jobs.length);for(;i<e;i++){const j=S.jobs[i];hay(j);j._ts=+new Date(j.d)}if(i<S.jobs.length)_wt=setTimeout(step,20)};_wt=setTimeout(step,250)}
 async function loadLoc(){try{S.loc=await (await fetch('egypt-locations.json')).json();for(const g of S.loc.govs){govMap[g.s]=g;for(const a of g.areas)areaMap[a[0]]={g:g.s,ar:a[1],en:a[2]}}S.jobs.forEach(j=>{j._h=undefined});warm();draw()}catch{}}
 const govName=s=>govMap[s]?.ar||'';const areaName=s=>areaMap[s]?.ar||'';
@@ -247,6 +248,7 @@ function vAlerts(){
  const fs=a=>{const f=a.f;return [f.q,f.gov.map(govName).join('، '),f.area.map(areaName).join('، '),f.cat.map(x=>CAT[x]).join('، '),f.type.map(x=>TYPES[x]).join('، '),f.date!=='all'?{day:'آخر 24 ساعة',d3:'آخر 3 أيام',week:'آخر أسبوع',month:'آخر شهر'}[f.date]:''].filter(Boolean).join(' · ')||'كل الوظائف'};
  return `<h2 style="margin:0 0 12px">بحثي المحفوظ</h2>${S.al.length?S.al.map(a=>`<div class="card" style="cursor:default"><div class="al"><b>${esc(a.name)}</b><button class="tg ${a.on?'on':''}" data-tg="${a.id}" role="switch" aria-checked="${a.on}" aria-label="تشغيل"><i></i></button></div><div class="co">${esc(fs(a))}</div>
  <div class="row"><select data-fr="${a.id}" aria-label="التكرار">${[['now','فوري'],['day','ملخص يومي 8 ص'],['week','أسبوعي']].map(([v,l])=>`<option value="${v}" ${a.fr===v?'selected':''}>${l}</option>`).join('')}</select><span><button class="btn bs" data-run="${a.id}">عرض النتائج</button> <button class="ib" data-del="${a.id}" aria-label="حذف">${ic('trash')}</button></span></div></div>`).join(''):'<div class="empty"><b>مفيش بحث محفوظ</b>ابحث عن حاجة واضغط «نبّهني»</div>'}
+ ${'Notification' in window&&Notification.permission!=='granted'?'<button class="btn bs big" id="pushon" style="margin-bottom:8px">فعّل إشعارات المتصفح</button>':''}
  <button class="btn bp big" id="newal">${ic('plus')} تنبيه جديد</button>
  <p class="sub" style="margin-top:12px">التنبيه جوه التطبيق شغال دلوقتي: الجرس بيعدّ الوظائف الجديدة اللي بتطابق بحثك. تنبيهات تيليجرام والإيميل في المرحلة الجاية.</p>`}
 function vSaved(){const l=S.jobs.filter(j=>S.bm.has(j.id));return `<h2 style="margin:0 0 12px">المحفوظات</h2>`+(l.length?l.map(card).join(''):'<div class="empty"><b>مفيش وظايف محفوظة</b>اضغط على علامة الحفظ في أي وظيفة</div>')}
@@ -349,6 +351,7 @@ document.addEventListener('click',e=>{
  if(x=c('[data-open]')){open[x.dataset.open]=!open[x.dataset.open];const root=x.closest('#fb,#side');filterBody(root,root.id==='side'?S.f:F,root.id==='side');return}
  if(x=c('[data-st]')){const live=!!c('#side'),f=live?S.f:F,k=x.dataset.st;const fld=k.slice(0,4),d=k.endsWith('+')?1:-1;f[fld]=Math.max(0,Math.min(20,f[fld]+d));if(f.emin>f.emax)f[fld==='emin'?'emax':'emin']=f[fld];filterBody(live?$('#side'):$('#fb'),f,live);applyF(live);return}
  if(c('#notify')){const f=S.f;if(!f.q&&!activeCount(f)){toast('اختار كلمة بحث أو فلتر الأول');return}newAlert(f,autoName(f));toast('اتحفظ البحث. هيظهر في «بحثي المحفوظ»');return}
+ if(c('#pushon')){Notification.requestPermission().then(r=>{toast(r==='granted'?'تمام، هيجيلك إشعار لما تفتح الموقع وتنزل وظيفة جديدة':'الإشعارات مقفولة من إعدادات المتصفح');draw()});return}
  if(c('#newal')){S.f=emptyF();S.locText='';go('home');toast('اكتب بحثك واضغط «نبّهني» في النتايج');return}
  if(x=c('[data-tg]')){const a=S.al.find(a=>a.id===x.dataset.tg);a.on=!a.on;saveAlerts();draw();return}
  if(x=c('[data-del]')){S.al=S.al.filter(a=>a.id!==x.dataset.del);saveAlerts();draw();return}
