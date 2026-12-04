@@ -347,6 +347,9 @@ function saveAlerts(){ls.set('al',S.al)}
 function newAlert(f,name){S.al.unshift({id:Date.now().toString(36),name,f:JSON.parse(JSON.stringify(f)),fr:'now',on:true});saveAlerts()}
 function autoName(f){return [f.q,f.area.map(areaName)[0]||f.gov.map(govName)[0]].filter(Boolean).join(' – ')||'بحث جديد'}
 /* ---------- sheet ---------- */
+async function shareJob(j){const d={title:j.t,text:j.t,url:j.u};
+ try{if(navigator.share)await navigator.share(d);else{await navigator.clipboard.writeText(j.u);toast('اتنسخ الرابط')}}
+ catch(e){if(e&&e.name==='AbortError')return;try{await navigator.clipboard.writeText(j.u);toast('اتنسخ الرابط')}catch(_){prompt('انسخ الرابط',j.u)}}}
 function openSheet(id){
  const j=S.jobs.find(x=>x.id===id);if(!j)return;const L=jobLoc(j);
  $('#layer').innerHTML=`<div class="sheetbg" id="sbg"><div class="sheet" role="dialog" aria-label="تفاصيل"><div class="r1"><h2 style="margin:0;font-size:20px;overflow-wrap:anywhere">${esc(j.t)}</h2><button class="ib" id="sx" aria-label="إغلاق">${ic('close')}</button></div>
@@ -354,7 +357,7 @@ function openSheet(id){
  <div class="tags">${j.cat?`<span class="tag">${CAT[j.cat]}</span>`:''}${j.lv?`<span class="tag">${LVL[j.lv]}</span>`:''}${j.ex?`<span class="tag">${exTxt(j.ex)}</span>`:''}</div>
  ${j.s?`<p>${esc(j.s)}</p>`:''}<div class="sec" style="margin-top:8px">المصادر</div>${j.src.map(s=>`<div class="row"><span><i class="dot" style="background:${srcColor(s)}"></i> ${esc(s)}</span><a class="tag" href="${esc(j.u)}" target="_blank" rel="noopener">فتح ${ic('ext')}</a></div>`).join('')}
  <div class="acts" style="margin-top:12px"><a class="btn bp" href="${esc(j.u)}" target="_blank" rel="noopener">قدّم الآن</a><button class="btn bs" id="sshare">${ic('share')} مشاركة</button></div></div></div>`;
- $('#sshare').onclick=async()=>{const d={title:j.t,text:j.t,url:j.u};try{navigator.share?await navigator.share(d):(await navigator.clipboard.writeText(j.u),toast('اتنسخ الرابط'))}catch{}};
+ $('#sshare')._share=()=>shareJob(j);
 }
 /* ---------- events ---------- */
 function go(v){S.view=v;S.onlyNew=false;if(location.hash!=='#'+v)history.pushState(null,'','#'+v);draw();scrollTo(0,0)}
@@ -377,6 +380,7 @@ function handleTap(e){
    else return;
    filterBody(live?$('#side'):$('#fb'),f,live);applyF(live);return}
  }
+ if(x=c('#sshare')){const b=x;if(b._share)b._share();return}
  if(c('[data-ap]'))return;
  if(x=c('[data-bm]')){e.stopPropagation();const id=x.dataset.bm;S.bm.has(id)?S.bm.delete(id):S.bm.add(id);ls.set('bm',[...S.bm]);draw();return}
  if(x=c('[data-d]')){openSheet(x.dataset.d);return}
@@ -423,7 +427,7 @@ document.addEventListener('pointerup',e=>{
  try{handleTap(e)}catch(err){console.error(err)}
 },{passive:true});
 document.addEventListener('click',e=>{
- if(_tapped&&Date.now()-_tapped.t<900&&Math.abs(e.clientX-_tapped.x)<14&&Math.abs(e.clientY-_tapped.y)<14){_tapped=null;e.preventDefault();return}
+ if(_tapped&&Date.now()-_tapped.t<900&&Math.abs(e.clientX-_tapped.x)<14&&Math.abs(e.clientY-_tapped.y)<14){_tapped=null;const tl=e.target&&e.target.closest?e.target.closest('label.chip2'):null;if(tl)e.preventDefault();return}
  _tapped=null;
  if(e.detail===0)try{handleTap(e)}catch(err){console.error(err)}
 });
