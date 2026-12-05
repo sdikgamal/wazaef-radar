@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T18:51:51.398Z",
- "total": 1372,
- "new": 7,
+ "updated": "2026-12-05T18:56:11.213Z",
+ "total": 1373,
+ "new": 6,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 407,
+   "ms": 342,
    "sample": [
     "موظف استقبال",
     "محاسب",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 389,
-   "ms": 418,
+   "ms": 456,
    "sample": [
     "Hr Generalist Mar Group Egypt",
     "Warehouse Keeper Medical Store",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 279,
-   "ms": 27051,
+   "ms": 26739,
    "sample": [
     "مطلوب للتعيين فورًا بمصنع أثاث خشبي ومعدني – إنشاص الصناعية",
     "WE ARE HIRING! – فرصة شغل متتفوتش! 🚨",
@@ -46,25 +46,25 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1637,
+   "ms": 1192,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 18795,
+   "ms": 18837,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 631,
+   "ms": 549,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 20,
-   "ms": 318,
+   "ms": 335,
    "sample": [
     "رسميًا.. وزارة العمل تعلن عن 218 فرصة عمل في قبرص للمصريين",
     "عدد (15) وظيفة خالية بشركة بازوكا فرايد تشكن اند برجر في العبور بدون رسوم",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 531,
+   "ms": 364,
    "sample": [
     "مسؤول مبيعات خارجية للمواد المجمدة لدى سدرة بالجيزة",
     "مندوب دعاية ومبيعات بيطرية لدى لافيتا في ٦ أكتوبر",
@@ -104,23 +104,21 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1885,
+   "ms": 1985,
    "sample": []
   },
   "tanqeeb": {
    "ok": true,
-   "n": 3,
-   "ms": 2582,
+   "n": 1,
+   "ms": 1249,
    "sample": [
-    "Workers",
-    "Production workers for an Indomie factory in October with fixed shifts",
     "Production Worker"
    ]
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1766,
+   "ms": 1855,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -130,7 +128,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 56,
+   "ms": 43,
    "sample": [
     "Freelance Copywriter",
     "Full-Stack Developer",
@@ -139,10 +137,10 @@
   }
  },
  "stored": {
+  "Telegram: وظائف صعيد مصر": 34,
   "تنقيب": 103,
   "Telegram: EgyINCS": 22,
   "Telegram: وظائف طنطا": 49,
-  "Telegram: وظائف صعيد مصر": 33,
   "Telegram: فرص شغل": 31,
   "Telegram: Job offers": 17,
   "HireMeNow": 54,
