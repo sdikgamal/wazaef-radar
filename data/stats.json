@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T18:38:46.653Z",
- "total": 1361,
- "new": 5,
+ "updated": "2026-12-05T18:43:07.051Z",
+ "total": 1370,
+ "new": 14,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 803,
+   "ms": 868,
    "sample": [
     "موظف استقبال",
     "محاسب",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 389,
-   "ms": 461,
+   "ms": 439,
    "sample": [
     "Hr Generalist Mar Group Egypt",
     "Warehouse Keeper Medical Store",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 279,
-   "ms": 26858,
+   "ms": 26925,
    "sample": [
     "مطلوب للتعيين فورًا بمصنع أثاث خشبي ومعدني – إنشاص الصناعية",
     "WE ARE HIRING! – فرصة شغل متتفوتش! 🚨",
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 2342,
+   "ms": 1267,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 18501,
+   "ms": 18521,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 589,
+   "ms": 538,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 329,
+   "ms": 307,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 20,
-   "ms": 542,
+   "ms": 523,
    "sample": [
     "رسميًا.. وزارة العمل تعلن عن 218 فرصة عمل في قبرص للمصريين",
     "عدد (15) وظيفة خالية بشركة بازوكا فرايد تشكن اند برجر في العبور بدون رسوم",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 564,
+   "ms": 371,
    "sample": [
     "مسؤول مبيعات خارجية للمواد المجمدة لدى سدرة بالجيزة",
     "مندوب دعاية ومبيعات بيطرية لدى لافيتا في ٦ أكتوبر",
@@ -104,21 +104,23 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 2153,
+   "ms": 2078,
    "sample": []
   },
   "tanqeeb": {
    "ok": true,
-   "n": 1,
-   "ms": 1298,
+   "n": 10,
+   "ms": 6660,
    "sample": [
-    "Production Worker"
+    "Business Development Manager - Iraq",
+    "Turkish & English-Speaking Customer Advisor for Valeo",
+    "German & English-Speaking Customer Advisor for Valeo"
    ]
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1778,
+   "ms": 1792,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -128,7 +130,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 39,
+   "ms": 45,
    "sample": [
     "Freelance Copywriter",
     "Full-Stack Developer",
@@ -137,8 +139,8 @@
   }
  },
  "stored": {
+  "تنقيب": 101,
   "Telegram: EgyINCS": 22,
-  "تنقيب": 92,
   "Telegram: وظائف طنطا": 49,
   "Telegram: وظائف صعيد مصر": 33,
   "Telegram: فرص شغل": 31,
