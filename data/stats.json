@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T21:25:25.124Z",
- "total": 1394,
- "new": 5,
+ "updated": "2026-12-05T21:29:40.686Z",
+ "total": 1395,
+ "new": 6,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 142,
+   "ms": 150,
    "sample": [
     "الشركة المصرية لنقل الكهرباء 2026",
     "وزارة العمل تعلن عن 218 فرصة عمل في قبرص",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 389,
-   "ms": 760,
+   "ms": 410,
    "sample": [
     "Hr Generalist Mar Group Egypt",
     "Warehouse Keeper Medical Store",
@@ -31,12 +31,12 @@
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "telegram": {
    "ok": true,
    "n": 277,
-   "ms": 24718,
+   "ms": 24649,
    "sample": [
     "WE'RE HIRING: Work From Home US Financial Advisors (Inbound Closers) 🚀",
     "الموبايل اللي في إيدك ده ممكن يكون بداية مصدر دخل جديد ليك… بس إنت لسه متعرفش تستخدمه إزاي",
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 2388,
+   "ms": 2446,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 14361,
+   "ms": 14328,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 467,
+   "ms": 503,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 215,
+   "ms": 177,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 20,
-   "ms": 259,
+   "ms": 238,
    "sample": [
     "رسميًا.. وزارة العمل تعلن عن 218 فرصة عمل في قبرص للمصريين",
     "عدد (15) وظيفة خالية بشركة بازوكا فرايد تشكن اند برجر في العبور بدون رسوم",
@@ -94,23 +94,23 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 213,
+   "ms": 886,
    "sample": [
+    "فرص عمل للمصريين في قبرص براتب 2200 يورو",
     "مسؤول مبيعات خارجية للمواد المجمدة لدى سدرة بالجيزة",
-    "مندوب دعاية ومبيعات بيطرية لدى لافيتا في ٦ أكتوبر",
-    "مراقب إنتاج لدى أوفو مصر في ٦ أكتوبر"
+    "مندوب دعاية ومبيعات بيطرية لدى لافيتا في ٦ أكتوبر"
    ]
   },
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1099,
+   "ms": 1132,
    "sample": []
   },
   "tanqeeb": {
    "ok": true,
    "n": 1,
-   "ms": 1034,
+   "ms": 1058,
    "sample": [
     "Production Worker"
    ]
@@ -118,7 +118,7 @@
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1639,
+   "ms": 1634,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -128,7 +128,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 49,
+   "ms": 72,
    "sample": [
     "Freelance Copywriter",
     "Full-Stack Developer",
@@ -140,6 +140,7 @@
   "Telegram: وظائف طنطا": 52,
   "Telegram: هنوظفك": 42,
   "Telegram: فرص شغل": 35,
+  "إيجي جوب": 21,
   "تنقيب": 110,
   "HireMeNow": 56,
   "Telegram: وظائف.كوم": 21,
@@ -158,7 +159,6 @@
   "Telegram: وظائف مصر": 28,
   "وظائف العرب": 85,
   "Wuzzuf": 498,
-  "إيجي جوب": 20,
   "توظيفي": 1,
   "Thndr (وظائف الشركة)": 10,
   "Remotive (عن بعد)": 7,
