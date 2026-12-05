@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T18:47:30.145Z",
- "total": 1370,
- "new": 5,
+ "updated": "2026-12-05T18:51:51.398Z",
+ "total": 1372,
+ "new": 7,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 500,
+   "ms": 407,
    "sample": [
     "موظف استقبال",
     "محاسب",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 389,
-   "ms": 448,
+   "ms": 418,
    "sample": [
     "Hr Generalist Mar Group Egypt",
     "Warehouse Keeper Medical Store",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 279,
-   "ms": 27013,
+   "ms": 27051,
    "sample": [
     "مطلوب للتعيين فورًا بمصنع أثاث خشبي ومعدني – إنشاص الصناعية",
     "WE ARE HIRING! – فرصة شغل متتفوتش! 🚨",
@@ -46,25 +46,25 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 0,
+   "ms": 1,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 3020,
+   "ms": 1637,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 18899,
+   "ms": 18795,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 584,
+   "ms": 631,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 358,
+   "ms": 303,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 20,
-   "ms": 567,
+   "ms": 318,
    "sample": [
     "رسميًا.. وزارة العمل تعلن عن 218 فرصة عمل في قبرص للمصريين",
     "عدد (15) وظيفة خالية بشركة بازوكا فرايد تشكن اند برجر في العبور بدون رسوم",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 371,
+   "ms": 531,
    "sample": [
     "مسؤول مبيعات خارجية للمواد المجمدة لدى سدرة بالجيزة",
     "مندوب دعاية ومبيعات بيطرية لدى لافيتا في ٦ أكتوبر",
@@ -104,21 +104,23 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 2025,
+   "ms": 1885,
    "sample": []
   },
   "tanqeeb": {
    "ok": true,
-   "n": 1,
-   "ms": 1506,
+   "n": 3,
+   "ms": 2582,
    "sample": [
+    "Workers",
+    "Production workers for an Indomie factory in October with fixed shifts",
     "Production Worker"
    ]
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1761,
+   "ms": 1766,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -128,7 +130,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 55,
+   "ms": 56,
    "sample": [
     "Freelance Copywriter",
     "Full-Stack Developer",
@@ -137,7 +139,7 @@
   }
  },
  "stored": {
-  "تنقيب": 101,
+  "تنقيب": 103,
   "Telegram: EgyINCS": 22,
   "Telegram: وظائف طنطا": 49,
   "Telegram: وظائف صعيد مصر": 33,
