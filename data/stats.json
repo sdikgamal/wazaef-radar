@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T20:15:05.828Z",
+ "updated": "2026-12-05T20:19:47.576Z",
  "total": 1382,
- "new": 6,
+ "new": 5,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 541,
+   "ms": 486,
    "sample": [
     "وزارة العمل تعلن عن 218 فرصة عمل في قبرص",
     "موظف استقبال",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 389,
-   "ms": 1002,
+   "ms": 907,
    "sample": [
     "Hr Generalist Mar Group Egypt",
     "Warehouse Keeper Medical Store",
@@ -35,8 +35,8 @@
   },
   "telegram": {
    "ok": true,
-   "n": 278,
-   "ms": 25876,
+   "n": 277,
+   "ms": 25426,
    "sample": [
     "CONCENTRIX EGYPT IS HIRING! 🔥",
     "WE'RE HIRING: Work From Home US Financial Advisors (Inbound Closers) 🚀",
@@ -46,25 +46,25 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1402,
+   "ms": 1371,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 16653,
+   "ms": 16590,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 723,
+   "ms": 580,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 334,
+   "ms": 10619,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 20,
-   "ms": 494,
+   "ms": 5797,
    "sample": [
     "رسميًا.. وزارة العمل تعلن عن 218 فرصة عمل في قبرص للمصريين",
     "عدد (15) وظيفة خالية بشركة بازوكا فرايد تشكن اند برجر في العبور بدون رسوم",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 715,
+   "ms": 515,
    "sample": [
     "مسؤول مبيعات خارجية للمواد المجمدة لدى سدرة بالجيزة",
     "مندوب دعاية ومبيعات بيطرية لدى لافيتا في ٦ أكتوبر",
@@ -104,7 +104,7 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1944,
+   "ms": 1518,
    "sample": []
   },
   "tanqeeb": {
@@ -115,7 +115,7 @@
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1947,
+   "ms": 1862,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 100,
+   "ms": 47,
    "sample": [
     "Freelance Copywriter",
     "Full-Stack Developer",
