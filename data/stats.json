@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T21:04:05.582Z",
+ "updated": "2026-12-05T21:08:20.030Z",
  "total": 1393,
- "new": 12,
+ "new": 5,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 506,
+   "ms": 354,
    "sample": [
     "الشركة المصرية لنقل الكهرباء 2026",
     "وزارة العمل تعلن عن 218 فرصة عمل في قبرص",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 389,
-   "ms": 372,
+   "ms": 456,
    "sample": [
     "Hr Generalist Mar Group Egypt",
     "Warehouse Keeper Medical Store",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 276,
-   "ms": 24874,
+   "ms": 24760,
    "sample": [
     "WE'RE HIRING: Work From Home US Financial Advisors (Inbound Closers) 🚀",
     "الموبايل اللي في إيدك ده ممكن يكون بداية مصدر دخل جديد ليك… بس إنت لسه متعرفش تستخدمه إزاي",
@@ -46,25 +46,25 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 0,
+   "ms": 1,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 978,
+   "ms": 1390,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 14498,
+   "ms": 14783,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 326,
+   "ms": 573,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 235,
+   "ms": 291,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 20,
-   "ms": 480,
+   "ms": 193,
    "sample": [
     "رسميًا.. وزارة العمل تعلن عن 218 فرصة عمل في قبرص للمصريين",
     "عدد (15) وظيفة خالية بشركة بازوكا فرايد تشكن اند برجر في العبور بدون رسوم",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 314,
+   "ms": 342,
    "sample": [
     "مسؤول مبيعات خارجية للمواد المجمدة لدى سدرة بالجيزة",
     "مندوب دعاية ومبيعات بيطرية لدى لافيتا في ٦ أكتوبر",
@@ -104,23 +104,21 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1215,
+   "ms": 1090,
    "sample": []
   },
   "tanqeeb": {
    "ok": true,
-   "n": 8,
-   "ms": 4755,
+   "n": 1,
+   "ms": 865,
    "sample": [
-    "Customer Service Representative",
-    "Your job at the biggest factories in October - filling and packaging",
-    "Part-Time Sales Representatives ndash; Consulting amp; Training Services"
+    "Production Worker"
    ]
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1643,
+   "ms": 1632,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -130,7 +128,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 41,
+   "ms": 63,
    "sample": [
     "Freelance Copywriter",
     "Full-Stack Developer",
