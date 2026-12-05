@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T22:19:41.213Z",
- "total": 1401,
- "new": 5,
+ "updated": "2026-12-05T22:24:21.361Z",
+ "total": 1402,
+ "new": 6,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 574,
+   "ms": 458,
    "sample": [
     "شركة طاقة للبترول في مصر والسعودية 2026",
     "الشركة المصرية لنقل الكهرباء 2026",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 389,
-   "ms": 1315,
+   "ms": 432,
    "sample": [
     "Hr Generalist Mar Group Egypt",
     "Warehouse Keeper Medical Store",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "serpapi": {
    "ok": false,
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 276,
-   "ms": 25579,
+   "ms": 25485,
    "sample": [
     "WE'RE HIRING: Work From Home US Financial Advisors (Inbound Closers) 🚀",
     "الموبايل اللي في إيدك ده ممكن يكون بداية مصدر دخل جديد ليك… بس إنت لسه متعرفش تستخدمه إزاي",
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1148,
+   "ms": 921,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 16577,
+   "ms": 17259,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 587,
+   "ms": 591,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 325,
+   "ms": 217,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 20,
-   "ms": 340,
+   "ms": 468,
    "sample": [
     "رسميًا.. وزارة العمل تعلن عن 218 فرصة عمل في قبرص للمصريين",
     "عدد (15) وظيفة خالية بشركة بازوكا فرايد تشكن اند برجر في العبور بدون رسوم",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 552,
+   "ms": 618,
    "sample": [
     "فرص عمل للمصريين في قبرص براتب 2200 يورو",
     "مسؤول مبيعات خارجية للمواد المجمدة لدى سدرة بالجيزة",
@@ -104,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1466,
+   "ms": 1506,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27692
+   "ms": 27613
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1846,
+   "ms": 2001,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 54,
+   "ms": 72,
    "sample": [
     "Freelance Copywriter",
     "Full-Stack Developer",
@@ -134,11 +134,11 @@
   }
  },
  "stored": {
+  "Telegram: فرص شغل": 36,
   "Telegram: وظائف هندسية": 21,
   "HireMeNow": 57,
   "Telegram: وظائف طنطا": 52,
   "Telegram: هنوظفك": 42,
-  "Telegram: فرص شغل": 35,
   "إيجي جوب": 21,
   "تنقيب": 110,
   "Telegram: وظائف.كوم": 21,
