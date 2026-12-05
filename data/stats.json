@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T02:16:27.111Z",
- "total": 1105,
- "new": 32,
+ "updated": "2026-12-05T02:21:36.631Z",
+ "total": 1110,
+ "new": 10,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 473,
+   "ms": 383,
    "sample": [
     "اخصائي مشتريات",
     "مودريتور",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 389,
-   "ms": 742,
+   "ms": 775,
    "sample": [
     "Hr Generalist Mar Group Egypt",
     "Warehouse Keeper Medical Store",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "serpapi": {
    "ok": false,
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 272,
-   "ms": 26802,
+   "ms": 26794,
    "sample": [
     "مطلوب للتعيين فورًا بمصنع أثاث خشبي ومعدني – إنشاص الصناعية",
     "مطلوب Sales Promoters للعمل بشركة رائدة!",
@@ -52,23 +52,23 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 4458,
+   "ms": 1303,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
-   "n": 7,
-   "ms": 34424,
+   "n": 5,
+   "ms": 34333,
    "sample": [
-    "وظيفة محاسب تكاليف حديث التخرج - الاسكندرية",
-    "وظائف محامي شركات فى الجيزة",
-    "وظيفة محامي – قسم تأسيس الشركات"
+    "وظائف الاسكندرية - مطلوب سكرتارية (حديثة التخرج)",
+    "وظائف اكتوبر - مطلوب أفراد أمن فى شركة كان ستار للأمن والحراسة",
+    "وظائف الاسماعيلية - مطلوب مدخل بيانات فى شركة الكرنك للملابس الجاهزة Karnak Garments"
    ]
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 551,
+   "ms": 585,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -78,7 +78,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 10277,
+   "ms": 383,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -88,7 +88,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 20,
-   "ms": 11037,
+   "ms": 329,
    "sample": [
     "عدد (15) وظيفة خالية بشركة بازوكا فرايد تشكن اند برجر في العبور بدون رسوم",
     "وظائف وزارة العمل توفير 11562 فرصة عمل في 116 شركة بالقطاع الخاص ووظائف لذوي الهمم برواتب مجزية وتأمينات",
@@ -98,7 +98,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 1091,
+   "ms": 559,
    "sample": [
     "مسؤول مبيعات خارجية للمواد المجمدة لدى سدرة بالجيزة",
     "مندوب دعاية ومبيعات بيطرية لدى لافيتا في ٦ أكتوبر",
@@ -108,25 +108,21 @@
   "tawzeefy": {
    "ok": true,
    "n": 1,
-   "ms": 2486,
+   "ms": 2765,
    "sample": [
     "وظائف شركة REGYPT العقارية 2026 في المعادي – 3 فرص للخريجين"
    ]
   },
   "tanqeeb": {
    "ok": true,
-   "n": 20,
-   "ms": 12010,
-   "sample": [
-    "Recruitment Specialist - experience in Food & Beverages",
-    "Accountant (Experience in the Food & Beverages sector)",
-    "Restaurant Manager"
-   ]
+   "n": 0,
+   "ms": 708,
+   "sample": []
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1751,
+   "ms": 1737,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -136,7 +132,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 92,
+   "ms": 70,
    "sample": [
     "Freelance Copywriter",
     "Full-Stack Developer",
@@ -145,7 +141,7 @@
   }
  },
  "stored": {
-  "وظائف العرب": 52,
+  "وظائف العرب": 57,
   "تنقيب": 44,
   "Wuzzuf": 498,
   "Telegram: فرص شغل": 19,
