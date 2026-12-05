@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T19:55:39.848Z",
- "total": 1379,
+ "updated": "2026-12-05T20:00:18.112Z",
+ "total": 1380,
  "new": 6,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 428,
+   "ms": 5868,
    "sample": [
     "وزارة العمل تعلن عن 218 فرصة عمل في قبرص",
     "موظف استقبال",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 389,
-   "ms": 382,
+   "ms": 456,
    "sample": [
     "Hr Generalist Mar Group Egypt",
     "Warehouse Keeper Medical Store",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 278,
-   "ms": 25273,
+   "ms": 25232,
    "sample": [
     "CONCENTRIX EGYPT IS HIRING! 🔥",
     "WE'RE HIRING: Work From Home US Financial Advisors (Inbound Closers) 🚀",
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1841,
+   "ms": 1919,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 16025,
+   "ms": 16074,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 734,
+   "ms": 763,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 328,
+   "ms": 390,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 20,
-   "ms": 289,
+   "ms": 354,
    "sample": [
     "رسميًا.. وزارة العمل تعلن عن 218 فرصة عمل في قبرص للمصريين",
     "عدد (15) وظيفة خالية بشركة بازوكا فرايد تشكن اند برجر في العبور بدون رسوم",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 327,
+   "ms": 306,
    "sample": [
     "مسؤول مبيعات خارجية للمواد المجمدة لدى سدرة بالجيزة",
     "مندوب دعاية ومبيعات بيطرية لدى لافيتا في ٦ أكتوبر",
@@ -104,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1451,
+   "ms": 1306,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27306
+   "ms": 27326
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1738,
+   "ms": 1741,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 35,
+   "ms": 87,
    "sample": [
     "Freelance Copywriter",
     "Full-Stack Developer",
@@ -134,13 +134,13 @@
   }
  },
  "stored": {
+  "Telegram: وظائف طنطا": 50,
   "Telegram: فرص شغل": 33,
   "Telegram: هنوظفك": 41,
   "Telegram: وظائف صعيد مصر": 35,
   "HireMeNow": 55,
   "تنقيب": 103,
   "Telegram: EgyINCS": 22,
-  "Telegram: وظائف طنطا": 49,
   "Telegram: Job offers": 17,
   "Telegram: سيراس": 137,
   "Telegram: إيجينكس تدريب": 14,
