@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T19:51:01.305Z",
- "total": 1378,
- "new": 5,
+ "updated": "2026-12-05T19:55:39.848Z",
+ "total": 1379,
+ "new": 6,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 934,
+   "ms": 428,
    "sample": [
     "وزارة العمل تعلن عن 218 فرصة عمل في قبرص",
     "موظف استقبال",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 389,
-   "ms": 509,
+   "ms": 382,
    "sample": [
     "Hr Generalist Mar Group Egypt",
     "Warehouse Keeper Medical Store",
@@ -35,8 +35,8 @@
   },
   "telegram": {
    "ok": true,
-   "n": 279,
-   "ms": 25292,
+   "n": 278,
+   "ms": 25273,
    "sample": [
     "CONCENTRIX EGYPT IS HIRING! 🔥",
     "WE'RE HIRING: Work From Home US Financial Advisors (Inbound Closers) 🚀",
@@ -46,25 +46,25 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1175,
+   "ms": 1841,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 16028,
+   "ms": 16025,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 860,
+   "ms": 734,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 406,
+   "ms": 328,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 20,
-   "ms": 400,
+   "ms": 289,
    "sample": [
     "رسميًا.. وزارة العمل تعلن عن 218 فرصة عمل في قبرص للمصريين",
     "عدد (15) وظيفة خالية بشركة بازوكا فرايد تشكن اند برجر في العبور بدون رسوم",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 289,
+   "ms": 327,
    "sample": [
     "مسؤول مبيعات خارجية للمواد المجمدة لدى سدرة بالجيزة",
     "مندوب دعاية ومبيعات بيطرية لدى لافيتا في ٦ أكتوبر",
@@ -104,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1317,
+   "ms": 1451,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27437
+   "ms": 27306
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1775,
+   "ms": 1738,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 131,
+   "ms": 35,
    "sample": [
     "Freelance Copywriter",
     "Full-Stack Developer",
@@ -134,10 +134,10 @@
   }
  },
  "stored": {
+  "Telegram: فرص شغل": 33,
   "Telegram: هنوظفك": 41,
   "Telegram: وظائف صعيد مصر": 35,
   "HireMeNow": 55,
-  "Telegram: فرص شغل": 32,
   "تنقيب": 103,
   "Telegram: EgyINCS": 22,
   "Telegram: وظائف طنطا": 49,
