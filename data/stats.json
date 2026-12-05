@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T05:54:57.103Z",
- "total": 1138,
- "new": 5,
+ "updated": "2026-12-05T05:59:51.063Z",
+ "total": 1139,
+ "new": 6,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 2391,
+   "ms": 5778,
    "sample": [
     "اخصائي مشتريات",
     "مودريتور",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 389,
-   "ms": 495,
+   "ms": 447,
    "sample": [
     "Hr Generalist Mar Group Egypt",
     "Warehouse Keeper Medical Store",
@@ -31,12 +31,12 @@
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "telegram": {
    "ok": true,
    "n": 272,
-   "ms": 25417,
+   "ms": 25739,
    "sample": [
     "مطلوب للتعيين فورًا بمصنع أثاث خشبي ومعدني – إنشاص الصناعية",
     "مطلوب Sales Promoters للعمل بشركة رائدة!",
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1032,
+   "ms": 2041,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 19678,
+   "ms": 19907,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 534,
+   "ms": 540,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 379,
+   "ms": 2164,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 20,
-   "ms": 10465,
+   "ms": 2135,
    "sample": [
     "عدد (15) وظيفة خالية بشركة بازوكا فرايد تشكن اند برجر في العبور بدون رسوم",
     "وظائف وزارة العمل توفير 11562 فرصة عمل في 116 شركة بالقطاع الخاص ووظائف لذوي الهمم برواتب مجزية وتأمينات",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 558,
+   "ms": 560,
    "sample": [
     "مسؤول مبيعات خارجية للمواد المجمدة لدى سدرة بالجيزة",
     "مندوب دعاية ومبيعات بيطرية لدى لافيتا في ٦ أكتوبر",
@@ -104,7 +104,7 @@
   "tawzeefy": {
    "ok": true,
    "n": 1,
-   "ms": 1690,
+   "ms": 2583,
    "sample": [
     "وظائف شركة REGYPT العقارية 2026 في المعادي – 3 فرص للخريجين"
    ]
@@ -112,12 +112,12 @@
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27649
+   "ms": 27671
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1777,
+   "ms": 1842,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -127,7 +127,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 51,
+   "ms": 97,
    "sample": [
     "Freelance Copywriter",
     "Full-Stack Developer",
@@ -136,13 +136,13 @@
   }
  },
  "stored": {
+  "Telegram: سيراس": 72,
   "وظائف العرب": 75,
   "تنقيب": 54,
   "Wuzzuf": 498,
   "Telegram: فرص شغل": 19,
   "إيجي جوب": 20,
   "Telegram: هنوظفك": 29,
-  "Telegram: سيراس": 71,
   "Telegram: وظائف طنطا": 24,
   "Telegram: وظائف هندسية": 17,
   "Telegram: وظائف بنها": 16,
