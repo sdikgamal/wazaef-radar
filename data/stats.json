@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T14:39:14.749Z",
- "total": 1726,
- "new": 5,
+ "updated": "2026-12-06T14:43:55.383Z",
+ "total": 1727,
+ "new": 6,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 828,
+   "ms": 385,
    "sample": [
     "شركة طاقة للبترول في مصر والسعودية 2026",
     "الشركة المصرية لنقل الكهرباء 2026",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 394,
-   "ms": 865,
+   "ms": 749,
    "sample": [
     "Technical Office Engineer Mobica",
     "Junior Gl Accountant Aswaq",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 276,
-   "ms": 25707,
+   "ms": 25647,
    "sample": [
     "We’re Hiring | Reel Content Creator – AI Storytelling",
     "مطلوب Social Media Specialist بشركة Era Solutions",
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1151,
+   "ms": 1744,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 16514,
+   "ms": 16551,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 639,
+   "ms": 541,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 390,
+   "ms": 417,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 19,
-   "ms": 549,
+   "ms": 275,
    "sample": [
     "رسميًا.. وزارة العمل تعلن عن 218 فرصة عمل في قبرص للمصريين",
     "عدد (15) وظيفة خالية بشركة بازوكا فرايد تشكن اند برجر في العبور بدون رسوم",
@@ -104,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1718,
+   "ms": 1715,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27711
+   "ms": 27675
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1836,
+   "ms": 1810,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 51,
+   "ms": 107,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -134,11 +134,11 @@
   }
  },
  "stored": {
+  "Telegram: فرص شغل": 55,
   "Telegram: هنوظفك": 49,
   "Telegram: وظائف طنطا": 67,
   "وظائف العرب": 126,
   "Telegram: وظائف هندسية": 27,
-  "Telegram: فرص شغل": 54,
   "Telegram: Job offers": 18,
   "Telegram: سيراس": 223,
   "Telegram: وظائف صعيد مصر": 39,
