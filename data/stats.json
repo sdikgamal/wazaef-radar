@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T21:59:33.562Z",
- "total": 1859,
- "new": 5,
+ "updated": "2026-12-06T22:04:40.985Z",
+ "total": 1861,
+ "new": 7,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 349,
+   "ms": 10470,
    "sample": [
     "وزارة الموارد المائية والري 2026 | مطلوب فنيين وحرفيين وسائقين",
     "شركة روتو",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 394,
-   "ms": 518,
+   "ms": 1202,
    "sample": [
     "Technical Office Engineer Mobica",
     "Junior Gl Accountant Aswaq",
@@ -26,17 +26,17 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "telegram": {
    "ok": true,
-   "n": 273,
-   "ms": 25563,
+   "n": 274,
+   "ms": 25831,
    "sample": [
     "فرصة عمل دولية لدى الأمم المتحدة – مترجم ميداني للغة العربية",
     "WE’RE HIRING | Social Media Specialist & Moderator",
@@ -46,25 +46,25 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 4259,
+   "ms": 1452,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 17152,
+   "ms": 16750,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 609,
+   "ms": 585,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 10649,
+   "ms": 347,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 21,
-   "ms": 10445,
+   "ms": 475,
    "sample": [
     "وظائف سنتر شاهين: فرص عمل جديدة بمرتبات مميزة وعروض التعيين",
     "وظائف جامعة الأزهر: مطلوب موظفون بنظام الندب في كلية الشريعة والقانون بالدقهلية تفهنا الأشراف",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 626,
+   "ms": 523,
    "sample": [
     "فني صيانة موبايلات لدى أوبو في العجمي بالإسكندرية",
     "مساعد مدير حجوزات لدى نوفوتيل في مرسى علم",
@@ -104,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 5161,
+   "ms": 1556,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27726
+   "ms": 27712
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 2106,
+   "ms": 1900,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 90,
+   "ms": 59,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -134,10 +134,10 @@
   }
  },
  "stored": {
+  "Telegram: فرص شغل": 65,
   "Telegram: هنوظفك": 57,
   "تنقيب": 172,
   "Telegram: وظائف صعيد مصر": 43,
-  "Telegram: فرص شغل": 63,
   "إيجيبتي جوبز": 24,
   "Telegram: سيراس": 257,
   "HireMeNow": 79,
