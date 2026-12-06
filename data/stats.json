@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T03:32:33.734Z",
- "total": 1544,
- "new": 8,
+ "updated": "2026-12-06T03:37:33.999Z",
+ "total": 1546,
+ "new": 7,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 436,
+   "ms": 10408,
    "sample": [
     "شركة طاقة للبترول في مصر والسعودية 2026",
     "الشركة المصرية لنقل الكهرباء 2026",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 394,
-   "ms": 832,
+   "ms": 1747,
    "sample": [
     "Technical Office Engineer Mobica",
     "Junior Gl Accountant Aswaq",
@@ -26,17 +26,17 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "telegram": {
    "ok": true,
    "n": 277,
-   "ms": 26458,
+   "ms": 26341,
    "sample": [
     "الموبايل اللي في إيدك ده ممكن يكون بداية مصدر دخل جديد ليك… بس إنت لسه متعرفش تستخدمه إزاي",
     "We're Hiring | Graphic Design Professionals",
@@ -46,29 +46,28 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1559,
+   "ms": 1283,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
-   "n": 3,
-   "ms": 34639,
+   "n": 2,
+   "ms": 34124,
    "sample": [
-    "مطلوب مهندس مكتب فني مدني",
-    "وظائف محاسب فى شركة السراج استورز",
-    "محاسبات وأعمال إدارية"
+    "وظائف مصمم جرافيك فى دمياط الجديدة",
+    "مندوب مبيعات تجزئة (مواد غذائية)"
    ]
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 674,
+   "ms": 719,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -78,7 +77,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 243,
+   "ms": 411,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -88,7 +87,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 19,
-   "ms": 301,
+   "ms": 406,
    "sample": [
     "رسميًا.. وزارة العمل تعلن عن 218 فرصة عمل في قبرص للمصريين",
     "عدد (15) وظيفة خالية بشركة بازوكا فرايد تشكن اند برجر في العبور بدون رسوم",
@@ -98,7 +97,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 864,
+   "ms": 818,
    "sample": [
     "فني صيانة موبايلات لدى أوبو في العجمي بالإسكندرية",
     "مساعد مدير حجوزات لدى نوفوتيل في مرسى علم",
@@ -108,18 +107,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1844,
+   "ms": 1796,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 28234
+   "ms": 28327
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 2056,
+   "ms": 1890,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -129,7 +128,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 128,
+   "ms": 134,
    "sample": [
     "Freelance Copywriter",
     "Full-Stack Developer",
@@ -138,7 +137,7 @@
   }
  },
  "stored": {
-  "وظائف العرب": 113,
+  "وظائف العرب": 115,
   "Telegram: فرص شغل": 39,
   "Wuzzuf": 598,
   "Telegram: شغلانة": 19,
