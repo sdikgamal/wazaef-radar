@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T17:38:57.344Z",
- "total": 1786,
- "new": 7,
+ "updated": "2026-12-06T18:29:01.977Z",
+ "total": 1812,
+ "new": 31,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 5331,
+   "ms": 383,
    "sample": [
     "الأزهر الشريف يطلق منصة مجانية لتحفيظ القرآن الكريم أونلاين لـ5000 مصري من الأطفال والكبار",
     "شركة تيتان الروسية",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 394,
-   "ms": 503,
+   "ms": 476,
    "sample": [
     "Technical Office Engineer Mobica",
     "Junior Gl Accountant Aswaq",
@@ -36,35 +36,38 @@
   "telegram": {
    "ok": true,
    "n": 276,
-   "ms": 25049,
+   "ms": 26947,
    "sample": [
-    "صباح الخير ❤️",
     "مطلوب | مندوبين مبيعات",
-    "تعلن شركة Egypt VIP عن فتح باب التعيين للوظائف التالية للانضمام إلى كوادرنا المتميزة:"
+    "تعلن شركة Egypt VIP عن فتح باب التعيين للوظائف التالية للانضمام إلى كوادرنا المتميزة:",
+    "اتعلم الذكاء الاصطناعي مجانًا من بيتك وباللغة العربية 🤖✨"
    ]
   },
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 0,
+   "ms": 1,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 2071,
+   "ms": 1269,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
-   "n": 0,
-   "ms": 14603,
-   "sample": []
+   "n": 2,
+   "ms": 28138,
+   "sample": [
+    "وظيفة سائق خاص فى الشيخ زايد، 6 أكتوبر",
+    "وظائف مصر - مطلوب مندوب مبيعات خارجية (Outdoor Sales Representatives)"
+   ]
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 382,
+   "ms": 633,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +77,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 158,
+   "ms": 380,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +87,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 19,
-   "ms": 190,
+   "ms": 345,
    "sample": [
     "رسميًا.. وزارة العمل تعلن عن 218 فرصة عمل في قبرص للمصريين",
     "عدد (15) وظيفة خالية بشركة بازوكا فرايد تشكن اند برجر في العبور بدون رسوم",
@@ -94,7 +97,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 231,
+   "ms": 1308,
    "sample": [
     "فني صيانة موبايلات لدى أوبو في العجمي بالإسكندرية",
     "مساعد مدير حجوزات لدى نوفوتيل في مرسى علم",
@@ -104,18 +107,23 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1128,
+   "ms": 5756,
    "sample": []
   },
   "tanqeeb": {
-   "ok": false,
-   "error": "no urls",
-   "ms": 27381
+   "ok": true,
+   "n": 20,
+   "ms": 12199,
+   "sample": [
+    "Operations Specialist",
+    "Human Resources Manager - HR Manager",
+    "Technical Sales Engineer lead"
+   ]
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1718,
+   "ms": 1870,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +133,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 51,
+   "ms": 79,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -134,10 +142,11 @@
   }
  },
  "stored": {
-  "Telegram: سيراس": 251,
-  "Telegram: فرص شغل": 59,
-  "Telegram: وظائف صعيد مصر": 41,
-  "Telegram: هنوظفك": 51,
+  "Telegram: فرص شغل": 60,
+  "تنقيب": 153,
+  "Telegram: هنوظفك": 52,
+  "Telegram: وظائف صعيد مصر": 42,
+  "Telegram: سيراس": 252,
   "Telegram: شغلانة": 21,
   "Telegram: وظائف هندسية": 30,
   "Telegram: Job offers": 19,
@@ -145,12 +154,11 @@
   "Telegram: وظائف مالية ومحاسبية": 21,
   "HireMeNow": 72,
   "Telegram: وظائف طنطا": 67,
-  "وظائف العرب": 126,
+  "وظائف العرب": 128,
   "Telegram: وظائف بنها": 25,
   "Telegram: وظائف فرصنا": 22,
   "Telegram: وظائف مصر": 36,
   "Telegram: وظائف.كوم": 22,
-  "تنقيب": 133,
   "Wuzzuf": 598,
   "إيجي جوب": 31,
   "Telegram: EgyINCS": 22,
