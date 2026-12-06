@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T09:24:21.624Z",
+ "updated": "2026-12-06T09:29:10.913Z",
  "total": 1609,
- "new": 19,
+ "new": 5,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 255,
+   "ms": 171,
    "sample": [
     "شركة طاقة للبترول في مصر والسعودية 2026",
     "الشركة المصرية لنقل الكهرباء 2026",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 394,
-   "ms": 464,
+   "ms": 428,
    "sample": [
     "Technical Office Engineer Mobica",
     "Junior Gl Accountant Aswaq",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 275,
-   "ms": 24816,
+   "ms": 25008,
    "sample": [
     "فرصة للانضمام إلى طاقم الضيافة الجوية بشركة مصر للطيران | EgyptAir",
     "مطلوب Social Media Moderator للعمل",
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 735,
+   "ms": 1095,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 16670,
+   "ms": 16718,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 537,
+   "ms": 421,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 2117,
+   "ms": 172,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 19,
-   "ms": 10328,
+   "ms": 191,
    "sample": [
     "رسميًا.. وزارة العمل تعلن عن 218 فرصة عمل في قبرص للمصريين",
     "عدد (15) وظيفة خالية بشركة بازوكا فرايد تشكن اند برجر في العبور بدون رسوم",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 212,
+   "ms": 2215,
    "sample": [
     "فني صيانة موبايلات لدى أوبو في العجمي بالإسكندرية",
     "مساعد مدير حجوزات لدى نوفوتيل في مرسى علم",
@@ -104,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1514,
+   "ms": 1229,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27421
+   "ms": 27417
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1869,
+   "ms": 1635,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 79,
+   "ms": 35,
    "sample": [
     "Freelance Copywriter",
     "Full-Stack Developer",
