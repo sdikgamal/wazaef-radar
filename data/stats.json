@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T15:55:14.246Z",
- "total": 1762,
- "new": 6,
+ "updated": "2026-12-06T15:59:55.940Z",
+ "total": 1764,
+ "new": 7,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 539,
+   "ms": 483,
    "sample": [
     "شركة طاقة للبترول في مصر والسعودية 2026",
     "الشركة المصرية لنقل الكهرباء 2026",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 394,
-   "ms": 575,
+   "ms": 501,
    "sample": [
     "Technical Office Engineer Mobica",
     "Junior Gl Accountant Aswaq",
@@ -35,8 +35,8 @@
   },
   "telegram": {
    "ok": true,
-   "n": 275,
-   "ms": 25660,
+   "n": 276,
+   "ms": 25887,
    "sample": [
     "مطلوب Social Media Specialist بشركة Era Solutions",
     "صباح الخير ❤️",
@@ -46,25 +46,25 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1413,
+   "ms": 2485,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 17298,
+   "ms": 17097,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 525,
+   "ms": 472,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 454,
+   "ms": 286,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 19,
-   "ms": 321,
+   "ms": 381,
    "sample": [
     "رسميًا.. وزارة العمل تعلن عن 218 فرصة عمل في قبرص للمصريين",
     "عدد (15) وظيفة خالية بشركة بازوكا فرايد تشكن اند برجر في العبور بدون رسوم",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 574,
+   "ms": 424,
    "sample": [
     "فني صيانة موبايلات لدى أوبو في العجمي بالإسكندرية",
     "مساعد مدير حجوزات لدى نوفوتيل في مرسى علم",
@@ -104,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1843,
+   "ms": 2620,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27943
+   "ms": 27882
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 2053,
+   "ms": 1927,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 159,
+   "ms": 85,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -134,13 +134,13 @@
   }
  },
  "stored": {
+  "Telegram: وظائف هندسية": 30,
   "Telegram: فرص شغل": 57,
   "Telegram: سيراس": 249,
   "Telegram: Job offers": 19,
   "Telegram: وظائف صعيد مصر": 40,
   "Telegram: وظايف يوميا": 15,
   "Telegram: هنوظفك": 50,
-  "Telegram: وظائف هندسية": 28,
   "Telegram: وظائف مالية ومحاسبية": 21,
   "Telegram: وظائف طنطا": 67,
   "وظائف العرب": 126,
