@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T18:59:59.810Z",
- "total": 1835,
+ "updated": "2026-12-06T19:04:22.808Z",
+ "total": 1836,
  "new": 6,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 711,
+   "ms": 698,
    "sample": [
     "الأزهر الشريف يطلق منصة مجانية لتحفيظ القرآن الكريم أونلاين لـ5000 مصري من الأطفال والكبار",
     "شركة تيتان الروسية",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 394,
-   "ms": 475,
+   "ms": 473,
    "sample": [
     "Technical Office Engineer Mobica",
     "Junior Gl Accountant Aswaq",
@@ -31,16 +31,16 @@
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "telegram": {
    "ok": true,
-   "n": 276,
-   "ms": 27158,
+   "n": 275,
+   "ms": 27188,
    "sample": [
-    "مطلوب | مندوبين مبيعات",
-    "تعلن شركة Egypt VIP عن فتح باب التعيين للوظائف التالية للانضمام إلى كوادرنا المتميزة:",
-    "اتعلم الذكاء الاصطناعي مجانًا من بيتك وباللغة العربية 🤖✨"
+    "اتعلم الذكاء الاصطناعي مجانًا من بيتك وباللغة العربية 🤖✨",
+    "فرصة عمل عن بُعد من مصر | Junior Video Editor",
+    "We're Hiring at AMIT Learning!"
    ]
   },
   "custom": {
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 2964,
+   "ms": 1875,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 18692,
+   "ms": 18779,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 537,
+   "ms": 599,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 500,
+   "ms": 317,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 19,
-   "ms": 314,
+   "ms": 292,
    "sample": [
     "إعلان وظائف وزارة الموارد المائية والري: عدد (213) وظيفة خالية بقطاع المياه الجوفية لجنوب الصحراء الغربية",
     "رسميًا.. وزارة العمل تعلن عن 218 فرصة عمل في قبرص للمصريين",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 649,
+   "ms": 680,
    "sample": [
     "فني صيانة موبايلات لدى أوبو في العجمي بالإسكندرية",
     "مساعد مدير حجوزات لدى نوفوتيل في مرسى علم",
@@ -104,15 +104,14 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 3755,
+   "ms": 2963,
    "sample": []
   },
   "tanqeeb": {
    "ok": true,
-   "n": 3,
-   "ms": 2619,
+   "n": 2,
+   "ms": 2019,
    "sample": [
-    "Executive Secretary",
     "Senior System Admin",
     "Associate Service Desk Analyst"
    ]
@@ -120,7 +119,7 @@
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1781,
+   "ms": 1795,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -130,7 +129,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 47,
+   "ms": 50,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -140,11 +139,11 @@
  },
  "stored": {
   "تنقيب": 172,
+  "Telegram: هنوظفك": 53,
   "Telegram: إيجينكس": 15,
   "Telegram: EgyINCS": 23,
   "إيجيبتي جوبز": 22,
   "Telegram: فرص شغل": 60,
-  "Telegram: هنوظفك": 52,
   "Telegram: وظائف صعيد مصر": 42,
   "Telegram: سيراس": 252,
   "Telegram: شغلانة": 21,
