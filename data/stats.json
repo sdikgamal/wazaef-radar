@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T07:50:04.026Z",
- "total": 1577,
- "new": 6,
+ "updated": "2026-12-06T08:19:22.700Z",
+ "total": 1590,
+ "new": 18,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 5670,
+   "ms": 967,
    "sample": [
     "شركة طاقة للبترول في مصر والسعودية 2026",
     "الشركة المصرية لنقل الكهرباء 2026",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 394,
-   "ms": 443,
+   "ms": 418,
    "sample": [
     "Technical Office Engineer Mobica",
     "Junior Gl Accountant Aswaq",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 276,
-   "ms": 26497,
+   "ms": 25217,
    "sample": [
     "الموبايل اللي في إيدك ده ممكن يكون بداية مصدر دخل جديد ليك… بس إنت لسه متعرفش تستخدمه إزاي",
     "We're Hiring | Graphic Design Professionals",
@@ -46,25 +46,29 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1684,
+   "ms": 2220,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
-   "n": 0,
-   "ms": 21932,
-   "sample": []
+   "n": 3,
+   "ms": 23107,
+   "sample": [
+    "وظائف بدر - مطلوب أفراد أمن فى جامعة المدينة",
+    "وظائف مهندس مكتب فني (مدني)",
+    "مطلوب محامي أو محامية (حديث التخرج)"
+   ]
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 486,
+   "ms": 448,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +78,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 517,
+   "ms": 206,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +88,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 19,
-   "ms": 361,
+   "ms": 320,
    "sample": [
     "رسميًا.. وزارة العمل تعلن عن 218 فرصة عمل في قبرص للمصريين",
     "عدد (15) وظيفة خالية بشركة بازوكا فرايد تشكن اند برجر في العبور بدون رسوم",
@@ -94,7 +98,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 392,
+   "ms": 758,
    "sample": [
     "فني صيانة موبايلات لدى أوبو في العجمي بالإسكندرية",
     "مساعد مدير حجوزات لدى نوفوتيل في مرسى علم",
@@ -104,18 +108,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 2030,
+   "ms": 1342,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 28231
+   "ms": 27492
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 2090,
+   "ms": 1839,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +129,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 80,
+   "ms": 79,
    "sample": [
     "Freelance Copywriter",
     "Full-Stack Developer",
@@ -134,14 +138,15 @@
   }
  },
  "stored": {
+  "Telegram: فرص شغل": 42,
+  "Telegram: وظائف مصر": 36,
+  "Telegram: شغلانة": 20,
   "Telegram: وظائف طنطا": 55,
   "Telegram: سيراس": 138,
-  "Telegram: فرص شغل": 41,
   "Telegram: وظائف.كوم": 22,
   "تنقيب": 133,
-  "وظائف العرب": 118,
+  "وظائف العرب": 121,
   "Wuzzuf": 598,
-  "Telegram: شغلانة": 19,
   "Telegram: هنوظفك": 43,
   "إيجي جوب": 31,
   "Telegram: وظايف يوميا": 13,
@@ -155,7 +160,6 @@
   "Telegram: وظائف بنها": 22,
   "إيجيبتي جوبز": 21,
   "Telegram: وظائف فرصنا": 21,
-  "Telegram: وظائف مصر": 28,
   "توظيفي": 1,
   "Thndr (وظائف الشركة)": 10,
   "Remotive (عن بعد)": 7,
