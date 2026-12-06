@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T06:13:03.029Z",
- "total": 1573,
- "new": 8,
+ "updated": "2026-12-06T06:17:19.473Z",
+ "total": 1574,
+ "new": 6,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 175,
+   "ms": 266,
    "sample": [
     "شركة طاقة للبترول في مصر والسعودية 2026",
     "الشركة المصرية لنقل الكهرباء 2026",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 394,
-   "ms": 393,
+   "ms": 383,
    "sample": [
     "Technical Office Engineer Mobica",
     "Junior Gl Accountant Aswaq",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 277,
-   "ms": 24897,
+   "ms": 24719,
    "sample": [
     "الموبايل اللي في إيدك ده ممكن يكون بداية مصدر دخل جديد ليك… بس إنت لسه متعرفش تستخدمه إزاي",
     "We're Hiring | Graphic Design Professionals",
@@ -46,25 +46,25 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 938,
+   "ms": 1023,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 16567,
+   "ms": 16746,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 474,
+   "ms": 365,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 159,
+   "ms": 165,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 19,
-   "ms": 312,
+   "ms": 221,
    "sample": [
     "رسميًا.. وزارة العمل تعلن عن 218 فرصة عمل في قبرص للمصريين",
     "عدد (15) وظيفة خالية بشركة بازوكا فرايد تشكن اند برجر في العبور بدون رسوم",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 422,
+   "ms": 209,
    "sample": [
     "فني صيانة موبايلات لدى أوبو في العجمي بالإسكندرية",
     "مساعد مدير حجوزات لدى نوفوتيل في مرسى علم",
@@ -104,23 +104,19 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1494,
+   "ms": 1291,
    "sample": []
   },
   "tanqeeb": {
    "ok": true,
-   "n": 3,
-   "ms": 2082,
-   "sample": [
-    "Security guards (Maṭam)",
-    "Import & Export Specialist (Import & Export Specialist)",
-    "Security Supervisor"
-   ]
+   "n": 0,
+   "ms": 344,
+   "sample": []
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1618,
+   "ms": 1638,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -130,7 +126,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 38,
+   "ms": 50,
    "sample": [
     "Freelance Copywriter",
     "Full-Stack Developer",
@@ -139,6 +135,7 @@
   }
  },
  "stored": {
+  "Telegram: وظائف.كوم": 22,
   "تنقيب": 133,
   "Telegram: فرص شغل": 40,
   "وظائف العرب": 118,
@@ -150,7 +147,6 @@
   "Telegram: وظائف طنطا": 54,
   "Telegram: وظائف هندسية": 21,
   "HireMeNow": 57,
-  "Telegram: وظائف.كوم": 21,
   "Telegram: وظائف صعيد مصر": 35,
   "Telegram: EgyINCS": 22,
   "Telegram: Job offers": 17,
