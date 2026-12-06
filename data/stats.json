@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T15:31:17.717Z",
- "total": 1738,
- "new": 9,
+ "updated": "2026-12-06T15:36:15.282Z",
+ "total": 1755,
+ "new": 22,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 559,
+   "ms": 443,
    "sample": [
     "شركة طاقة للبترول في مصر والسعودية 2026",
     "الشركة المصرية لنقل الكهرباء 2026",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 394,
-   "ms": 530,
+   "ms": 877,
    "sample": [
     "Technical Office Engineer Mobica",
     "Junior Gl Accountant Aswaq",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "serpapi": {
    "ok": false,
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 275,
-   "ms": 25961,
+   "ms": 25802,
    "sample": [
     "مطلوب Social Media Specialist بشركة Era Solutions",
     "صباح الخير ❤️",
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 933,
+   "ms": 1242,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 17335,
+   "ms": 17377,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 710,
+   "ms": 512,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 10309,
+   "ms": 395,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 19,
-   "ms": 5919,
+   "ms": 316,
    "sample": [
     "رسميًا.. وزارة العمل تعلن عن 218 فرصة عمل في قبرص للمصريين",
     "عدد (15) وظيفة خالية بشركة بازوكا فرايد تشكن اند برجر في العبور بدون رسوم",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 1209,
+   "ms": 431,
    "sample": [
     "فني صيانة موبايلات لدى أوبو في العجمي بالإسكندرية",
     "مساعد مدير حجوزات لدى نوفوتيل في مرسى علم",
@@ -104,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1764,
+   "ms": 1635,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27963
+   "ms": 27955
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1988,
+   "ms": 2041,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 79,
+   "ms": 172,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -134,13 +134,13 @@
   }
  },
  "stored": {
-  "Telegram: سيراس": 228,
+  "Telegram: سيراس": 244,
+  "Telegram: فرص شغل": 56,
   "Telegram: وظائف صعيد مصر": 40,
   "Telegram: وظايف يوميا": 15,
   "Telegram: هنوظفك": 50,
   "Telegram: وظائف هندسية": 28,
   "Telegram: وظائف مالية ومحاسبية": 21,
-  "Telegram: فرص شغل": 55,
   "Telegram: وظائف طنطا": 67,
   "وظائف العرب": 126,
   "Telegram: Job offers": 18,
