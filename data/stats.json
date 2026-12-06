@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T21:37:31.299Z",
- "total": 1857,
- "new": 5,
+ "updated": "2026-12-06T21:42:25.143Z",
+ "total": 1858,
+ "new": 6,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 435,
+   "ms": 362,
    "sample": [
     "وزارة الموارد المائية والري 2026 | مطلوب فنيين وحرفيين وسائقين",
     "شركة روتو",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 394,
-   "ms": 561,
+   "ms": 536,
    "sample": [
     "Technical Office Engineer Mobica",
     "Junior Gl Accountant Aswaq",
@@ -36,11 +36,11 @@
   "telegram": {
    "ok": true,
    "n": 273,
-   "ms": 26531,
+   "ms": 26382,
    "sample": [
-    "We're Hiring at AMIT Learning!",
     "WE ARE HIRING !",
-    "فرصة عمل دولية لدى الأمم المتحدة – مترجم ميداني للغة العربية"
+    "فرصة عمل دولية لدى الأمم المتحدة – مترجم ميداني للغة العربية",
+    "WE’RE HIRING | Social Media Specialist & Moderator"
    ]
   },
   "custom": {
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1796,
+   "ms": 2056,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 18207,
+   "ms": 18216,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 665,
+   "ms": 904,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 266,
+   "ms": 406,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 21,
-   "ms": 10266,
+   "ms": 463,
    "sample": [
     "وظائف سنتر شاهين: فرص عمل جديدة بمرتبات مميزة وعروض التعيين",
     "وظائف جامعة الأزهر: مطلوب موظفون بنظام الندب في كلية الشريعة والقانون بالدقهلية تفهنا الأشراف",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 594,
+   "ms": 490,
    "sample": [
     "فني صيانة موبايلات لدى أوبو في العجمي بالإسكندرية",
     "مساعد مدير حجوزات لدى نوفوتيل في مرسى علم",
@@ -104,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1795,
+   "ms": 1864,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 28233
+   "ms": 28170
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1850,
+   "ms": 1862,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 172,
+   "ms": 62,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -134,10 +134,10 @@
   }
  },
  "stored": {
+  "Telegram: هنوظفك": 56,
   "تنقيب": 172,
   "Telegram: وظائف صعيد مصر": 43,
   "Telegram: فرص شغل": 63,
-  "Telegram: هنوظفك": 55,
   "إيجيبتي جوبز": 24,
   "Telegram: سيراس": 257,
   "HireMeNow": 79,
