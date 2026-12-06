@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T19:59:22.702Z",
- "total": 1849,
- "new": 11,
+ "updated": "2026-12-06T20:04:28.888Z",
+ "total": 1852,
+ "new": 8,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 10747,
+   "ms": 279,
    "sample": [
     "وزارة الموارد المائية والري 2026 | مطلوب فنيين وحرفيين وسائقين",
     "شركة روتو",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 394,
-   "ms": 560,
+   "ms": 1049,
    "sample": [
     "Technical Office Engineer Mobica",
     "Junior Gl Accountant Aswaq",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "serpapi": {
    "ok": false,
@@ -36,35 +36,35 @@
   "telegram": {
    "ok": true,
    "n": 274,
-   "ms": 25342,
+   "ms": 25445,
    "sample": [
-    "اتعلم الذكاء الاصطناعي مجانًا من بيتك وباللغة العربية 🤖✨",
     "فرصة عمل عن بُعد من مصر | Junior Video Editor",
-    "We're Hiring at AMIT Learning!"
+    "We're Hiring at AMIT Learning!",
+    "WE ARE HIRING !"
    ]
   },
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 0,
+   "ms": 1,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 5974,
+   "ms": 1227,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 15895,
+   "ms": 16396,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 798,
+   "ms": 893,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 10286,
+   "ms": 10747,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 20,
-   "ms": 2584,
+   "ms": 10790,
    "sample": [
     "وظائف جامعة الأزهر: مطلوب موظفون بنظام الندب في كلية الشريعة والقانون بالدقهلية تفهنا الأشراف",
     "إعلان وظائف وزارة الموارد المائية والري: عدد (213) وظيفة خالية بقطاع المياه الجوفية لجنوب الصحراء الغربية",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 807,
+   "ms": 317,
    "sample": [
     "فني صيانة موبايلات لدى أوبو في العجمي بالإسكندرية",
     "مساعد مدير حجوزات لدى نوفوتيل في مرسى علم",
@@ -104,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1664,
+   "ms": 1611,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27349
+   "ms": 27304
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1871,
+   "ms": 1738,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 123,
+   "ms": 84,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -135,12 +135,12 @@
  },
  "stored": {
   "تنقيب": 172,
-  "Telegram: سيراس": 255,
+  "Telegram: هنوظفك": 54,
+  "Telegram: فرص شغل": 62,
+  "Telegram: سيراس": 256,
   "إيجيبتي جوبز": 23,
   "HireMeNow": 79,
   "Telegram: وظائف طنطا": 68,
-  "Telegram: فرص شغل": 61,
-  "Telegram: هنوظفك": 53,
   "Telegram: إيجينكس": 15,
   "Telegram: EgyINCS": 23,
   "Telegram: وظائف صعيد مصر": 42,
