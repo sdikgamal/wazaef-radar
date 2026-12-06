@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T13:02:19.420Z",
- "total": 1706,
- "new": 6,
+ "updated": "2026-12-06T13:07:03.620Z",
+ "total": 1708,
+ "new": 7,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 2430,
+   "ms": 10394,
    "sample": [
     "شركة طاقة للبترول في مصر والسعودية 2026",
     "الشركة المصرية لنقل الكهرباء 2026",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 394,
-   "ms": 489,
+   "ms": 442,
    "sample": [
     "Technical Office Engineer Mobica",
     "Junior Gl Accountant Aswaq",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "serpapi": {
    "ok": false,
@@ -35,8 +35,8 @@
   },
   "telegram": {
    "ok": true,
-   "n": 276,
-   "ms": 25617,
+   "n": 275,
+   "ms": 25798,
    "sample": [
     "فرصة عمل Remote | Senior UI/UX Designer",
     "We’re Hiring | Reel Content Creator – AI Storytelling",
@@ -52,19 +52,22 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1218,
+   "ms": 1765,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
-   "n": 0,
-   "ms": 18982,
-   "sample": []
+   "n": 2,
+   "ms": 29211,
+   "sample": [
+    "مطلوب مهندس مبيعات ميكانيكا بالسعودية",
+    "وظائف اكتوبر - مطلوب أفراد أمن فى 6 أكتوبر، التجمع، العاصمة الإدارية"
+   ]
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 587,
+   "ms": 649,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +77,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 294,
+   "ms": 363,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +87,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 19,
-   "ms": 261,
+   "ms": 313,
    "sample": [
     "رسميًا.. وزارة العمل تعلن عن 218 فرصة عمل في قبرص للمصريين",
     "عدد (15) وظيفة خالية بشركة بازوكا فرايد تشكن اند برجر في العبور بدون رسوم",
@@ -94,7 +97,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 470,
+   "ms": 862,
    "sample": [
     "فني صيانة موبايلات لدى أوبو في العجمي بالإسكندرية",
     "مساعد مدير حجوزات لدى نوفوتيل في مرسى علم",
@@ -104,18 +107,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1725,
+   "ms": 1494,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27809
+   "ms": 27813
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 2042,
+   "ms": 1917,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +128,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 41,
+   "ms": 96,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -134,6 +137,7 @@
   }
  },
  "stored": {
+  "وظائف العرب": 123,
   "Telegram: فرص شغل": 52,
   "Telegram: سيراس": 223,
   "Telegram: هنوظفك": 48,
@@ -147,7 +151,6 @@
   "Telegram: شغلانة": 20,
   "Telegram: وظائف.كوم": 22,
   "تنقيب": 133,
-  "وظائف العرب": 121,
   "Wuzzuf": 598,
   "إيجي جوب": 31,
   "Telegram: وظايف يوميا": 13,
