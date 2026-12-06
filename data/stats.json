@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T09:57:06.263Z",
- "total": 1673,
- "new": 21,
+ "updated": "2026-12-06T10:09:44.968Z",
+ "total": 1675,
+ "new": 7,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 10177,
+   "ms": 10479,
    "sample": [
     "شركة طاقة للبترول في مصر والسعودية 2026",
     "الشركة المصرية لنقل الكهرباء 2026",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 394,
-   "ms": 497,
+   "ms": 1090,
    "sample": [
     "Technical Office Engineer Mobica",
     "Junior Gl Accountant Aswaq",
@@ -26,17 +26,17 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "telegram": {
    "ok": true,
-   "n": 274,
-   "ms": 24871,
+   "n": 275,
+   "ms": 26850,
    "sample": [
     "مطلوب Social Media Moderator للعمل",
     "فرصة عمل عن بُعد | Technical Sales Engineer – Construction",
@@ -46,25 +46,25 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 0,
+   "ms": 1,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 757,
+   "ms": 821,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 16427,
+   "ms": 20387,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 461,
+   "ms": 599,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 320,
+   "ms": 361,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 19,
-   "ms": 237,
+   "ms": 576,
    "sample": [
     "رسميًا.. وزارة العمل تعلن عن 218 فرصة عمل في قبرص للمصريين",
     "عدد (15) وظيفة خالية بشركة بازوكا فرايد تشكن اند برجر في العبور بدون رسوم",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 247,
+   "ms": 1009,
    "sample": [
     "فني صيانة موبايلات لدى أوبو في العجمي بالإسكندرية",
     "مساعد مدير حجوزات لدى نوفوتيل في مرسى علم",
@@ -104,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1228,
+   "ms": 1804,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27378
+   "ms": 28198
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1757,
+   "ms": 1980,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 37,
+   "ms": 101,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -134,12 +134,13 @@
   }
  },
  "stored": {
+  "Telegram: وظائف بنها": 24,
+  "Telegram: وظائف فرصنا": 22,
   "Telegram: سيراس": 212,
   "Telegram: فرص شغل": 43,
   "Telegram: هنوظفك": 46,
   "Telegram: وظائف طنطا": 58,
   "Telegram: وظائف صعيد مصر": 36,
-  "Telegram: وظائف بنها": 23,
   "Telegram: وظائف مصر": 36,
   "Telegram: شغلانة": 20,
   "Telegram: وظائف.كوم": 22,
@@ -155,7 +156,6 @@
   "Telegram: إيجينكس تدريب": 14,
   "Telegram: إيجينكس": 14,
   "إيجيبتي جوبز": 21,
-  "Telegram: وظائف فرصنا": 21,
   "توظيفي": 1,
   "Thndr (وظائف الشركة)": 10,
   "Remotive (عن بعد)": 7,
