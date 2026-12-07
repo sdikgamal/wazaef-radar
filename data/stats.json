@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T22:14:19.293Z",
- "total": 2345,
- "new": 4,
+ "updated": "2026-12-07T22:19:02.839Z",
+ "total": 2346,
+ "new": 5,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 5511,
+   "ms": 277,
    "sample": [
     "سكرتارية وأعمال إدارية",
     "محاسب مخزن",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 580,
+   "ms": 409,
    "sample": [
     "Ai Engineer Seniormid Level Infinite Control",
     "Human Resource Recruiter Openfr8 L L Z Fz Dubai United Arab Emirates",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 277,
-   "ms": 25158,
+   "ms": 25124,
    "sample": [
     "فرصة تنضم لطاقم الضيافة الجوية في النيل للطيران ✈️",
     "النيابة العامة فاتحة باب الندب لوظائف تخصصية وكتابية وفنية ⚖️",
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1188,
+   "ms": 1051,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 16930,
+   "ms": 16668,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 608,
+   "ms": 682,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 181,
+   "ms": 238,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 564,
+   "ms": 10317,
    "sample": [
     "وظائف المؤسسة القومية لتنمية الأسرة والمجتمع فرص عمل للأخصائيين",
     "وظائف مؤسسة مجدي يعقوب للقلب بمدينة 6 أكتوبر: مطلوب فني السلامة والصحة المهنية",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 9,
-   "ms": 242,
+   "ms": 261,
    "sample": [
     "تدريب بيتي ٢٠٢٧ لطلاب الجامعة وحديثي التخرج لمدة ٦ شهور في ٧ مجالات",
     "وظيفة مسؤول تنفيذي للعمليات في أمازون ناو بالإسكندرية بخبرة سنة",
@@ -104,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1172,
+   "ms": 1149,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27661
+   "ms": 27511
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1780,
+   "ms": 1716,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 42,
+   "ms": 81,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -134,8 +134,8 @@
   }
  },
  "stored": {
+  "Telegram: فرص شغل": 102,
   "Telegram: هنوظفك": 71,
-  "Telegram: فرص شغل": 101,
   "Telegram: وظائف طنطا": 87,
   "تنقيب": 308,
   "Telegram: إيجينكس تدريب": 16,
