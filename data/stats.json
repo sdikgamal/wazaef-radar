@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T19:07:42.161Z",
- "total": 2238,
- "new": 5,
+ "updated": "2026-12-07T19:12:55.914Z",
+ "total": 2245,
+ "new": 11,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 5951,
+   "ms": 410,
    "sample": [
     "امين مخزن",
     "خدمة عملاء",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 857,
+   "ms": 993,
    "sample": [
     "Ai Engineer Seniormid Level Infinite Control",
     "Human Resource Recruiter Openfr8 L L Z Fz Dubai United Arab Emirates",
@@ -35,8 +35,8 @@
   },
   "telegram": {
    "ok": true,
-   "n": 267,
-   "ms": 27969,
+   "n": 276,
+   "ms": 26337,
    "sample": [
     "مطلوب موظفة استقبال – شركة مقاولات وتوريدات",
     "Get hands-on marketing experience with consumer electronics brands.",
@@ -52,19 +52,23 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1451,
+   "ms": 1602,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
-   "n": 0,
-   "ms": 21900,
-   "sample": []
+   "n": 4,
+   "ms": 47486,
+   "sample": [
+    "مطلوب سائق مندوب فى شركة توزيع كبرى",
+    "وظيفة سائق فى شركة رامكو فارم لتجارة وتوزيع الأدوية - الاسكندرية",
+    "وظيفة بائع عطور فى محل عطور"
+   ]
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 3283,
+   "ms": 3508,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +78,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 6905,
+   "ms": 10375,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +88,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 22,
-   "ms": 10494,
+   "ms": 10497,
    "sample": [
     "عاجل.. 150 فرصة عمل خالية بشركة فايف بيلدرز في مشروع وادي الطاقة (إنرجي فالي) بالمنيا",
     "مسابقة وظائف وزارة الخارجية المصرية تعرف علي تفاصيل التقديم لوظيفة ملحق بالسلك الدبلوماسي والقنصلي",
@@ -94,7 +98,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 925,
+   "ms": 362,
    "sample": [
     "وظيفة باريستا لدى لابوار في الجيزة براتب حتى ١٥ ألف جنيه",
     "وظيفة محاسب حسابات عملاء لدى بيتي في القطامية بالقاهرة",
@@ -104,18 +108,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1574,
+   "ms": 1702,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27678
+   "ms": 27782
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1963,
+   "ms": 1959,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +129,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 446,
+   "ms": 119,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -134,6 +138,7 @@
   }
  },
  "stored": {
+  "Telegram: وظائف بنها": 28,
   "Telegram: فرص شغل": 97,
   "Telegram: إيجينكس": 17,
   "Telegram: هنوظفك": 68,
@@ -152,11 +157,10 @@
   "Telegram: وظائف فرصنا": 26,
   "Telegram: وظائف مصر": 46,
   "Telegram: شغلانة": 23,
-  "وظائف العرب": 160,
+  "وظائف العرب": 164,
   "Wuzzuf": 701,
   "Telegram: وظايف يوميا": 15,
   "Telegram: وظائف مالية ومحاسبية": 21,
-  "Telegram: وظائف بنها": 25,
   "توظيفي": 1,
   "Thndr (وظائف الشركة)": 10,
   "Remotive (عن بعد)": 7,
