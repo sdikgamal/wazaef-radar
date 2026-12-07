@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T04:03:06.271Z",
- "total": 2042,
- "new": 5,
+ "updated": "2026-12-07T04:08:19.624Z",
+ "total": 2048,
+ "new": 11,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 10309,
+   "ms": 460,
    "sample": [
     "وزارة الموارد المائية والري 2026 | مطلوب فنيين وحرفيين وسائقين",
     "شركة روتو",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 483,
+   "ms": 485,
    "sample": [
     "Ai Engineer Seniormid Level Infinite Control",
     "Human Resource Recruiter Openfr8 L L Z Fz Dubai United Arab Emirates",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "serpapi": {
    "ok": false,
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 272,
-   "ms": 25587,
+   "ms": 25742,
    "sample": [
     "فرصة عمل دولية لدى الأمم المتحدة – مترجم ميداني للغة العربية",
     "WE’RE HIRING | Social Media Specialist & Moderator",
@@ -52,19 +52,23 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1121,
+   "ms": 1733,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
-   "n": 0,
-   "ms": 20322,
-   "sample": []
+   "n": 6,
+   "ms": 30768,
+   "sample": [
+    "وظائف محامي (نظام شراكة)",
+    "وظيفة مهندس كهرباء حديث التخرج - اكتوبر",
+    "وظائف مهندس كهرباء – Electrical Engineer"
+   ]
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 699,
+   "ms": 648,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +78,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 10669,
+   "ms": 2535,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +88,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 21,
-   "ms": 10429,
+   "ms": 660,
    "sample": [
     "وظائف سنتر شاهين: فرص عمل جديدة بمرتبات مميزة وعروض التعيين",
     "وظائف جامعة الأزهر: مطلوب موظفون بنظام الندب في كلية الشريعة والقانون بالدقهلية تفهنا الأشراف",
@@ -94,7 +98,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 394,
+   "ms": 363,
    "sample": [
     "مساعد مدير الإشراف الداخلي لدى نوفوتيل شرم الشيخ",
     "مدير هندسة وصيانة لدى ريكسوس بريميوم في العلمين الجديدة",
@@ -104,18 +108,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1575,
+   "ms": 1543,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27721
+   "ms": 27684
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1892,
+   "ms": 1877,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +129,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 85,
+   "ms": 69,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -134,9 +138,9 @@
   }
  },
  "stored": {
+  "وظائف العرب": 139,
   "Telegram: فرص شغل": 69,
   "تنقيب": 231,
-  "وظائف العرب": 133,
   "Telegram: شغلانة": 22,
   "Wuzzuf": 701,
   "إيجي جوب": 41,
