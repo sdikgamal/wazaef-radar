@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-07T17:13:15.470Z",
- "total": 2213,
- "new": 10,
+ "updated": "2026-12-07T17:18:10.096Z",
+ "total": 2218,
+ "new": 9,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 10604,
+   "ms": 5813,
    "sample": [
-    "خدمة عملاء",
-    "مصمم جرافيك للتجارة الإلكترونية",
-    "منسق إداري للموارد المياة"
+    "امين مخزن",
+    "أخصائي موارد",
+    "استقبال"
    ]
   },
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 486,
+   "ms": 515,
    "sample": [
     "Ai Engineer Seniormid Level Infinite Control",
     "Human Resource Recruiter Openfr8 L L Z Fz Dubai United Arab Emirates",
@@ -35,8 +35,8 @@
   },
   "telegram": {
    "ok": true,
-   "n": 273,
-   "ms": 25351,
+   "n": 274,
+   "ms": 25630,
    "sample": [
     "عايز شغل من البيت انضم لـ أكبر قناة وظائف عن بُعد | Remote Jobs 👇",
     "مطلوب | مندوبين مبيعات",
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1038,
+   "ms": 4898,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 20531,
+   "ms": 20274,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 1006,
+   "ms": 883,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 534,
+   "ms": 1374,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 22,
-   "ms": 286,
+   "ms": 821,
    "sample": [
     "عاجل.. 150 فرصة عمل خالية بشركة فايف بيلدرز في مشروع وادي الطاقة (إنرجي فالي) بالمنيا",
     "مسابقة وظائف وزارة الخارجية المصرية تعرف علي تفاصيل التقديم لوظيفة ملحق بالسلك الدبلوماسي والقنصلي",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 846,
+   "ms": 892,
    "sample": [
     "وظيفة محاسب حسابات عملاء لدى بيتي في القطامية بالقاهرة",
     "وظيفة مساعد رئيس قسم مطبخ في فيرمونت نايل سيتي بالقاهرة",
@@ -104,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1443,
+   "ms": 1546,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27948
+   "ms": 27821
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1891,
+   "ms": 1905,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 131,
+   "ms": 76,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -135,24 +135,24 @@
  },
  "stored": {
   "تنقيب": 251,
+  "Telegram: إيجينكس": 16,
+  "Telegram: EgyINCS": 25,
   "Telegram: وظائف هندسية": 41,
   "Telegram: فرص شغل": 92,
   "Telegram: إيجينكس تدريب": 15,
-  "Telegram: EgyINCS": 24,
   "Telegram: هنوظفك": 66,
   "Telegram: سيراس": 301,
   "إيجي جوب": 43,
   "Telegram: وظائف صعيد مصر": 45,
   "إيجيبتي جوبز": 26,
+  "HireMeNow": 87,
   "Telegram: Job offers": 20,
-  "HireMeNow": 84,
   "Telegram: وظائف طنطا": 77,
   "Telegram: وظائف فرصنا": 26,
   "Telegram: وظائف مصر": 46,
   "Telegram: شغلانة": 23,
   "وظائف العرب": 160,
   "Wuzzuf": 701,
-  "Telegram: إيجينكس": 15,
   "Telegram: وظايف يوميا": 15,
   "Telegram: وظائف مالية ومحاسبية": 21,
   "Telegram: وظائف بنها": 25,
