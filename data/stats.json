@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T20:34:03.201Z",
- "total": 2292,
- "new": 48,
+ "updated": "2026-12-07T20:38:37.459Z",
+ "total": 2300,
+ "new": 12,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 927,
+   "ms": 425,
    "sample": [
     "سكرتارية وأعمال إدارية",
     "محاسب مخزن",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 958,
+   "ms": 520,
    "sample": [
     "Ai Engineer Seniormid Level Infinite Control",
     "Human Resource Recruiter Openfr8 L L Z Fz Dubai United Arab Emirates",
@@ -31,12 +31,12 @@
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "telegram": {
    "ok": true,
-   "n": 276,
-   "ms": 26801,
+   "n": 279,
+   "ms": 27087,
    "sample": [
     "Get hands-on marketing experience with consumer electronics brands.",
     "WE’RE HIRING!",
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1346,
+   "ms": 2385,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 20647,
+   "ms": 19944,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 698,
+   "ms": 559,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 494,
+   "ms": 317,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 547,
+   "ms": 296,
    "sample": [
     "وظائف مؤسسة مجدي يعقوب للقلب بمدينة 6 أكتوبر: مطلوب فني السلامة والصحة المهنية",
     "عاجل.. 150 فرصة عمل خالية بشركة فايف بيلدرز في مشروع وادي الطاقة (إنرجي فالي) بالمنيا",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 9,
-   "ms": 2212,
+   "ms": 1055,
    "sample": [
     "تدريب بيتي ٢٠٢٧ لطلاب الجامعة وحديثي التخرج لمدة ٦ شهور في ٧ مجالات",
     "وظيفة مسؤول تنفيذي للعمليات في أمازون ناو بالإسكندرية بخبرة سنة",
@@ -104,23 +104,19 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 2130,
+   "ms": 1815,
    "sample": []
   },
   "tanqeeb": {
    "ok": true,
-   "n": 20,
-   "ms": 12206,
-   "sample": [
-    "Team leader Insurance field",
-    "Property Consultant",
-    "Safety, Health and Environment Executive - DanFarm"
-   ]
+   "n": 0,
+   "ms": 761,
+   "sample": []
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1878,
+   "ms": 1793,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -130,7 +126,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 80,
+   "ms": 47,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -139,14 +135,14 @@
   }
  },
  "stored": {
+  "Telegram: وظائف طنطا": 85,
+  "Telegram: سيراس": 311,
   "Telegram: فرص شغل": 100,
-  "Telegram: وظائف طنطا": 78,
   "Telegram: إيجينكس": 18,
   "تنقيب": 271,
   "Telegram: هنوظفك": 69,
   "إيجيبتي جوبز": 27,
   "HireMeNow": 94,
-  "Telegram: سيراس": 310,
   "Telegram: وظائف صعيد مصر": 47,
   "Telegram: EgyINCS": 27,
   "إيجي جوب": 53,
