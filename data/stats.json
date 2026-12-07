@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T15:27:05.519Z",
- "total": 2191,
- "new": 4,
+ "updated": "2026-12-07T15:31:27.629Z",
+ "total": 2192,
+ "new": 5,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 543,
+   "ms": 561,
    "sample": [
     "وزارة الموارد المائية والري 2026 | مطلوب فنيين وحرفيين وسائقين",
     "شركة روتو",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 445,
+   "ms": 529,
    "sample": [
     "Ai Engineer Seniormid Level Infinite Control",
     "Human Resource Recruiter Openfr8 L L Z Fz Dubai United Arab Emirates",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 271,
-   "ms": 26693,
+   "ms": 26719,
    "sample": [
     "We're Hiring at AMIT Learning!",
     "عايز شغل من البيت انضم لـ أكبر قناة وظائف عن بُعد | Remote Jobs 👇",
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 4214,
+   "ms": 1147,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 19931,
+   "ms": 20112,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 660,
+   "ms": 529,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 316,
+   "ms": 338,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 22,
-   "ms": 525,
+   "ms": 470,
    "sample": [
     "عاجل.. 150 فرصة عمل خالية بشركة فايف بيلدرز في مشروع وادي الطاقة (إنرجي فالي) بالمنيا",
     "مسابقة وظائف وزارة الخارجية المصرية تعرف علي تفاصيل التقديم لوظيفة ملحق بالسلك الدبلوماسي والقنصلي",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 664,
+   "ms": 617,
    "sample": [
     "وظيفة مساعد رئيس قسم مطبخ في فيرمونت نايل سيتي بالقاهرة",
     "مساعد مدير الإشراف الداخلي لدى نوفوتيل شرم الشيخ",
@@ -104,21 +104,22 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1872,
+   "ms": 1949,
    "sample": []
   },
   "tanqeeb": {
    "ok": true,
-   "n": 1,
-   "ms": 1283,
+   "n": 2,
+   "ms": 1791,
    "sample": [
+    "Packaging and Filling Work",
     "Production Worker"
    ]
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1864,
+   "ms": 1773,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -128,7 +129,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 55,
+   "ms": 56,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -137,7 +138,7 @@
   }
  },
  "stored": {
-  "تنقيب": 250,
+  "تنقيب": 251,
   "Telegram: وظائف هندسية": 37,
   "Telegram: هنوظفك": 65,
   "إيجي جوب": 42,
