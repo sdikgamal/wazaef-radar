@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T12:15:26.257Z",
- "total": 2151,
- "new": 6,
+ "updated": "2026-12-07T12:32:34.550Z",
+ "total": 2154,
+ "new": 8,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 10284,
+   "ms": 10664,
    "sample": [
     "وزارة الموارد المائية والري 2026 | مطلوب فنيين وحرفيين وسائقين",
     "شركة روتو",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 519,
+   "ms": 441,
    "sample": [
     "Ai Engineer Seniormid Level Infinite Control",
     "Human Resource Recruiter Openfr8 L L Z Fz Dubai United Arab Emirates",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 273,
-   "ms": 25812,
+   "ms": 25226,
    "sample": [
     "WE’RE HIRING | Social Media Specialist & Moderator",
     "لسه متخرج؟ وبتدور على بداية قوية لحياتك العملية؟",
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 2206,
+   "ms": 1322,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 17160,
+   "ms": 17090,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 545,
+   "ms": 687,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 10374,
+   "ms": 10438,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 22,
-   "ms": 10245,
+   "ms": 10845,
    "sample": [
     "مسابقة وظائف وزارة الخارجية المصرية تعرف علي تفاصيل التقديم لوظيفة ملحق بالسلك الدبلوماسي والقنصلي",
     "وظائف سنتر شاهين: فرص عمل جديدة بمرتبات مميزة وعروض التعيين",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 232,
+   "ms": 341,
    "sample": [
     "مساعد مدير الإشراف الداخلي لدى نوفوتيل شرم الشيخ",
     "مدير هندسة وصيانة لدى ريكسوس بريميوم في العلمين الجديدة",
@@ -104,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1285,
+   "ms": 1211,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27641
+   "ms": 27642
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1821,
+   "ms": 1754,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 71,
+   "ms": 100,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -134,9 +134,10 @@
   }
  },
  "stored": {
+  "Telegram: سيراس": 299,
+  "Telegram: وظائف هندسية": 36,
+  "Telegram: Job offers": 20,
   "Telegram: فرص شغل": 80,
-  "Telegram: سيراس": 298,
-  "Telegram: وظائف هندسية": 35,
   "Telegram: وظائف طنطا": 77,
   "Telegram: وظائف فرصنا": 26,
   "إيجيبتي جوبز": 25,
@@ -151,7 +152,6 @@
   "HireMeNow": 79,
   "Telegram: إيجينكس": 15,
   "Telegram: EgyINCS": 23,
-  "Telegram: Job offers": 19,
   "Telegram: وظايف يوميا": 15,
   "Telegram: وظائف مالية ومحاسبية": 21,
   "Telegram: وظائف بنها": 25,
