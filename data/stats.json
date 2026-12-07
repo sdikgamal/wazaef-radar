@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T14:07:22.066Z",
- "total": 2165,
+ "updated": "2026-12-07T14:12:33.677Z",
+ "total": 2166,
  "new": 5,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 10113,
+   "ms": 10168,
    "sample": [
     "وزارة الموارد المائية والري 2026 | مطلوب فنيين وحرفيين وسائقين",
     "شركة روتو",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 509,
+   "ms": 782,
    "sample": [
     "Ai Engineer Seniormid Level Infinite Control",
     "Human Resource Recruiter Openfr8 L L Z Fz Dubai United Arab Emirates",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "serpapi": {
    "ok": false,
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 273,
-   "ms": 25073,
+   "ms": 25408,
    "sample": [
     "فرصة عمل للخريجين فقط – مؤهل عالي مع WE! 💜🚨",
     "We're Hiring at AMIT Learning!",
@@ -52,19 +52,21 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 2618,
+   "ms": 1333,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
-   "n": 0,
-   "ms": 17601,
-   "sample": []
+   "n": 1,
+   "ms": 19357,
+   "sample": [
+    "وظائف محاسب (حديث تخرج أو خبرة حتى سنة) - المعادي"
+   ]
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 1118,
+   "ms": 633,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +76,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 10429,
+   "ms": 222,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +86,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 22,
-   "ms": 10738,
+   "ms": 457,
    "sample": [
     "عاجل.. 150 فرصة عمل خالية بشركة فايف بيلدرز في مشروع وادي الطاقة (إنرجي فالي) بالمنيا",
     "مسابقة وظائف وزارة الخارجية المصرية تعرف علي تفاصيل التقديم لوظيفة ملحق بالسلك الدبلوماسي والقنصلي",
@@ -94,7 +96,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 698,
+   "ms": 255,
    "sample": [
     "مساعد مدير الإشراف الداخلي لدى نوفوتيل شرم الشيخ",
     "مدير هندسة وصيانة لدى ريكسوس بريميوم في العلمين الجديدة",
@@ -104,18 +106,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1176,
+   "ms": 1232,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27483
+   "ms": 27332
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1732,
+   "ms": 1666,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +127,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 49,
+   "ms": 31,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -144,7 +146,7 @@
   "Telegram: وظائف فرصنا": 26,
   "Telegram: وظائف مصر": 46,
   "Telegram: شغلانة": 23,
-  "وظائف العرب": 159,
+  "وظائف العرب": 160,
   "تنقيب": 231,
   "Wuzzuf": 701,
   "إيجي جوب": 41,
