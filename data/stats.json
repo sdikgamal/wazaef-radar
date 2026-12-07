@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T20:38:37.459Z",
- "total": 2300,
- "new": 12,
+ "updated": "2026-12-07T20:42:58.073Z",
+ "total": 2314,
+ "new": 18,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 425,
+   "ms": 2311,
    "sample": [
     "سكرتارية وأعمال إدارية",
     "محاسب مخزن",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 520,
+   "ms": 461,
    "sample": [
     "Ai Engineer Seniormid Level Infinite Control",
     "Human Resource Recruiter Openfr8 L L Z Fz Dubai United Arab Emirates",
@@ -31,12 +31,12 @@
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "telegram": {
    "ok": true,
-   "n": 279,
-   "ms": 27087,
+   "n": 278,
+   "ms": 27045,
    "sample": [
     "Get hands-on marketing experience with consumer electronics brands.",
     "WE’RE HIRING!",
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 2385,
+   "ms": 1675,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 19944,
+   "ms": 20233,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 559,
+   "ms": 620,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 317,
+   "ms": 285,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,17 +84,17 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 296,
+   "ms": 420,
    "sample": [
+    "وظائف المؤسسة القومية لتنمية الأسرة والمجتمع فرص عمل للأخصائيين",
     "وظائف مؤسسة مجدي يعقوب للقلب بمدينة 6 أكتوبر: مطلوب فني السلامة والصحة المهنية",
-    "عاجل.. 150 فرصة عمل خالية بشركة فايف بيلدرز في مشروع وادي الطاقة (إنرجي فالي) بالمنيا",
-    "مسابقة وظائف وزارة الخارجية المصرية تعرف علي تفاصيل التقديم لوظيفة ملحق بالسلك الدبلوماسي والقنصلي"
+    "عاجل.. 150 فرصة عمل خالية بشركة فايف بيلدرز في مشروع وادي الطاقة (إنرجي فالي) بالمنيا"
    ]
   },
   "egyjob": {
    "ok": true,
    "n": 9,
-   "ms": 1055,
+   "ms": 729,
    "sample": [
     "تدريب بيتي ٢٠٢٧ لطلاب الجامعة وحديثي التخرج لمدة ٦ شهور في ٧ مجالات",
     "وظيفة مسؤول تنفيذي للعمليات في أمازون ناو بالإسكندرية بخبرة سنة",
@@ -104,19 +104,23 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1815,
+   "ms": 2158,
    "sample": []
   },
   "tanqeeb": {
    "ok": true,
-   "n": 0,
-   "ms": 761,
-   "sample": []
+   "n": 13,
+   "ms": 8413,
+   "sample": [
+    "Maintenance Technician",
+    "Sales Development Representative",
+    "Sales Engineer - Local & Export Sales"
+   ]
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1793,
+   "ms": 1764,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -126,7 +130,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 47,
+   "ms": 51,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -135,13 +139,13 @@
   }
  },
  "stored": {
+  "إيجيبتي جوبز": 28,
+  "تنقيب": 284,
   "Telegram: وظائف طنطا": 85,
   "Telegram: سيراس": 311,
   "Telegram: فرص شغل": 100,
   "Telegram: إيجينكس": 18,
-  "تنقيب": 271,
   "Telegram: هنوظفك": 69,
-  "إيجيبتي جوبز": 27,
   "HireMeNow": 94,
   "Telegram: وظائف صعيد مصر": 47,
   "Telegram: EgyINCS": 27,
