@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T13:18:48.858Z",
- "total": 2156,
- "new": 5,
+ "updated": "2026-12-07T13:57:01.872Z",
+ "total": 2164,
+ "new": 13,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 10054,
+   "ms": 10810,
    "sample": [
     "وزارة الموارد المائية والري 2026 | مطلوب فنيين وحرفيين وسائقين",
     "شركة روتو",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 434,
+   "ms": 629,
    "sample": [
     "Ai Engineer Seniormid Level Infinite Control",
     "Human Resource Recruiter Openfr8 L L Z Fz Dubai United Arab Emirates",
@@ -36,11 +36,11 @@
   "telegram": {
    "ok": true,
    "n": 273,
-   "ms": 25341,
+   "ms": 24859,
    "sample": [
-    "WE’RE HIRING | Social Media Specialist & Moderator",
-    "لسه متخرج؟ وبتدور على بداية قوية لحياتك العملية؟",
-    "النيابة العامة فاتحة باب الندب لوظائف تخصصية وكتابية وفنية ⚖️"
+    "مطلوب Social Media & Content Specialist – B2B | Full-Time",
+    "فرصة عمل للخريجين فقط – مؤهل عالي مع WE! 💜🚨",
+    "We're Hiring at AMIT Learning!"
    ]
   },
   "custom": {
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1197,
+   "ms": 1576,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 17515,
+   "ms": 16903,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 546,
+   "ms": 718,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 10437,
+   "ms": 10371,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 22,
-   "ms": 10471,
+   "ms": 10558,
    "sample": [
     "مسابقة وظائف وزارة الخارجية المصرية تعرف علي تفاصيل التقديم لوظيفة ملحق بالسلك الدبلوماسي والقنصلي",
     "وظائف سنتر شاهين: فرص عمل جديدة بمرتبات مميزة وعروض التعيين",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 339,
+   "ms": 326,
    "sample": [
     "مساعد مدير الإشراف الداخلي لدى نوفوتيل شرم الشيخ",
     "مدير هندسة وصيانة لدى ريكسوس بريميوم في العلمين الجديدة",
@@ -104,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1223,
+   "ms": 1138,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27545
+   "ms": 27427
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1749,
+   "ms": 1770,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 73,
+   "ms": 49,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -134,8 +134,9 @@
   }
  },
  "stored": {
+  "Telegram: هنوظفك": 63,
+  "Telegram: فرص شغل": 84,
   "Telegram: سيراس": 300,
-  "Telegram: فرص شغل": 81,
   "Telegram: وظائف هندسية": 36,
   "Telegram: Job offers": 20,
   "Telegram: وظائف طنطا": 77,
@@ -143,7 +144,6 @@
   "إيجيبتي جوبز": 25,
   "Telegram: وظائف مصر": 46,
   "Telegram: شغلانة": 23,
-  "Telegram: هنوظفك": 58,
   "وظائف العرب": 159,
   "تنقيب": 231,
   "Wuzzuf": 701,
