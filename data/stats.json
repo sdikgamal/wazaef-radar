@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T06:03:05.060Z",
+ "updated": "2026-12-07T06:08:12.804Z",
  "total": 2074,
  "new": 5,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 10452,
+   "ms": 10173,
    "sample": [
     "وزارة الموارد المائية والري 2026 | مطلوب فنيين وحرفيين وسائقين",
     "شركة روتو",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 451,
+   "ms": 422,
    "sample": [
     "Ai Engineer Seniormid Level Infinite Control",
     "Human Resource Recruiter Openfr8 L L Z Fz Dubai United Arab Emirates",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 271,
-   "ms": 25246,
+   "ms": 25165,
    "sample": [
     "فرصة عمل دولية لدى الأمم المتحدة – مترجم ميداني للغة العربية",
     "WE’RE HIRING | Social Media Specialist & Moderator",
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1061,
+   "ms": 825,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 16590,
+   "ms": 16565,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 384,
+   "ms": 381,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 10620,
+   "ms": 10297,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 21,
-   "ms": 10277,
+   "ms": 222,
    "sample": [
     "وظائف سنتر شاهين: فرص عمل جديدة بمرتبات مميزة وعروض التعيين",
     "وظائف جامعة الأزهر: مطلوب موظفون بنظام الندب في كلية الشريعة والقانون بالدقهلية تفهنا الأشراف",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 255,
+   "ms": 247,
    "sample": [
     "مساعد مدير الإشراف الداخلي لدى نوفوتيل شرم الشيخ",
     "مدير هندسة وصيانة لدى ريكسوس بريميوم في العلمين الجديدة",
@@ -104,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1167,
+   "ms": 1256,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27379
+   "ms": 27573
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1698,
+   "ms": 1647,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
