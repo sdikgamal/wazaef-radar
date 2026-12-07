@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T15:05:24.233Z",
+ "updated": "2026-12-07T15:09:44.152Z",
  "total": 2190,
  "new": 4,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 530,
+   "ms": 367,
    "sample": [
     "وزارة الموارد المائية والري 2026 | مطلوب فنيين وحرفيين وسائقين",
     "شركة روتو",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 472,
+   "ms": 460,
    "sample": [
     "Ai Engineer Seniormid Level Infinite Control",
     "Human Resource Recruiter Openfr8 L L Z Fz Dubai United Arab Emirates",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 272,
-   "ms": 27386,
+   "ms": 26973,
    "sample": [
     "We're Hiring at AMIT Learning!",
     "عايز شغل من البيت انضم لـ أكبر قناة وظائف عن بُعد | Remote Jobs 👇",
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1172,
+   "ms": 1411,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 19844,
+   "ms": 19946,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 639,
+   "ms": 649,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 306,
+   "ms": 356,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 22,
-   "ms": 460,
+   "ms": 288,
    "sample": [
     "عاجل.. 150 فرصة عمل خالية بشركة فايف بيلدرز في مشروع وادي الطاقة (إنرجي فالي) بالمنيا",
     "مسابقة وظائف وزارة الخارجية المصرية تعرف علي تفاصيل التقديم لوظيفة ملحق بالسلك الدبلوماسي والقنصلي",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 798,
+   "ms": 670,
    "sample": [
     "وظيفة مساعد رئيس قسم مطبخ في فيرمونت نايل سيتي بالقاهرة",
     "مساعد مدير الإشراف الداخلي لدى نوفوتيل شرم الشيخ",
@@ -104,13 +104,13 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 2025,
+   "ms": 1876,
    "sample": []
   },
   "tanqeeb": {
    "ok": true,
    "n": 1,
-   "ms": 1618,
+   "ms": 1299,
    "sample": [
     "Production Worker"
    ]
@@ -118,7 +118,7 @@
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1837,
+   "ms": 1871,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -128,7 +128,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 73,
+   "ms": 59,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
