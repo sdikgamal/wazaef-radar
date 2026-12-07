@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T19:28:02.421Z",
- "total": 2246,
- "new": 4,
+ "updated": "2026-12-07T19:33:08.122Z",
+ "total": 2247,
+ "new": 5,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 10568,
+   "ms": 2497,
    "sample": [
     "امين مخزن",
     "خدمة عملاء",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 1127,
+   "ms": 677,
    "sample": [
     "Ai Engineer Seniormid Level Infinite Control",
     "Human Resource Recruiter Openfr8 L L Z Fz Dubai United Arab Emirates",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 277,
-   "ms": 26977,
+   "ms": 25968,
    "sample": [
     "مطلوب موظفة استقبال – شركة مقاولات وتوريدات",
     "Get hands-on marketing experience with consumer electronics brands.",
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1412,
+   "ms": 1645,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 20028,
+   "ms": 20065,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 526,
+   "ms": 607,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 5505,
+   "ms": 2283,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 22,
-   "ms": 5378,
+   "ms": 374,
    "sample": [
     "عاجل.. 150 فرصة عمل خالية بشركة فايف بيلدرز في مشروع وادي الطاقة (إنرجي فالي) بالمنيا",
     "مسابقة وظائف وزارة الخارجية المصرية تعرف علي تفاصيل التقديم لوظيفة ملحق بالسلك الدبلوماسي والقنصلي",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 897,
+   "ms": 1112,
    "sample": [
     "وظيفة باريستا لدى لابوار في الجيزة براتب حتى ١٥ ألف جنيه",
     "وظيفة محاسب حسابات عملاء لدى بيتي في القطامية بالقاهرة",
@@ -104,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1487,
+   "ms": 1555,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27656
+   "ms": 27828
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1940,
+   "ms": 1911,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 102,
+   "ms": 48,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -134,8 +134,8 @@
   }
  },
  "stored": {
+  "Telegram: فرص شغل": 98,
   "Telegram: وظائف بنها": 29,
-  "Telegram: فرص شغل": 97,
   "Telegram: إيجينكس": 17,
   "Telegram: هنوظفك": 68,
   "Telegram: EgyINCS": 26,
