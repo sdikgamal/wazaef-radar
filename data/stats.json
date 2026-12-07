@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T01:55:25.825Z",
- "total": 2002,
- "new": 5,
+ "updated": "2026-12-07T01:59:44.526Z",
+ "total": 2003,
+ "new": 6,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 187,
+   "ms": 157,
    "sample": [
     "وزارة الموارد المائية والري 2026 | مطلوب فنيين وحرفيين وسائقين",
     "شركة روتو",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 455,
+   "ms": 466,
    "sample": [
     "Ai Engineer Seniormid Level Infinite Control",
     "Human Resource Recruiter Openfr8 L L Z Fz Dubai United Arab Emirates",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 272,
-   "ms": 24653,
+   "ms": 24624,
    "sample": [
     "فرصة عمل دولية لدى الأمم المتحدة – مترجم ميداني للغة العربية",
     "WE’RE HIRING | Social Media Specialist & Moderator",
@@ -46,25 +46,25 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1114,
+   "ms": 8236,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 19119,
+   "ms": 19263,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 524,
+   "ms": 585,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 162,
+   "ms": 161,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 21,
-   "ms": 181,
+   "ms": 169,
    "sample": [
     "وظائف سنتر شاهين: فرص عمل جديدة بمرتبات مميزة وعروض التعيين",
     "وظائف جامعة الأزهر: مطلوب موظفون بنظام الندب في كلية الشريعة والقانون بالدقهلية تفهنا الأشراف",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 202,
+   "ms": 196,
    "sample": [
     "مساعد مدير الإشراف الداخلي لدى نوفوتيل شرم الشيخ",
     "مدير هندسة وصيانة لدى ريكسوس بريميوم في العلمين الجديدة",
@@ -104,19 +104,21 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1791,
+   "ms": 2028,
    "sample": []
   },
   "tanqeeb": {
    "ok": true,
-   "n": 0,
-   "ms": 513,
-   "sample": []
+   "n": 1,
+   "ms": 1089,
+   "sample": [
+    "Paper and Book Factory Worker"
+   ]
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1721,
+   "ms": 1661,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -126,7 +128,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 77,
+   "ms": 41,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -135,9 +137,9 @@
   }
  },
  "stored": {
+  "تنقيب": 193,
   "وظائف العرب": 133,
   "Telegram: فرص شغل": 68,
-  "تنقيب": 192,
   "Telegram: شغلانة": 22,
   "Wuzzuf": 701,
   "إيجي جوب": 41,
