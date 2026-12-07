@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T23:55:06.511Z",
- "total": 1876,
- "new": 5,
+ "updated": "2026-12-07T00:00:05.198Z",
+ "total": 1980,
+ "new": 109,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 10637,
+   "ms": 2347,
    "sample": [
     "وزارة الموارد المائية والري 2026 | مطلوب فنيين وحرفيين وسائقين",
     "شركة روتو",
@@ -15,18 +15,18 @@
   },
   "wuzzuf": {
    "ok": true,
-   "n": 394,
-   "ms": 508,
+   "n": 393,
+   "ms": 520,
    "sample": [
-    "Technical Office Engineer Mobica",
-    "Junior Gl Accountant Aswaq",
-    "Odoo Implementer Kandil Industries"
+    "Ai Engineer Seniormid Level Infinite Control",
+    "Human Resource Recruiter Openfr8 L L Z Fz Dubai United Arab Emirates",
+    "Business Development Executive Localization Medadtrans"
    ]
   },
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 272,
-   "ms": 27010,
+   "ms": 27069,
    "sample": [
     "فرصة عمل دولية لدى الأمم المتحدة – مترجم ميداني للغة العربية",
     "WE’RE HIRING | Social Media Specialist & Moderator",
@@ -46,25 +46,25 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1073,
+   "ms": 3508,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 22043,
+   "ms": 23828,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 636,
+   "ms": 493,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 397,
+   "ms": 334,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 21,
-   "ms": 454,
+   "ms": 414,
    "sample": [
     "وظائف سنتر شاهين: فرص عمل جديدة بمرتبات مميزة وعروض التعيين",
     "وظائف جامعة الأزهر: مطلوب موظفون بنظام الندب في كلية الشريعة والقانون بالدقهلية تفهنا الأشراف",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 406,
+   "ms": 393,
    "sample": [
     "فني صيانة موبايلات لدى أوبو في العجمي بالإسكندرية",
     "مساعد مدير حجوزات لدى نوفوتيل في مرسى علم",
@@ -104,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 3454,
+   "ms": 2608,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 28130
+   "ms": 28190
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1943,
+   "ms": 1853,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 58,
+   "ms": 89,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -135,6 +135,8 @@
  },
  "stored": {
   "وظائف العرب": 133,
+  "Telegram: شغلانة": 22,
+  "Wuzzuf": 701,
   "إيجي جوب": 41,
   "Telegram: فرص شغل": 66,
   "Telegram: هنوظفك": 57,
@@ -146,7 +148,6 @@
   "Telegram: وظائف طنطا": 68,
   "Telegram: إيجينكس": 15,
   "Telegram: EgyINCS": 23,
-  "Telegram: شغلانة": 21,
   "Telegram: وظائف هندسية": 30,
   "Telegram: Job offers": 19,
   "Telegram: وظايف يوميا": 15,
@@ -155,7 +156,6 @@
   "Telegram: وظائف فرصنا": 22,
   "Telegram: وظائف مصر": 36,
   "Telegram: وظائف.كوم": 22,
-  "Wuzzuf": 598,
   "Telegram: إيجينكس تدريب": 14,
   "توظيفي": 1,
   "Thndr (وظائف الشركة)": 10,
