@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T15:31:27.629Z",
- "total": 2192,
+ "updated": "2026-12-07T15:35:47.047Z",
+ "total": 2193,
  "new": 5,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 561,
+   "ms": 344,
    "sample": [
     "وزارة الموارد المائية والري 2026 | مطلوب فنيين وحرفيين وسائقين",
     "شركة روتو",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 529,
+   "ms": 457,
    "sample": [
     "Ai Engineer Seniormid Level Infinite Control",
     "Human Resource Recruiter Openfr8 L L Z Fz Dubai United Arab Emirates",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
@@ -35,8 +35,8 @@
   },
   "telegram": {
    "ok": true,
-   "n": 271,
-   "ms": 26719,
+   "n": 272,
+   "ms": 26710,
    "sample": [
     "We're Hiring at AMIT Learning!",
     "عايز شغل من البيت انضم لـ أكبر قناة وظائف عن بُعد | Remote Jobs 👇",
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1147,
+   "ms": 908,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 20112,
+   "ms": 19871,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 529,
+   "ms": 624,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 338,
+   "ms": 518,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 22,
-   "ms": 470,
+   "ms": 311,
    "sample": [
     "عاجل.. 150 فرصة عمل خالية بشركة فايف بيلدرز في مشروع وادي الطاقة (إنرجي فالي) بالمنيا",
     "مسابقة وظائف وزارة الخارجية المصرية تعرف علي تفاصيل التقديم لوظيفة ملحق بالسلك الدبلوماسي والقنصلي",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 617,
+   "ms": 697,
    "sample": [
     "وظيفة مساعد رئيس قسم مطبخ في فيرمونت نايل سيتي بالقاهرة",
     "مساعد مدير الإشراف الداخلي لدى نوفوتيل شرم الشيخ",
@@ -104,22 +104,21 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1949,
+   "ms": 1877,
    "sample": []
   },
   "tanqeeb": {
    "ok": true,
-   "n": 2,
-   "ms": 1791,
+   "n": 1,
+   "ms": 1448,
    "sample": [
-    "Packaging and Filling Work",
     "Production Worker"
    ]
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1773,
+   "ms": 1785,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -129,7 +128,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 56,
+   "ms": 41,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -139,11 +138,11 @@
  },
  "stored": {
   "تنقيب": 251,
+  "Telegram: فرص شغل": 86,
   "Telegram: وظائف هندسية": 37,
   "Telegram: هنوظفك": 65,
   "إيجي جوب": 42,
   "Telegram: وظائف صعيد مصر": 45,
-  "Telegram: فرص شغل": 85,
   "إيجيبتي جوبز": 26,
   "Telegram: سيراس": 300,
   "Telegram: Job offers": 20,
