@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T01:29:25.438Z",
+ "updated": "2026-12-07T01:33:49.335Z",
  "total": 2002,
- "new": 26,
+ "new": 5,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 213,
+   "ms": 166,
    "sample": [
     "وزارة الموارد المائية والري 2026 | مطلوب فنيين وحرفيين وسائقين",
     "شركة روتو",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 463,
+   "ms": 666,
    "sample": [
     "Ai Engineer Seniormid Level Infinite Control",
     "Human Resource Recruiter Openfr8 L L Z Fz Dubai United Arab Emirates",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 272,
-   "ms": 24765,
+   "ms": 24921,
    "sample": [
     "فرصة عمل دولية لدى الأمم المتحدة – مترجم ميداني للغة العربية",
     "WE’RE HIRING | Social Media Specialist & Moderator",
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 740,
+   "ms": 2262,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 18973,
+   "ms": 19177,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 383,
+   "ms": 525,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 230,
+   "ms": 200,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 21,
-   "ms": 425,
+   "ms": 204,
    "sample": [
     "وظائف سنتر شاهين: فرص عمل جديدة بمرتبات مميزة وعروض التعيين",
     "وظائف جامعة الأزهر: مطلوب موظفون بنظام الندب في كلية الشريعة والقانون بالدقهلية تفهنا الأشراف",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 726,
+   "ms": 601,
    "sample": [
     "مساعد مدير الإشراف الداخلي لدى نوفوتيل شرم الشيخ",
     "مدير هندسة وصيانة لدى ريكسوس بريميوم في العلمين الجديدة",
@@ -104,23 +104,19 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1201,
+   "ms": 1710,
    "sample": []
   },
   "tanqeeb": {
    "ok": true,
-   "n": 20,
-   "ms": 11114,
-   "sample": [
-    "Manager, Social Media",
-    "Senior Associate, Performance, MENA",
-    "(Research Associate) Feed System Innovation"
-   ]
+   "n": 0,
+   "ms": 365,
+   "sample": []
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1652,
+   "ms": 1653,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -130,7 +126,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 64,
+   "ms": 45,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
