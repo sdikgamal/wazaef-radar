@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T19:12:55.914Z",
- "total": 2245,
- "new": 11,
+ "updated": "2026-12-07T19:18:31.491Z",
+ "total": 2246,
+ "new": 5,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 410,
+   "ms": 405,
    "sample": [
     "امين مخزن",
     "خدمة عملاء",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 993,
+   "ms": 1456,
    "sample": [
     "Ai Engineer Seniormid Level Infinite Control",
     "Human Resource Recruiter Openfr8 L L Z Fz Dubai United Arab Emirates",
@@ -35,8 +35,8 @@
   },
   "telegram": {
    "ok": true,
-   "n": 276,
-   "ms": 26337,
+   "n": 277,
+   "ms": 25879,
    "sample": [
     "مطلوب موظفة استقبال – شركة مقاولات وتوريدات",
     "Get hands-on marketing experience with consumer electronics brands.",
@@ -46,29 +46,25 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1602,
+   "ms": 2311,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
-   "n": 4,
-   "ms": 47486,
-   "sample": [
-    "مطلوب سائق مندوب فى شركة توزيع كبرى",
-    "وظيفة سائق فى شركة رامكو فارم لتجارة وتوزيع الأدوية - الاسكندرية",
-    "وظيفة بائع عطور فى محل عطور"
-   ]
+   "n": 0,
+   "ms": 20283,
+   "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 3508,
+   "ms": 737,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -78,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 10375,
+   "ms": 2155,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -88,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 22,
-   "ms": 10497,
+   "ms": 469,
    "sample": [
     "عاجل.. 150 فرصة عمل خالية بشركة فايف بيلدرز في مشروع وادي الطاقة (إنرجي فالي) بالمنيا",
     "مسابقة وظائف وزارة الخارجية المصرية تعرف علي تفاصيل التقديم لوظيفة ملحق بالسلك الدبلوماسي والقنصلي",
@@ -98,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 362,
+   "ms": 574,
    "sample": [
     "وظيفة باريستا لدى لابوار في الجيزة براتب حتى ١٥ ألف جنيه",
     "وظيفة محاسب حسابات عملاء لدى بيتي في القطامية بالقاهرة",
@@ -108,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1702,
+   "ms": 1540,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27782
+   "ms": 27699
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1959,
+   "ms": 1861,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -129,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 119,
+   "ms": 51,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -138,7 +134,7 @@
   }
  },
  "stored": {
-  "Telegram: وظائف بنها": 28,
+  "Telegram: وظائف بنها": 29,
   "Telegram: فرص شغل": 97,
   "Telegram: إيجينكس": 17,
   "Telegram: هنوظفك": 68,
