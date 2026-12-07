@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T21:55:01.500Z",
- "total": 2344,
- "new": 4,
+ "updated": "2026-12-07T21:59:45.200Z",
+ "total": 2345,
+ "new": 5,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 362,
+   "ms": 278,
    "sample": [
     "سكرتارية وأعمال إدارية",
     "محاسب مخزن",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 728,
+   "ms": 390,
    "sample": [
     "Ai Engineer Seniormid Level Infinite Control",
     "Human Resource Recruiter Openfr8 L L Z Fz Dubai United Arab Emirates",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "serpapi": {
    "ok": false,
@@ -36,11 +36,11 @@
   "telegram": {
    "ok": true,
    "n": 277,
-   "ms": 25085,
+   "ms": 25157,
    "sample": [
-    "WE’RE HIRING!",
     "فرصة تنضم لطاقم الضيافة الجوية في النيل للطيران ✈️",
-    "النيابة العامة فاتحة باب الندب لوظائف تخصصية وكتابية وفنية ⚖️"
+    "النيابة العامة فاتحة باب الندب لوظائف تخصصية وكتابية وفنية ⚖️",
+    "We Are Hiring Now!"
    ]
   },
   "custom": {
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1042,
+   "ms": 8040,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 17097,
+   "ms": 18474,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 684,
+   "ms": 715,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 5410,
+   "ms": 267,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 288,
+   "ms": 358,
    "sample": [
     "وظائف المؤسسة القومية لتنمية الأسرة والمجتمع فرص عمل للأخصائيين",
     "وظائف مؤسسة مجدي يعقوب للقلب بمدينة 6 أكتوبر: مطلوب فني السلامة والصحة المهنية",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 9,
-   "ms": 240,
+   "ms": 659,
    "sample": [
     "تدريب بيتي ٢٠٢٧ لطلاب الجامعة وحديثي التخرج لمدة ٦ شهور في ٧ مجالات",
     "وظيفة مسؤول تنفيذي للعمليات في أمازون ناو بالإسكندرية بخبرة سنة",
@@ -104,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1412,
+   "ms": 1134,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27516
+   "ms": 27616
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1794,
+   "ms": 1781,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 72,
+   "ms": 96,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -134,10 +134,10 @@
   }
  },
  "stored": {
+  "Telegram: هنوظفك": 71,
   "Telegram: فرص شغل": 101,
   "Telegram: وظائف طنطا": 87,
   "تنقيب": 308,
-  "Telegram: هنوظفك": 70,
   "Telegram: إيجينكس تدريب": 16,
   "Telegram: EgyINCS": 28,
   "إيجيبتي جوبز": 28,
