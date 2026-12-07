@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T18:44:07.166Z",
- "total": 2234,
- "new": 4,
+ "updated": "2026-12-07T19:02:34.195Z",
+ "total": 2237,
+ "new": 7,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 11011,
+   "ms": 10594,
    "sample": [
     "امين مخزن",
     "خدمة عملاء",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 445,
+   "ms": 870,
    "sample": [
     "Ai Engineer Seniormid Level Infinite Control",
     "Human Resource Recruiter Openfr8 L L Z Fz Dubai United Arab Emirates",
@@ -31,16 +31,16 @@
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "telegram": {
    "ok": true,
-   "n": 274,
-   "ms": 26623,
+   "n": 275,
+   "ms": 27093,
    "sample": [
-    "مطلوب | مندوبين مبيعات",
     "مطلوب موظفة استقبال – شركة مقاولات وتوريدات",
-    "Get hands-on marketing experience with consumer electronics brands."
+    "Get hands-on marketing experience with consumer electronics brands.",
+    "WE’RE HIRING!"
    ]
   },
   "custom": {
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1974,
+   "ms": 1673,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 20115,
+   "ms": 20453,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 558,
+   "ms": 3474,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 10529,
+   "ms": 2267,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 22,
-   "ms": 2113,
+   "ms": 5768,
    "sample": [
     "عاجل.. 150 فرصة عمل خالية بشركة فايف بيلدرز في مشروع وادي الطاقة (إنرجي فالي) بالمنيا",
     "مسابقة وظائف وزارة الخارجية المصرية تعرف علي تفاصيل التقديم لوظيفة ملحق بالسلك الدبلوماسي والقنصلي",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 1286,
+   "ms": 1285,
    "sample": [
     "وظيفة باريستا لدى لابوار في الجيزة براتب حتى ١٥ ألف جنيه",
     "وظيفة محاسب حسابات عملاء لدى بيتي في القطامية بالقاهرة",
@@ -104,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1790,
+   "ms": 1536,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 28252
+   "ms": 27956
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1943,
+   "ms": 1940,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 109,
+   "ms": 127,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -134,15 +134,15 @@
   }
  },
  "stored": {
+  "Telegram: إيجينكس": 17,
+  "Telegram: هنوظفك": 68,
+  "Telegram: EgyINCS": 26,
   "Telegram: فرص شغل": 96,
   "Telegram: سيراس": 306,
   "إيجي جوب": 44,
   "تنقيب": 251,
-  "Telegram: هنوظفك": 67,
   "Telegram: وظائف صعيد مصر": 46,
   "Telegram: وظائف.كوم": 23,
-  "Telegram: إيجينكس": 16,
-  "Telegram: EgyINCS": 25,
   "Telegram: وظائف هندسية": 41,
   "Telegram: إيجينكس تدريب": 15,
   "إيجيبتي جوبز": 26,
