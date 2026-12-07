@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T05:04:01.817Z",
- "total": 2071,
- "new": 8,
+ "updated": "2026-12-07T05:08:56.999Z",
+ "total": 2072,
+ "new": 6,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 10468,
+   "ms": 5927,
    "sample": [
     "وزارة الموارد المائية والري 2026 | مطلوب فنيين وحرفيين وسائقين",
     "شركة روتو",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 1164,
+   "ms": 480,
    "sample": [
     "Ai Engineer Seniormid Level Infinite Control",
     "Human Resource Recruiter Openfr8 L L Z Fz Dubai United Arab Emirates",
@@ -31,12 +31,12 @@
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "telegram": {
    "ok": true,
    "n": 271,
-   "ms": 25777,
+   "ms": 25698,
    "sample": [
     "فرصة عمل دولية لدى الأمم المتحدة – مترجم ميداني للغة العربية",
     "WE’RE HIRING | Social Media Specialist & Moderator",
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1799,
+   "ms": 1958,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 20115,
+   "ms": 19812,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 669,
+   "ms": 670,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 447,
+   "ms": 10472,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 21,
-   "ms": 611,
+   "ms": 10503,
    "sample": [
     "وظائف سنتر شاهين: فرص عمل جديدة بمرتبات مميزة وعروض التعيين",
     "وظائف جامعة الأزهر: مطلوب موظفون بنظام الندب في كلية الشريعة والقانون بالدقهلية تفهنا الأشراف",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 946,
+   "ms": 425,
    "sample": [
     "مساعد مدير الإشراف الداخلي لدى نوفوتيل شرم الشيخ",
     "مدير هندسة وصيانة لدى ريكسوس بريميوم في العلمين الجديدة",
@@ -104,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1499,
+   "ms": 1562,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27572
+   "ms": 27680
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1874,
+   "ms": 1910,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 51,
+   "ms": 92,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -134,7 +134,7 @@
   }
  },
  "stored": {
-  "Telegram: سيراس": 261,
+  "Telegram: سيراس": 262,
   "Telegram: وظائف هندسية": 31,
   "وظائف العرب": 157,
   "Telegram: فرص شغل": 69,
