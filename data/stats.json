@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T04:29:03.322Z",
- "total": 2066,
+ "updated": "2026-12-07T04:53:37.656Z",
+ "total": 2068,
  "new": 7,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 510,
+   "ms": 10982,
    "sample": [
     "وزارة الموارد المائية والري 2026 | مطلوب فنيين وحرفيين وسائقين",
     "شركة روتو",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 462,
+   "ms": 455,
    "sample": [
     "Ai Engineer Seniormid Level Infinite Control",
     "Human Resource Recruiter Openfr8 L L Z Fz Dubai United Arab Emirates",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
@@ -35,8 +35,8 @@
   },
   "telegram": {
    "ok": true,
-   "n": 272,
-   "ms": 25517,
+   "n": 271,
+   "ms": 25532,
    "sample": [
     "فرصة عمل دولية لدى الأمم المتحدة – مترجم ميداني للغة العربية",
     "WE’RE HIRING | Social Media Specialist & Moderator",
@@ -52,22 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1083,
+   "ms": 1620,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
-   "n": 2,
-   "ms": 24061,
-   "sample": [
-    "وظائف محاسب",
-    "وظائف كول سنتر (بدون خبرة)"
-   ]
+   "n": 0,
+   "ms": 20537,
+   "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 610,
+   "ms": 600,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -77,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 301,
+   "ms": 5793,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -87,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 21,
-   "ms": 263,
+   "ms": 10723,
    "sample": [
     "وظائف سنتر شاهين: فرص عمل جديدة بمرتبات مميزة وعروض التعيين",
     "وظائف جامعة الأزهر: مطلوب موظفون بنظام الندب في كلية الشريعة والقانون بالدقهلية تفهنا الأشراف",
@@ -97,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 403,
+   "ms": 595,
    "sample": [
     "مساعد مدير الإشراف الداخلي لدى نوفوتيل شرم الشيخ",
     "مدير هندسة وصيانة لدى ريكسوس بريميوم في العلمين الجديدة",
@@ -107,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 2246,
+   "ms": 1936,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27799
+   "ms": 27599
   },
   "boards": {
    "ok": true,
    "n": 58,
-   "ms": 1821,
+   "ms": 1895,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -128,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 66,
+   "ms": 85,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -137,6 +134,8 @@
   }
  },
  "stored": {
+  "Telegram: وظائف هندسية": 31,
+  "Telegram: سيراس": 258,
   "وظائف العرب": 157,
   "Telegram: فرص شغل": 69,
   "تنقيب": 231,
@@ -146,12 +145,10 @@
   "Telegram: هنوظفك": 57,
   "Telegram: وظائف صعيد مصر": 43,
   "إيجيبتي جوبز": 24,
-  "Telegram: سيراس": 257,
   "HireMeNow": 79,
   "Telegram: وظائف طنطا": 68,
   "Telegram: إيجينكس": 15,
   "Telegram: EgyINCS": 23,
-  "Telegram: وظائف هندسية": 30,
   "Telegram: Job offers": 19,
   "Telegram: وظايف يوميا": 15,
   "Telegram: وظائف مالية ومحاسبية": 21,
