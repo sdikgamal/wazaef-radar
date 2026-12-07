@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T20:51:52.370Z",
+ "updated": "2026-12-07T20:56:17.057Z",
  "total": 2333,
- "new": 14,
+ "new": 4,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 378,
+   "ms": 319,
    "sample": [
     "سكرتارية وأعمال إدارية",
     "محاسب مخزن",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 458,
+   "ms": 454,
    "sample": [
     "Ai Engineer Seniormid Level Infinite Control",
     "Human Resource Recruiter Openfr8 L L Z Fz Dubai United Arab Emirates",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 278,
-   "ms": 27263,
+   "ms": 26935,
    "sample": [
     "Get hands-on marketing experience with consumer electronics brands.",
     "WE’RE HIRING!",
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1155,
+   "ms": 1204,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 19881,
+   "ms": 44149,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 593,
+   "ms": 539,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 295,
+   "ms": 2269,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 412,
+   "ms": 613,
    "sample": [
     "وظائف المؤسسة القومية لتنمية الأسرة والمجتمع فرص عمل للأخصائيين",
     "وظائف مؤسسة مجدي يعقوب للقلب بمدينة 6 أكتوبر: مطلوب فني السلامة والصحة المهنية",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 9,
-   "ms": 866,
+   "ms": 1255,
    "sample": [
     "تدريب بيتي ٢٠٢٧ لطلاب الجامعة وحديثي التخرج لمدة ٦ شهور في ٧ مجالات",
     "وظيفة مسؤول تنفيذي للعمليات في أمازون ناو بالإسكندرية بخبرة سنة",
@@ -104,23 +104,19 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1983,
+   "ms": 1970,
    "sample": []
   },
   "tanqeeb": {
    "ok": true,
-   "n": 10,
-   "ms": 6610,
-   "sample": [
-    "Publishing Rights Specialist",
-    "Growth & Strategic Partnerships Executive - Fintech experience - GCC countries",
-    "Sales Supervisor real estate"
-   ]
+   "n": 0,
+   "ms": 754,
+   "sample": []
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1844,
+   "ms": 1755,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -130,7 +126,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 63,
+   "ms": 58,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
