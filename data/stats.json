@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T20:42:58.073Z",
- "total": 2314,
- "new": 18,
+ "updated": "2026-12-07T20:47:27.505Z",
+ "total": 2323,
+ "new": 13,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 2311,
+   "ms": 425,
    "sample": [
     "سكرتارية وأعمال إدارية",
     "محاسب مخزن",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 461,
+   "ms": 430,
    "sample": [
     "Ai Engineer Seniormid Level Infinite Control",
     "Human Resource Recruiter Openfr8 L L Z Fz Dubai United Arab Emirates",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 278,
-   "ms": 27045,
+   "ms": 26980,
    "sample": [
     "Get hands-on marketing experience with consumer electronics brands.",
     "WE’RE HIRING!",
@@ -46,25 +46,25 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 0,
+   "ms": 1,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1675,
+   "ms": 1268,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 20233,
+   "ms": 19942,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 620,
+   "ms": 573,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 285,
+   "ms": 280,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 420,
+   "ms": 2255,
    "sample": [
     "وظائف المؤسسة القومية لتنمية الأسرة والمجتمع فرص عمل للأخصائيين",
     "وظائف مؤسسة مجدي يعقوب للقلب بمدينة 6 أكتوبر: مطلوب فني السلامة والصحة المهنية",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 9,
-   "ms": 729,
+   "ms": 568,
    "sample": [
     "تدريب بيتي ٢٠٢٧ لطلاب الجامعة وحديثي التخرج لمدة ٦ شهور في ٧ مجالات",
     "وظيفة مسؤول تنفيذي للعمليات في أمازون ناو بالإسكندرية بخبرة سنة",
@@ -104,23 +104,23 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 2158,
+   "ms": 1879,
    "sample": []
   },
   "tanqeeb": {
    "ok": true,
-   "n": 13,
-   "ms": 8413,
+   "n": 8,
+   "ms": 5499,
    "sample": [
-    "Maintenance Technician",
-    "Sales Development Representative",
-    "Sales Engineer - Local & Export Sales"
+    "Senior Paid Media Manager",
+    "Finance Manager Cluster",
+    "Talent Acquisition Specialist"
    ]
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1764,
+   "ms": 1753,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -130,7 +130,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 51,
+   "ms": 63,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -139,8 +139,9 @@
   }
  },
  "stored": {
+  "تنقيب": 292,
+  "Telegram: EgyINCS": 28,
   "إيجيبتي جوبز": 28,
-  "تنقيب": 284,
   "Telegram: وظائف طنطا": 85,
   "Telegram: سيراس": 311,
   "Telegram: فرص شغل": 100,
@@ -148,7 +149,6 @@
   "Telegram: هنوظفك": 69,
   "HireMeNow": 94,
   "Telegram: وظائف صعيد مصر": 47,
-  "Telegram: EgyINCS": 27,
   "إيجي جوب": 53,
   "Telegram: وظائف بنها": 29,
   "Telegram: وظائف.كوم": 23,
