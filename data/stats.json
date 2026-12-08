@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T08:45:17.762Z",
- "total": 2453,
- "new": 3,
+ "updated": "2026-12-08T08:50:32.136Z",
+ "total": 2458,
+ "new": 8,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 10449,
+   "ms": 385,
    "sample": [
     "سكرتارية وأعمال إدارية",
     "محاسب مخزن",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 485,
+   "ms": 503,
    "sample": [
     "Cost Accountant Supervisor Construction Industry Is Required Aswaq",
     "Testing Engineer Erpplus5",
@@ -26,17 +26,17 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "telegram": {
    "ok": true,
-   "n": 276,
-   "ms": 26729,
+   "n": 278,
+   "ms": 26721,
    "sample": [
     "We Are Hiring Now!",
     "We’re looking for a Senior Copywriter!",
@@ -46,28 +46,25 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1088,
+   "ms": 1288,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
-   "n": 2,
-   "ms": 34265,
-   "sample": [
-    "وظيفة مدير حسابات (Accounts Manager)",
-    "وظائف العبور - مطلوب مندوب مبيعات كبار العملاء"
-   ]
+   "n": 0,
+   "ms": 30044,
+   "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 707,
+   "ms": 613,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -77,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 5354,
+   "ms": 2127,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -87,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 621,
+   "ms": 304,
    "sample": [
     "وظائف المؤسسة القومية لتنمية الأسرة والمجتمع فرص عمل للأخصائيين",
     "وظائف مؤسسة مجدي يعقوب للقلب بمدينة 6 أكتوبر: مطلوب فني السلامة والصحة المهنية",
@@ -97,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 693,
+   "ms": 1087,
    "sample": [
     "مساعد مدير علاقات الضيوف لدى فيرمونت نايل سيتي بالقاهرة",
     "منسق حجوزات مجموعات لدى سوفيتيل القاهرة داون تاون نايل",
@@ -107,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1877,
+   "ms": 1959,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 28232
+   "ms": 28220
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1861,
+   "ms": 1936,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -128,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 110,
+   "ms": 41,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -137,10 +134,11 @@
   }
  },
  "stored": {
+  "Telegram: سيراس": 320,
+  "Telegram: وظائف طنطا": 91,
   "Telegram: هنوظفك": 74,
   "Telegram: وظائف مصر": 56,
   "وظائف العرب": 176,
-  "Telegram: سيراس": 319,
   "Telegram: فرص شغل": 111,
   "Telegram: وظائف هندسية": 46,
   "تنقيب": 328,
@@ -148,7 +146,6 @@
   "Telegram: شغلانة": 24,
   "Telegram: وظائف بنها": 30,
   "إيجي جوب": 63,
-  "Telegram: وظائف طنطا": 87,
   "Telegram: إيجينكس تدريب": 16,
   "Telegram: EgyINCS": 28,
   "إيجيبتي جوبز": 28,
