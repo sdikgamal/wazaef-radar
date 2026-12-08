@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T05:20:29.912Z",
+ "updated": "2026-12-08T05:25:35.200Z",
  "total": 2441,
- "new": 4,
+ "new": 3,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 462,
+   "ms": 5767,
    "sample": [
     "سكرتارية وأعمال إدارية",
     "محاسب مخزن",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 513,
+   "ms": 489,
    "sample": [
     "Cost Accountant Supervisor Construction Industry Is Required Aswaq",
     "Testing Engineer Erpplus5",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 279,
-   "ms": 26755,
+   "ms": 26793,
    "sample": [
     "النيابة العامة فاتحة باب الندب لوظائف تخصصية وكتابية وفنية ⚖️",
     "We Are Hiring Now!",
@@ -46,28 +46,27 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 0,
+   "ms": 1,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1154,
+   "ms": 1062,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
-   "n": 2,
-   "ms": 32258,
+   "n": 1,
+   "ms": 32095,
    "sample": [
-    "وظيفة سائق فى شركة Silver Eagle للتوريدات",
-    "وظائف العبور - مطلوب مندوب مبيعات كبار العملاء"
+    "وظيفة مدير حسابات (Accounts Manager)"
    ]
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 625,
+   "ms": 693,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -77,7 +76,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 2378,
+   "ms": 447,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -87,7 +86,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 5797,
+   "ms": 355,
    "sample": [
     "وظائف المؤسسة القومية لتنمية الأسرة والمجتمع فرص عمل للأخصائيين",
     "وظائف مؤسسة مجدي يعقوب للقلب بمدينة 6 أكتوبر: مطلوب فني السلامة والصحة المهنية",
@@ -97,7 +96,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 1141,
+   "ms": 700,
    "sample": [
     "مساعد مدير علاقات الضيوف لدى فيرمونت نايل سيتي بالقاهرة",
     "منسق حجوزات مجموعات لدى سوفيتيل القاهرة داون تاون نايل",
@@ -107,18 +106,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1807,
+   "ms": 1733,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 28264
+   "ms": 28201
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1987,
+   "ms": 1994,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -128,7 +127,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 111,
+   "ms": 109,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
