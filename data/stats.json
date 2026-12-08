@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T14:10:34.307Z",
+ "updated": "2026-12-08T14:15:41.881Z",
  "total": 2500,
- "new": 6,
+ "new": 7,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 10951,
+   "ms": 2587,
    "sample": [
     "سكرتارية وأعمال إدارية",
     "محاسب مخزن",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 1994,
+   "ms": 623,
    "sample": [
     "Cost Accountant Supervisor Construction Industry Is Required Aswaq",
     "Testing Engineer Erpplus5",
@@ -31,12 +31,12 @@
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "telegram": {
    "ok": true,
    "n": 276,
-   "ms": 26526,
+   "ms": 26430,
    "sample": [
     "فرصة عمل للمترجمين العرب عن بُعد مع شركة LILT العالمية!",
     "فرصة عمل عن بُعد للمترجمين الفوريين | Arabic Remote Interpreters",
@@ -46,20 +46,22 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1281,
+   "ms": 1175,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
-   "n": 0,
-   "ms": 28909,
-   "sample": []
+   "n": 1,
+   "ms": 31741,
+   "sample": [
+    "وظيفة مدير حسابات (Accounts Manager)"
+   ]
   },
   "wzaeif": {
    "ok": true,
@@ -74,7 +76,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 2157,
+   "ms": 2211,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +86,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 521,
+   "ms": 395,
    "sample": [
     "وظائف المؤسسة القومية لتنمية الأسرة والمجتمع فرص عمل للأخصائيين",
     "وظائف مؤسسة مجدي يعقوب للقلب بمدينة 6 أكتوبر: مطلوب فني السلامة والصحة المهنية",
@@ -94,7 +96,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 243,
+   "ms": 269,
    "sample": [
     "مساعد مدير علاقات الضيوف لدى فيرمونت نايل سيتي بالقاهرة",
     "منسق حجوزات مجموعات لدى سوفيتيل القاهرة داون تاون نايل",
@@ -104,18 +106,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1732,
+   "ms": 1654,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 28072
+   "ms": 28057
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1919,
+   "ms": 1934,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +127,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 108,
+   "ms": 104,
    "sample": [
     "Tier III Service Desk Engineer",
     "Freelance Writer",
@@ -134,6 +136,7 @@
   }
  },
  "stored": {
+  "Telegram: وظائف صعيد مصر": 48,
   "Telegram: فرص شغل": 118,
   "Telegram: هنوظفك": 78,
   "Telegram: سيراس": 330,
@@ -146,14 +149,13 @@
   "تنقيب": 328,
   "Wuzzuf": 730,
   "Telegram: شغلانة": 24,
-  "Robusta (وظائف الشركة)": 15,
+  "Robusta (وظائف الشركة)": 14,
   "إيجي جوب": 63,
   "Telegram: إيجينكس تدريب": 16,
   "Telegram: EgyINCS": 28,
   "إيجيبتي جوبز": 28,
   "Telegram: إيجينكس": 18,
   "HireMeNow": 94,
-  "Telegram: وظائف صعيد مصر": 47,
   "Telegram: وظائف.كوم": 23,
   "Telegram: Job offers": 20,
   "Remotive (عن بعد)": 7,
