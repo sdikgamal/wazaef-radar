@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T19:45:40.159Z",
+ "updated": "2026-12-08T19:50:51.563Z",
  "total": 2500,
- "new": 79,
+ "new": 80,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 402,
+   "ms": 2388,
    "sample": [
     "سكرتيرة",
     "محاسب",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 1437,
+   "ms": 1407,
    "sample": [
     "Cost Accountant Supervisor Construction Industry Is Required Aswaq",
     "Testing Engineer Erpplus5",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 275,
-   "ms": 26560,
+   "ms": 26417,
    "sample": [
     "CIB BANK IS HIRING! 🚨",
     "مطلوب سكرتير / سكرتيرة للعمل بعيادة بيطرية 🐾",
@@ -52,7 +52,7 @@
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 24334,
+   "ms": 19366,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,13 +62,13 @@
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 19995,
+   "ms": 20144,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 678,
+   "ms": 630,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -78,7 +78,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 344,
+   "ms": 429,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -88,7 +88,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 24,
-   "ms": 2166,
+   "ms": 451,
    "sample": [
     "وظائف شركة السكك الحديدية للخدمات المتكاملة في محطات المونوريل والمترو فرص عمل بمرتبات مجزية وسكن للمغتربين",
     "وظائف المؤسسة القومية لتنمية الأسرة والمجتمع فرص عمل للأخصائيين",
@@ -98,7 +98,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 678,
+   "ms": 604,
    "sample": [
     "مساعد مدير علاقات الضيوف لدى فيرمونت نايل سيتي بالقاهرة",
     "منسق حجوزات مجموعات لدى سوفيتيل القاهرة داون تاون نايل",
@@ -108,18 +108,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1836,
+   "ms": 1735,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 28223
+   "ms": 28173
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 2102,
+   "ms": 1959,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -129,7 +129,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 169,
+   "ms": 132,
    "sample": [
     "Tier III Service Desk Engineer",
     "Freelance Writer",
@@ -138,8 +138,8 @@
   }
  },
  "stored": {
+  "Telegram: فرص شغل": 126,
   "Telegram: وظائف صعيد مصر": 56,
-  "Telegram: فرص شغل": 125,
   "Telegram: هنوظفك": 94,
   "Telegram: وظائف هندسية": 55,
   "Telegram: سيراس": 347,
@@ -159,7 +159,7 @@
   "Wuzzuf": 730,
   "Robusta (وظائف الشركة)": 5,
   "إيجي جوب": 63,
-  "Telegram: إيجينكس تدريب": 13,
+  "Telegram: إيجينكس تدريب": 12,
   "Telegram: وظائف.كوم": 23,
   "Remotive (عن بعد)": 4,
   "Telegram: وظائف مالية ومحاسبية": 2,
