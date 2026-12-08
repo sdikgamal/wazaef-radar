@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T14:53:42.775Z",
+ "updated": "2026-12-08T14:58:42.434Z",
  "total": 2500,
- "new": 17,
+ "new": 19,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 482,
+   "ms": 475,
    "sample": [
     "سكرتارية وأعمال إدارية",
     "محاسب مخزن",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 839,
+   "ms": 1258,
    "sample": [
     "Cost Accountant Supervisor Construction Industry Is Required Aswaq",
     "Testing Engineer Erpplus5",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "serpapi": {
    "ok": false,
@@ -36,11 +36,11 @@
   "telegram": {
    "ok": true,
    "n": 278,
-   "ms": 26763,
+   "ms": 26669,
    "sample": [
-    "WE ARE HIRING!",
     "مطلوب Telesales Specialist",
-    "فرصة عمل للخريجين فقط – مؤهل عالي مع WE! 💜🚨"
+    "فرصة عمل للخريجين فقط – مؤهل عالي مع WE! 💜🚨",
+    "CIB BANK IS HIRING! 🚨"
    ]
   },
   "custom": {
@@ -52,13 +52,13 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 2066,
+   "ms": 1652,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 1,
-   "ms": 30419,
+   "ms": 31996,
    "sample": [
     "وظيفة مدير حسابات (Accounts Manager)"
    ]
@@ -66,7 +66,7 @@
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 933,
+   "ms": 615,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -76,7 +76,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 2331,
+   "ms": 10457,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -86,7 +86,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 473,
+   "ms": 382,
    "sample": [
     "وظائف المؤسسة القومية لتنمية الأسرة والمجتمع فرص عمل للأخصائيين",
     "وظائف مؤسسة مجدي يعقوب للقلب بمدينة 6 أكتوبر: مطلوب فني السلامة والصحة المهنية",
@@ -96,7 +96,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 1209,
+   "ms": 752,
    "sample": [
     "مساعد مدير علاقات الضيوف لدى فيرمونت نايل سيتي بالقاهرة",
     "منسق حجوزات مجموعات لدى سوفيتيل القاهرة داون تاون نايل",
@@ -106,18 +106,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1752,
+   "ms": 2301,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 28230
+   "ms": 28137
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1842,
+   "ms": 2005,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -127,7 +127,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 85,
+   "ms": 102,
    "sample": [
     "Tier III Service Desk Engineer",
     "Freelance Writer",
@@ -136,10 +136,10 @@
   }
  },
  "stored": {
+  "Telegram: هنوظفك": 85,
+  "Telegram: سيراس": 332,
   "Telegram: وظايف يوميا": 18,
-  "Telegram: سيراس": 331,
   "Telegram: وظائف هندسية": 52,
-  "Telegram: هنوظفك": 84,
   "Telegram: وظائف صعيد مصر": 48,
   "Telegram: فرص شغل": 118,
   "Telegram: وظائف بنها": 35,
@@ -150,7 +150,7 @@
   "تنقيب": 328,
   "Wuzzuf": 730,
   "Telegram: شغلانة": 24,
-  "Robusta (وظائف الشركة)": 9,
+  "Robusta (وظائف الشركة)": 7,
   "إيجي جوب": 63,
   "Telegram: إيجينكس تدريب": 16,
   "Telegram: EgyINCS": 28,
