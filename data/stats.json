@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T19:01:51.379Z",
+ "updated": "2026-12-08T19:07:15.719Z",
  "total": 2500,
  "new": 79,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 656,
+   "ms": 2193,
    "sample": [
     "سكرتيرة",
     "محاسب",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 921,
+   "ms": 536,
    "sample": [
     "Cost Accountant Supervisor Construction Industry Is Required Aswaq",
     "Testing Engineer Erpplus5",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 275,
-   "ms": 26564,
+   "ms": 27018,
    "sample": [
     "CIB BANK IS HIRING! 🚨",
     "مطلوب سكرتير / سكرتيرة للعمل بعيادة بيطرية 🐾",
@@ -52,7 +52,7 @@
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 20253,
+   "ms": 22659,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,13 +62,13 @@
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 19879,
+   "ms": 19962,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 784,
+   "ms": 922,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -78,7 +78,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 449,
+   "ms": 320,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -88,7 +88,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 24,
-   "ms": 374,
+   "ms": 494,
    "sample": [
     "وظائف شركة السكك الحديدية للخدمات المتكاملة في محطات المونوريل والمترو فرص عمل بمرتبات مجزية وسكن للمغتربين",
     "وظائف المؤسسة القومية لتنمية الأسرة والمجتمع فرص عمل للأخصائيين",
@@ -98,23 +98,23 @@
   "egyjob": {
    "ok": false,
    "error": "fetch failed",
-   "ms": 21091
+   "ms": 21128
   },
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1757,
+   "ms": 1747,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 28065
+   "ms": 28102
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1835,
+   "ms": 1971,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
