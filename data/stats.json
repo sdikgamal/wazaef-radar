@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T17:18:30.225Z",
+ "updated": "2026-12-08T17:23:25.505Z",
  "total": 2500,
  "new": 57,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 628,
+   "ms": 399,
    "sample": [
     "سكرتارية وأعمال إدارية",
     "محاسب مخزن",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 426,
+   "ms": 434,
    "sample": [
     "Cost Accountant Supervisor Construction Industry Is Required Aswaq",
     "Testing Engineer Erpplus5",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 274,
-   "ms": 25180,
+   "ms": 25061,
    "sample": [
     "مطلوب | مندوبين مبيعات",
     "We're Hiring at AMIT Learning!",
@@ -51,24 +51,24 @@
   },
   "egjobank": {
    "ok": true,
-   "n": 18,
-   "ms": 17444,
+   "n": 19,
+   "ms": 17721,
    "sample": [
     "موظف استقبال",
-    "مسؤول مبيعات – قطاع الفنادق والمشروعات (B2B)",
-    "أخصائي التسويق الرقمي وصناعة المحتوى — Digital Marketing & Content Specialist"
+    "مدير تسويق",
+    "مسؤول مبيعات – قطاع الفنادق والمشروعات (B2B)"
    ]
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 17001,
+   "ms": 16991,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 700,
+   "ms": 650,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -78,7 +78,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 359,
+   "ms": 250,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -88,7 +88,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 24,
-   "ms": 474,
+   "ms": 284,
    "sample": [
     "وظائف شركة السكك الحديدية للخدمات المتكاملة في محطات المونوريل والمترو فرص عمل بمرتبات مجزية وسكن للمغتربين",
     "وظائف المؤسسة القومية لتنمية الأسرة والمجتمع فرص عمل للأخصائيين",
@@ -98,7 +98,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 326,
+   "ms": 363,
    "sample": [
     "مساعد مدير علاقات الضيوف لدى فيرمونت نايل سيتي بالقاهرة",
     "منسق حجوزات مجموعات لدى سوفيتيل القاهرة داون تاون نايل",
@@ -108,18 +108,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1067,
+   "ms": 1347,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27669
+   "ms": 27557
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1758,
+   "ms": 1797,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -129,7 +129,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 50,
+   "ms": 75,
    "sample": [
     "Tier III Service Desk Engineer",
     "Freelance Writer",
