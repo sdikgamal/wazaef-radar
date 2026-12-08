@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T15:08:48.996Z",
+ "updated": "2026-12-08T15:14:02.858Z",
  "total": 2500,
- "new": 21,
+ "new": 22,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 5593,
+   "ms": 372,
    "sample": [
     "سكرتارية وأعمال إدارية",
     "محاسب مخزن",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 681,
+   "ms": 821,
    "sample": [
     "Cost Accountant Supervisor Construction Industry Is Required Aswaq",
     "Testing Engineer Erpplus5",
@@ -26,21 +26,21 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "telegram": {
    "ok": true,
-   "n": 278,
-   "ms": 27214,
+   "n": 277,
+   "ms": 26736,
    "sample": [
-    "مطلوب Telesales Specialist",
-    "فرصة عمل للخريجين فقط – مؤهل عالي مع WE! 💜🚨",
-    "CIB BANK IS HIRING! 🚨"
+    "CIB BANK IS HIRING! 🚨",
+    "لسه متخرج؟ وبتدور على بداية قوية لحياتك العملية؟",
+    "كول سنتر اكونت عربي للخريجين الولاد فقط 🚨🚨🚨🚨"
    ]
   },
   "custom": {
@@ -52,13 +52,13 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1421,
+   "ms": 2183,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 1,
-   "ms": 32183,
+   "ms": 30291,
    "sample": [
     "وظيفة مدير حسابات (Accounts Manager)"
    ]
@@ -76,7 +76,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 10301,
+   "ms": 10425,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -86,7 +86,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 432,
+   "ms": 2333,
    "sample": [
     "وظائف المؤسسة القومية لتنمية الأسرة والمجتمع فرص عمل للأخصائيين",
     "وظائف مؤسسة مجدي يعقوب للقلب بمدينة 6 أكتوبر: مطلوب فني السلامة والصحة المهنية",
@@ -96,7 +96,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 1058,
+   "ms": 1154,
    "sample": [
     "مساعد مدير علاقات الضيوف لدى فيرمونت نايل سيتي بالقاهرة",
     "منسق حجوزات مجموعات لدى سوفيتيل القاهرة داون تاون نايل",
@@ -106,18 +106,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1826,
+   "ms": 1812,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 28290
+   "ms": 28159
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1882,
+   "ms": 1900,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -127,7 +127,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 105,
+   "ms": 87,
    "sample": [
     "Tier III Service Desk Engineer",
     "Freelance Writer",
@@ -136,9 +136,9 @@
   }
  },
  "stored": {
+  "Telegram: هنوظفك": 86,
   "Telegram: فرص شغل": 119,
   "Telegram: سيراس": 333,
-  "Telegram: هنوظفك": 85,
   "Telegram: وظايف يوميا": 18,
   "Telegram: وظائف هندسية": 52,
   "Telegram: وظائف صعيد مصر": 48,
@@ -162,7 +162,7 @@
   "Remotive (عن بعد)": 5,
   "Telegram: وظائف مالية ومحاسبية": 21,
   "توظيفي": 1,
-  "Thndr (وظائف الشركة)": 6,
+  "Thndr (وظائف الشركة)": 5,
   "وظائف دوت كوم": 7,
   "Jumia (وظائف الشركة)": 3,
   "بنك الوظائف": 20,
