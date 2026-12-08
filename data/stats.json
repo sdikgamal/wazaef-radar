@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T05:55:57.716Z",
- "total": 2441,
- "new": 3,
+ "updated": "2026-12-08T06:00:47.375Z",
+ "total": 2442,
+ "new": 4,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 268,
+   "ms": 308,
    "sample": [
     "سكرتارية وأعمال إدارية",
     "محاسب مخزن",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 557,
+   "ms": 560,
    "sample": [
     "Cost Accountant Supervisor Construction Industry Is Required Aswaq",
     "Testing Engineer Erpplus5",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 279,
-   "ms": 24983,
+   "ms": 25132,
    "sample": [
     "النيابة العامة فاتحة باب الندب لوظائف تخصصية وكتابية وفنية ⚖️",
     "We Are Hiring Now!",
@@ -52,21 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 648,
+   "ms": 1659,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
-   "n": 1,
-   "ms": 24117,
-   "sample": [
-    "وظائف العبور - مطلوب مندوب مبيعات كبار العملاء"
-   ]
+   "n": 0,
+   "ms": 24151,
+   "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 653,
+   "ms": 631,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -76,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 5380,
+   "ms": 198,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -86,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 380,
+   "ms": 2049,
    "sample": [
     "وظائف المؤسسة القومية لتنمية الأسرة والمجتمع فرص عمل للأخصائيين",
     "وظائف مؤسسة مجدي يعقوب للقلب بمدينة 6 أكتوبر: مطلوب فني السلامة والصحة المهنية",
@@ -96,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 348,
+   "ms": 381,
    "sample": [
     "مساعد مدير علاقات الضيوف لدى فيرمونت نايل سيتي بالقاهرة",
     "منسق حجوزات مجموعات لدى سوفيتيل القاهرة داون تاون نايل",
@@ -106,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1150,
+   "ms": 1197,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27446
+   "ms": 27392
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1741,
+   "ms": 1658,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -127,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 62,
+   "ms": 27,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -137,8 +135,8 @@
  },
  "stored": {
   "وظائف العرب": 176,
+  "Telegram: سيراس": 319,
   "Telegram: فرص شغل": 111,
-  "Telegram: سيراس": 318,
   "Telegram: وظائف هندسية": 46,
   "تنقيب": 328,
   "Wuzzuf": 730,
