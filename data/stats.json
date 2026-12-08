@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T09:34:33.164Z",
- "total": 2471,
- "new": 5,
+ "updated": "2026-12-08T09:39:40.990Z",
+ "total": 2472,
+ "new": 4,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 10716,
+   "ms": 570,
    "sample": [
     "سكرتارية وأعمال إدارية",
     "محاسب مخزن",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 429,
+   "ms": 375,
    "sample": [
     "Cost Accountant Supervisor Construction Industry Is Required Aswaq",
     "Testing Engineer Erpplus5",
@@ -26,45 +26,45 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "telegram": {
    "ok": true,
    "n": 279,
-   "ms": 25651,
+   "ms": 25740,
    "sample": [
-    "We’re looking for a Senior Copywriter!",
     "مينفعش تعدي الفرصه دي 🔥",
-    "مطلوب | مندوبين مبيعات"
+    "مطلوب | مندوبين مبيعات",
+    "فرصة عمل للمترجمين العرب عن بُعد مع شركة LILT العالمية!"
    ]
   },
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 2245,
+   "ms": 1816,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 29927,
+   "ms": 30094,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 530,
+   "ms": 501,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 326,
+   "ms": 2236,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 4253,
+   "ms": 319,
    "sample": [
     "وظائف المؤسسة القومية لتنمية الأسرة والمجتمع فرص عمل للأخصائيين",
     "وظائف مؤسسة مجدي يعقوب للقلب بمدينة 6 أكتوبر: مطلوب فني السلامة والصحة المهنية",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 409,
+   "ms": 772,
    "sample": [
     "مساعد مدير علاقات الضيوف لدى فيرمونت نايل سيتي بالقاهرة",
     "منسق حجوزات مجموعات لدى سوفيتيل القاهرة داون تاون نايل",
@@ -104,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1482,
+   "ms": 1485,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27639
+   "ms": 27683
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1948,
+   "ms": 1816,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 90,
+   "ms": 44,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -134,11 +134,11 @@
   }
  },
  "stored": {
+  "Telegram: هنوظفك": 76,
   "Telegram: وظائف بنها": 32,
   "Telegram: وظائف هندسية": 48,
   "Telegram: وظائف طنطا": 94,
   "Telegram: فرص شغل": 112,
-  "Telegram: هنوظفك": 75,
   "Telegram: سيراس": 324,
   "Telegram: وظائف مصر": 56,
   "وظائف العرب": 176,
