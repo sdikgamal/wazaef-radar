@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T04:19:34.537Z",
+ "updated": "2026-12-08T04:24:02.950Z",
  "total": 2433,
  "new": 3,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 357,
+   "ms": 383,
    "sample": [
     "سكرتارية وأعمال إدارية",
     "محاسب مخزن",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 424,
+   "ms": 581,
    "sample": [
     "Cost Accountant Supervisor Construction Industry Is Required Aswaq",
     "Testing Engineer Erpplus5",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
@@ -52,19 +52,19 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1060,
+   "ms": 3181,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 29943,
+   "ms": 29860,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 505,
+   "ms": 553,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 334,
+   "ms": 311,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 319,
+   "ms": 332,
    "sample": [
     "وظائف المؤسسة القومية لتنمية الأسرة والمجتمع فرص عمل للأخصائيين",
     "وظائف مؤسسة مجدي يعقوب للقلب بمدينة 6 أكتوبر: مطلوب فني السلامة والصحة المهنية",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 400,
+   "ms": 385,
    "sample": [
     "مساعد مدير علاقات الضيوف لدى فيرمونت نايل سيتي بالقاهرة",
     "منسق حجوزات مجموعات لدى سوفيتيل القاهرة داون تاون نايل",
@@ -104,19 +104,19 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1859,
+   "ms": 1925,
    "sample": []
   },
   "tanqeeb": {
    "ok": true,
    "n": 0,
-   "ms": 773,
+   "ms": 854,
    "sample": []
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1872,
+   "ms": 1754,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -126,7 +126,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 39,
+   "ms": 58,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
