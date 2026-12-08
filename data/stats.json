@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T18:45:23.359Z",
+ "updated": "2026-12-08T18:50:51.910Z",
  "total": 2500,
  "new": 78,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 470,
+   "ms": 2262,
    "sample": [
     "سكرتيرة",
     "محاسب",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 828,
+   "ms": 593,
    "sample": [
     "Cost Accountant Supervisor Construction Industry Is Required Aswaq",
     "Testing Engineer Erpplus5",
@@ -31,12 +31,12 @@
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "telegram": {
    "ok": true,
    "n": 275,
-   "ms": 26373,
+   "ms": 26537,
    "sample": [
     "CIB BANK IS HIRING! 🚨",
     "مطلوب سكرتير / سكرتيرة للعمل بعيادة بيطرية 🐾",
@@ -52,7 +52,7 @@
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 22688,
+   "ms": 20372,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,13 +62,13 @@
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 19988,
+   "ms": 19999,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 947,
+   "ms": 750,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -78,7 +78,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 344,
+   "ms": 348,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -88,7 +88,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 24,
-   "ms": 2521,
+   "ms": 2050,
    "sample": [
     "وظائف شركة السكك الحديدية للخدمات المتكاملة في محطات المونوريل والمترو فرص عمل بمرتبات مجزية وسكن للمغتربين",
     "وظائف المؤسسة القومية لتنمية الأسرة والمجتمع فرص عمل للأخصائيين",
@@ -98,23 +98,23 @@
   "egyjob": {
    "ok": false,
    "error": "fetch failed",
-   "ms": 21091
+   "ms": 21114
   },
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1753,
+   "ms": 1721,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 28043
+   "ms": 28153
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1828,
+   "ms": 1927,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -124,7 +124,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 130,
+   "ms": 122,
    "sample": [
     "Tier III Service Desk Engineer",
     "Freelance Writer",
