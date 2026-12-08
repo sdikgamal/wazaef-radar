@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T04:28:33.449Z",
- "total": 2434,
+ "updated": "2026-12-08T04:50:22.771Z",
+ "total": 2435,
  "new": 4,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 411,
+   "ms": 455,
    "sample": [
     "سكرتارية وأعمال إدارية",
     "محاسب مخزن",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 466,
+   "ms": 1397,
    "sample": [
     "Cost Accountant Supervisor Construction Industry Is Required Aswaq",
     "Testing Engineer Erpplus5",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 279,
-   "ms": 26895,
+   "ms": 26871,
    "sample": [
     "النيابة العامة فاتحة باب الندب لوظائف تخصصية وكتابية وفنية ⚖️",
     "We Are Hiring Now!",
@@ -52,19 +52,21 @@
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1107,
+   "ms": 1017,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
-   "n": 0,
-   "ms": 30044,
-   "sample": []
+   "n": 1,
+   "ms": 29564,
+   "sample": [
+    "وظائف كول سنتر وسوشيال ميديا"
+   ]
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 514,
+   "ms": 554,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +76,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 291,
+   "ms": 583,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +86,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 481,
+   "ms": 528,
    "sample": [
     "وظائف المؤسسة القومية لتنمية الأسرة والمجتمع فرص عمل للأخصائيين",
     "وظائف مؤسسة مجدي يعقوب للقلب بمدينة 6 أكتوبر: مطلوب فني السلامة والصحة المهنية",
@@ -94,7 +96,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 404,
+   "ms": 859,
    "sample": [
     "مساعد مدير علاقات الضيوف لدى فيرمونت نايل سيتي بالقاهرة",
     "منسق حجوزات مجموعات لدى سوفيتيل القاهرة داون تاون نايل",
@@ -104,19 +106,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1821,
+   "ms": 1790,
    "sample": []
   },
   "tanqeeb": {
-   "ok": true,
-   "n": 0,
-   "ms": 733,
-   "sample": []
+   "ok": false,
+   "error": "no urls",
+   "ms": 28145
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1752,
+   "ms": 1950,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -126,7 +127,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 42,
+   "ms": 114,
    "sample": [
     "Freelance Writer",
     "Freelance Copywriter",
@@ -139,7 +140,7 @@
   "Telegram: سيراس": 318,
   "Telegram: وظائف هندسية": 46,
   "تنقيب": 328,
-  "وظائف العرب": 169,
+  "وظائف العرب": 170,
   "Wuzzuf": 730,
   "Telegram: شغلانة": 24,
   "Telegram: هنوظفك": 73,
