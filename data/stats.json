@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T15:34:24.224Z",
+ "updated": "2026-12-08T15:39:09.288Z",
  "total": 2500,
- "new": 32,
+ "new": 36,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 330,
+   "ms": 372,
    "sample": [
     "سكرتارية وأعمال إدارية",
     "محاسب مخزن",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 820,
+   "ms": 493,
    "sample": [
     "Cost Accountant Supervisor Construction Industry Is Required Aswaq",
     "Testing Engineer Erpplus5",
@@ -26,45 +26,45 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "telegram": {
    "ok": true,
    "n": 277,
-   "ms": 26555,
+   "ms": 26709,
    "sample": [
-    "CIB BANK IS HIRING! 🚨",
     "لسه متخرج؟ وبتدور على بداية قوية لحياتك العملية؟",
-    "كول سنتر اكونت عربي للخريجين الولاد فقط 🚨🚨🚨🚨"
+    "كول سنتر اكونت عربي للخريجين الولاد فقط 🚨🚨🚨🚨",
+    "مطلوب موظفة استقبال – شركة مقاولات وتوريدات"
    ]
   },
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 1201,
+   "ms": 1455,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 20086,
+   "ms": 20399,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 533,
+   "ms": 543,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -74,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 288,
+   "ms": 10291,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -84,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 477,
+   "ms": 278,
    "sample": [
     "وظائف المؤسسة القومية لتنمية الأسرة والمجتمع فرص عمل للأخصائيين",
     "وظائف مؤسسة مجدي يعقوب للقلب بمدينة 6 أكتوبر: مطلوب فني السلامة والصحة المهنية",
@@ -94,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 693,
+   "ms": 769,
    "sample": [
     "مساعد مدير علاقات الضيوف لدى فيرمونت نايل سيتي بالقاهرة",
     "منسق حجوزات مجموعات لدى سوفيتيل القاهرة داون تاون نايل",
@@ -104,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1794,
+   "ms": 1816,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 28200
+   "ms": 28199
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1942,
+   "ms": 1875,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -125,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 98,
+   "ms": 69,
    "sample": [
     "Tier III Service Desk Engineer",
     "Freelance Writer",
@@ -135,13 +135,13 @@
  },
  "stored": {
   "وظائف العرب": 187,
+  "Telegram: هنوظفك": 87,
+  "Telegram: وظائف صعيد مصر": 51,
   "Telegram: Job offers": 21,
-  "Telegram: هنوظفك": 86,
   "Telegram: فرص شغل": 119,
   "Telegram: سيراس": 333,
   "Telegram: وظايف يوميا": 18,
   "Telegram: وظائف هندسية": 52,
-  "Telegram: وظائف صعيد مصر": 48,
   "Telegram: وظائف بنها": 35,
   "Telegram: وظائف طنطا": 95,
   "Telegram: وظائف فرصنا": 36,
@@ -154,15 +154,15 @@
   "Telegram: إيجينكس تدريب": 16,
   "Telegram: EgyINCS": 28,
   "إيجيبتي جوبز": 28,
-  "Telegram: إيجينكس": 18,
+  "Telegram: إيجينكس": 17,
   "HireMeNow": 94,
   "Telegram: وظائف.كوم": 23,
   "Remotive (عن بعد)": 5,
-  "Telegram: وظائف مالية ومحاسبية": 21,
+  "Telegram: وظائف مالية ومحاسبية": 20,
   "توظيفي": 1,
   "Thndr (وظائف الشركة)": 2,
   "وظائف دوت كوم": 5,
   "Jumia (وظائف الشركة)": 3,
-  "بنك الوظائف": 20
+  "بنك الوظائف": 18
  }
 }
