@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08T15:29:30.938Z",
+ "updated": "2026-12-08T15:34:24.224Z",
  "total": 2500,
  "new": 32,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 455,
+   "ms": 330,
    "sample": [
     "سكرتارية وأعمال إدارية",
     "محاسب مخزن",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 393,
-   "ms": 501,
+   "ms": 820,
    "sample": [
     "Cost Accountant Supervisor Construction Industry Is Required Aswaq",
     "Testing Engineer Erpplus5",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 277,
-   "ms": 26619,
+   "ms": 26555,
    "sample": [
     "CIB BANK IS HIRING! 🚨",
     "لسه متخرج؟ وبتدور على بداية قوية لحياتك العملية؟",
@@ -46,27 +46,25 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 0,
+   "ms": 1,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 0,
-   "ms": 5380,
+   "ms": 1201,
    "sample": []
   },
   "jobsarab": {
    "ok": true,
-   "n": 1,
-   "ms": 23958,
-   "sample": [
-    "امين مخزن"
-   ]
+   "n": 0,
+   "ms": 20086,
+   "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 489,
+   "ms": 533,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -76,7 +74,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 525,
+   "ms": 288,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -86,7 +84,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 287,
+   "ms": 477,
    "sample": [
     "وظائف المؤسسة القومية لتنمية الأسرة والمجتمع فرص عمل للأخصائيين",
     "وظائف مؤسسة مجدي يعقوب للقلب بمدينة 6 أكتوبر: مطلوب فني السلامة والصحة المهنية",
@@ -96,7 +94,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 722,
+   "ms": 693,
    "sample": [
     "مساعد مدير علاقات الضيوف لدى فيرمونت نايل سيتي بالقاهرة",
     "منسق حجوزات مجموعات لدى سوفيتيل القاهرة داون تاون نايل",
@@ -106,18 +104,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1928,
+   "ms": 1794,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 28244
+   "ms": 28200
   },
   "boards": {
    "ok": true,
    "n": 57,
-   "ms": 1803,
+   "ms": 1942,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -127,7 +125,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 42,
+   "ms": 98,
    "sample": [
     "Tier III Service Desk Engineer",
     "Freelance Writer",
