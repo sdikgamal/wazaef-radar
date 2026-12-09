@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-09T08:08:51.031Z",
+ "updated": "2026-12-09T08:13:50.190Z",
  "total": 2500,
- "new": 113,
+ "new": 111,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 10510,
+   "ms": 273,
    "sample": [
     "سكرتيرة",
     "محاسب",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 396,
-   "ms": 736,
+   "ms": 609,
    "sample": [
     "Video Editor Treat Jeddah Saudi Arabia",
     "Senior Mechanical Design Engineer",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 275,
-   "ms": 25419,
+   "ms": 25492,
    "sample": [
     "LOKAL IS HIRING | GRAPHIC DESIGNER",
     "فرصة تعاون دولية للمترجمين الفوريين | Freelance Remote Interpreters",
@@ -46,13 +46,13 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 0,
+   "ms": 1,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 17548,
+   "ms": 15968,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,13 +62,13 @@
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 9848,
+   "ms": 9897,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 1090,
+   "ms": 544,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -78,7 +78,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 247,
+   "ms": 252,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -88,7 +88,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 25,
-   "ms": 344,
+   "ms": 501,
    "sample": [
     "وظائف مديرية الإسكان والمرافق بالبحر الأحمر التخصصات المطلوبة وشروط التقديم والمستندات",
     "وظائف شركة السكك الحديدية للخدمات المتكاملة في محطات المونوريل والمترو فرص عمل بمرتبات مجزية وسكن للمغتربين",
@@ -98,7 +98,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 425,
+   "ms": 255,
    "sample": [
     "مقدم طعام ومشروبات لدى سوفيتيل القاهرة داون تاون نايل",
     "رئيس فريق خدمة كبار الضيوف لدى سوفيتيل القاهرة الجزيرة",
@@ -108,18 +108,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1741,
+   "ms": 1361,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27316
+   "ms": 27330
   },
   "boards": {
    "ok": true,
    "n": 56,
-   "ms": 1812,
+   "ms": 1685,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -129,7 +129,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 71,
+   "ms": 68,
    "sample": [
     "Tier III Service Desk Engineer",
     "Freelance Writer",
