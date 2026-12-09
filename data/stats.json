@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-09T11:23:18.321Z",
+ "updated": "2026-12-09T11:28:17.072Z",
  "total": 2500,
- "new": 121,
+ "new": 119,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 678,
+   "ms": 5659,
    "sample": [
     "سكرتيرة",
     "محاسب",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 396,
-   "ms": 438,
+   "ms": 656,
    "sample": [
     "Video Editor Treat Jeddah Saudi Arabia",
     "Senior Mechanical Design Engineer",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 271,
-   "ms": 25073,
+   "ms": 24946,
    "sample": [
     "We Are Hiring: Data Entry Specialist",
     "بنك التعمير والإسكان HD Bank يعلن عن وظيفة Regulatory Senior Officer",
@@ -52,7 +52,7 @@
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 20967,
+   "ms": 17254,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -61,14 +61,18 @@
   },
   "jobsarab": {
    "ok": true,
-   "n": 0,
-   "ms": 9589,
-   "sample": []
+   "n": 3,
+   "ms": 21151,
+   "sample": [
+    "مطلوب مدخل بيانات كرة قدم",
+    "مسوق الكترونى",
+    "مطلوب سائق خاص لرئيس مجلس الإدارة - العاشر من رمضان"
+   ]
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 733,
+   "ms": 724,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -78,7 +82,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 2031,
+   "ms": 5509,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -88,7 +92,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 25,
-   "ms": 5820,
+   "ms": 294,
    "sample": [
     "وظائف مديرية الإسكان والمرافق بالبحر الأحمر التخصصات المطلوبة وشروط التقديم والمستندات",
     "وظائف شركة السكك الحديدية للخدمات المتكاملة في محطات المونوريل والمترو فرص عمل بمرتبات مجزية وسكن للمغتربين",
@@ -98,7 +102,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 763,
+   "ms": 488,
    "sample": [
     "مقدم طعام ومشروبات لدى سوفيتيل القاهرة داون تاون نايل",
     "رئيس فريق خدمة كبار الضيوف لدى سوفيتيل القاهرة الجزيرة",
@@ -108,18 +112,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1209,
+   "ms": 1492,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27375
+   "ms": 27409
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1745,
+   "ms": 1770,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -129,7 +133,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 82,
+   "ms": 76,
    "sample": [
     "Tier III Service Desk Engineer",
     "Freelance Writer",
@@ -138,9 +142,10 @@
   }
  },
  "stored": {
-  "Telegram: هنوظفك": 98,
+  "وظائف العرب": 214,
+  "Telegram: سيراس": 351,
+  "Telegram: هنوظفك": 97,
   "Telegram: وظائف صعيد مصر": 45,
-  "Telegram: سيراس": 350,
   "Telegram: وظائف هندسية": 60,
   "Telegram: وظائف.كوم": 15,
   "Telegram: وظائف فرصنا": 35,
@@ -149,7 +154,6 @@
   "Telegram: فرص شغل": 135,
   "Telegram: وظائف مصر": 60,
   "Telegram: شغلانة": 15,
-  "وظائف العرب": 211,
   "Wuzzuf": 751,
   "إيجيبتي جوبز": 15,
   "Telegram: EgyINCS": 20,
@@ -157,7 +161,7 @@
   "Telegram: إيجينكس": 10,
   "Telegram: إيجينكس تدريب": 5,
   "Telegram: Job offers": 11,
-  "HireMeNow": 91,
+  "HireMeNow": 88,
   "Telegram: وظايف يوميا": 13,
   "Telegram: وظائف بنها": 35,
   "تنقيب": 328,
