@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T15:26:27.532Z",
+ "updated": "2026-12-10T15:31:15.379Z",
  "total": 2500,
- "new": 125,
+ "new": 124,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 408,
+   "ms": 258,
    "sample": [
     "خدمة عملاء",
     "كاشير",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 395,
-   "ms": 393,
+   "ms": 653,
    "sample": [
     "Chief Accountant Salalah Oman",
     "Customer Service Agent Diamond Medical Services",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "serpapi": {
    "ok": false,
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 272,
-   "ms": 25062,
+   "ms": 24954,
    "sample": [
     "عايز شغل من البيت انضم لـ أكبر قناة وظائف عن بُعد | Remote Jobs 👇",
     "بتكتب ألماني وإنجليزي كويس وعندك خبرة خدمة عملاء؟",
@@ -52,7 +52,7 @@
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 17695,
+   "ms": 22214,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,13 +62,13 @@
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 9733,
+   "ms": 9781,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 621,
+   "ms": 915,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -78,7 +78,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 273,
+   "ms": 2296,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -88,7 +88,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 650,
+   "ms": 224,
    "sample": [
     "وظائف جمعية قلب كبير فرص عمل في مشروع الرعاية الاجتماعية بالجيزة",
     "فتح باب القبول لدفعة جديدة من الخفراء النظاميين: شروط التقديم والأوراق المطلوبة",
@@ -98,7 +98,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 208,
+   "ms": 230,
    "sample": [
     "السكك الحديدية تطلب ١٩ مهندس سكة لخريجي مدني ومساحة",
     "السكك الحديدية تطلب ٥٤ مهندس كهرباء والتقديم حتى ١٣ ديسمبر",
@@ -108,18 +108,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1216,
+   "ms": 1248,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27558
+   "ms": 27569
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1863,
+   "ms": 1730,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -129,7 +129,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 107,
+   "ms": 145,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
