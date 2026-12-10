@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T16:53:17.757Z",
+ "updated": "2026-12-10T16:58:09.854Z",
  "total": 2500,
  "new": 124,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 568,
+   "ms": 507,
    "sample": [
     "محاسب عملاء",
     "محاسب خزينة",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 395,
-   "ms": 457,
+   "ms": 632,
    "sample": [
     "Chief Accountant Salalah Oman",
     "Customer Service Agent Diamond Medical Services",
@@ -31,12 +31,12 @@
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "telegram": {
    "ok": true,
    "n": 274,
-   "ms": 24956,
+   "ms": 24898,
    "sample": [
     "بتكتب ألماني وإنجليزي كويس وعندك خبرة خدمة عملاء؟",
     "فرصة مميزة | مطلوب Account Manager",
@@ -52,7 +52,7 @@
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 20378,
+   "ms": 19314,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,13 +62,13 @@
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 9611,
+   "ms": 9689,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 542,
+   "ms": 731,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -78,7 +78,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 519,
+   "ms": 355,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -88,7 +88,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 785,
+   "ms": 542,
    "sample": [
     "وظائف شركة ESKM الروسية في مصر: فرص عمل برواتب مجزية تحت إشراف وزارة العمل",
     "وظائف جمعية قلب كبير فرص عمل في مشروع الرعاية الاجتماعية بالجيزة",
@@ -98,7 +98,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 585,
+   "ms": 280,
    "sample": [
     "السكك الحديدية تطلب ١٩ مهندس سكة لخريجي مدني ومساحة",
     "السكك الحديدية تطلب ٥٤ مهندس كهرباء والتقديم حتى ١٣ ديسمبر",
@@ -108,18 +108,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1158,
+   "ms": 1362,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27473
+   "ms": 27530
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1861,
+   "ms": 1767,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -129,7 +129,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 97,
+   "ms": 60,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
@@ -139,8 +139,8 @@
  },
  "stored": {
   "إيجيبتي جوبز": 17,
+  "Telegram: وظائف هندسية": 62,
   "Telegram: سيراس": 423,
-  "Telegram: وظائف هندسية": 61,
   "Telegram: شغلانة": 14,
   "Telegram: فرص شغل": 146,
   "Telegram: هنوظفك": 95,
@@ -149,7 +149,7 @@
   "Telegram: وظايف يوميا": 15,
   "Telegram: وظائف بنها": 40,
   "Telegram: وظائف فرصنا": 35,
-  "Wuzzuf": 652,
+  "Wuzzuf": 651,
   "Telegram: وظائف مصر": 60,
   "وظائف العرب": 224,
   "إيجي جوب": 73,
