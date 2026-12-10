@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T06:04:57.819Z",
+ "updated": "2026-12-10T06:10:02.231Z",
  "total": 2500,
  "new": 128,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 2132,
+   "ms": 223,
    "sample": [
     "خدمة عملاء",
     "كاشير",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 395,
-   "ms": 568,
+   "ms": 633,
    "sample": [
     "Chief Accountant Salalah Oman",
     "Customer Service Agent Diamond Medical Services",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "serpapi": {
    "ok": false,
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 276,
-   "ms": 24897,
+   "ms": 24848,
    "sample": [
     "أكاديمية بنان تعلن عن فتح باب التوظيف لمعلمين  العرب والأعاجم",
     "شغل من البيت في خدمة العملاء والحجوزات!",
@@ -52,7 +52,7 @@
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 15863,
+   "ms": 16099,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,7 +62,7 @@
   "jobsarab": {
    "ok": true,
    "n": 1,
-   "ms": 10032,
+   "ms": 10058,
    "sample": [
     "مطلوب شريك استثماري ومالي وإداري لتأسيس شركة برمجيات وتسويق إلكتروني"
    ]
@@ -70,7 +70,7 @@
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 499,
+   "ms": 441,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -80,7 +80,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 227,
+   "ms": 215,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -90,7 +90,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 242,
+   "ms": 240,
    "sample": [
     "وظائف شركة بترمكس للخرسانة الجاهزة فرص تعيين فورية برواتب مجزية وتأمينات ومواصلات بتاريخ اليوم 2026/12/9",
     "وظائف المؤسسة القومية لتنمية الأسرة والمجتمع فرص عمل في التأهيل الطبي والخدمات المعاونة بمصر القديمة وعين شمس والشرقية",
@@ -100,23 +100,23 @@
   "egyjob": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 18329
+   "ms": 18479
   },
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1282,
+   "ms": 1370,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27482
+   "ms": 27460
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1742,
+   "ms": 1748,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -126,7 +126,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 72,
+   "ms": 100,
    "sample": [
     "Tier III Service Desk Engineer",
     "Freelance Writer",
