@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T06:45:35.876Z",
+ "updated": "2026-12-10T07:53:58.395Z",
  "total": 2500,
- "new": 128,
+ "new": 130,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 260,
+   "ms": 2435,
    "sample": [
     "خدمة عملاء",
     "كاشير",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 395,
-   "ms": 502,
+   "ms": 678,
    "sample": [
     "Chief Accountant Salalah Oman",
     "Customer Service Agent Diamond Medical Services",
@@ -26,17 +26,17 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "telegram": {
    "ok": true,
    "n": 276,
-   "ms": 24882,
+   "ms": 26114,
    "sample": [
     "أكاديمية بنان تعلن عن فتح باب التوظيف لمعلمين  العرب والأعاجم",
     "شغل من البيت في خدمة العملاء والحجوزات!",
@@ -52,7 +52,7 @@
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 15950,
+   "ms": 17400,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -61,16 +61,14 @@
   },
   "jobsarab": {
    "ok": true,
-   "n": 1,
-   "ms": 10042,
-   "sample": [
-    "مطلوب شريك استثماري ومالي وإداري لتأسيس شركة برمجيات وتسويق إلكتروني"
-   ]
+   "n": 0,
+   "ms": 10068,
+   "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 389,
+   "ms": 524,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -80,7 +78,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 231,
+   "ms": 961,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -90,7 +88,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 2007,
+   "ms": 2540,
    "sample": [
     "وظائف شركة بترمكس للخرسانة الجاهزة فرص تعيين فورية برواتب مجزية وتأمينات ومواصلات بتاريخ اليوم 2026/12/9",
     "وظائف المؤسسة القومية لتنمية الأسرة والمجتمع فرص عمل في التأهيل الطبي والخدمات المعاونة بمصر القديمة وعين شمس والشرقية",
@@ -98,25 +96,30 @@
    ]
   },
   "egyjob": {
-   "ok": false,
-   "error": "HTTP 403",
-   "ms": 18324
+   "ok": true,
+   "n": 10,
+   "ms": 1702,
+   "sample": [
+    "السكك الحديدية تطلب ١٩ مهندس سكة لخريجي مدني ومساحة",
+    "السكك الحديدية تطلب ٥٤ مهندس كهرباء والتقديم حتى ١٣ ديسمبر",
+    "مدير وردية فندقية لدى نوفوتيل شرم الشيخ"
+   ]
   },
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1102,
+   "ms": 1857,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27462
+   "ms": 28132
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1821,
+   "ms": 2069,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -126,7 +129,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 73,
+   "ms": 165,
    "sample": [
     "Tier III Service Desk Engineer",
     "Freelance Writer",
@@ -135,19 +138,19 @@
   }
  },
  "stored": {
+  "Telegram: سيراس": 362,
+  "Telegram: وظائف هندسية": 54,
   "Telegram: وظايف يوميا": 11,
-  "وظائف العرب": 226,
+  "وظائف العرب": 224,
   "Telegram: فرص شغل": 137,
-  "Telegram: شغلانة": 14,
+  "Telegram: شغلانة": 13,
   "Wuzzuf": 774,
-  "Telegram: سيراس": 361,
   "إيجي جوب": 73,
   "Telegram: إيجينكس": 11,
   "Telegram: EgyINCS": 19,
   "Telegram: وظائف بنها": 37,
   "إيجيبتي جوبز": 14,
   "HireMeNow": 89,
-  "Telegram: وظائف هندسية": 52,
   "Telegram: وظائف مصر": 55,
   "Telegram: هنوظفك": 88,
   "Telegram: وظائف صعيد مصر": 45,
