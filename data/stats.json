@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-10T15:40:56.252Z",
+ "updated": "2026-12-10T16:33:55.011Z",
  "total": 2500,
- "new": 139,
+ "new": 146,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 236,
+   "ms": 765,
    "sample": [
-    "خدمة عملاء",
-    "كاشير",
-    "الأزهر الشريف يعلن عن وظائف معلمين رياضيات"
+    "محاسب عملاء",
+    "محاسب خزينة",
+    "محاسب موردين"
    ]
   },
   "wuzzuf": {
    "ok": true,
    "n": 395,
-   "ms": 442,
+   "ms": 578,
    "sample": [
     "Chief Accountant Salalah Oman",
     "Customer Service Agent Diamond Medical Services",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "serpapi": {
    "ok": false,
@@ -35,12 +35,12 @@
   },
   "telegram": {
    "ok": true,
-   "n": 272,
-   "ms": 25134,
+   "n": 274,
+   "ms": 25011,
    "sample": [
-    "عايز شغل من البيت انضم لـ أكبر قناة وظائف عن بُعد | Remote Jobs 👇",
     "بتكتب ألماني وإنجليزي كويس وعندك خبرة خدمة عملاء؟",
-    "فرصة مميزة | مطلوب Account Manager"
+    "فرصة مميزة | مطلوب Account Manager",
+    "Marketing Intern"
    ]
   },
   "custom": {
@@ -52,7 +52,7 @@
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 15870,
+   "ms": 19194,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,13 +62,13 @@
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 9765,
+   "ms": 9646,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 13529,
+   "ms": 695,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -78,7 +78,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 5428,
+   "ms": 249,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -88,7 +88,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 2486,
+   "ms": 629,
    "sample": [
     "وظائف جمعية قلب كبير فرص عمل في مشروع الرعاية الاجتماعية بالجيزة",
     "فتح باب القبول لدفعة جديدة من الخفراء النظاميين: شروط التقديم والأوراق المطلوبة",
@@ -98,7 +98,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 242,
+   "ms": 671,
    "sample": [
     "السكك الحديدية تطلب ١٩ مهندس سكة لخريجي مدني ومساحة",
     "السكك الحديدية تطلب ٥٤ مهندس كهرباء والتقديم حتى ١٣ ديسمبر",
@@ -108,18 +108,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1403,
+   "ms": 3657,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27559
+   "ms": 27607
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1781,
+   "ms": 1743,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -129,7 +129,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 114,
+   "ms": 101,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
@@ -138,23 +138,23 @@
   }
  },
  "stored": {
-  "Telegram: سيراس": 420,
-  "Telegram: فرص شغل": 145,
-  "Telegram: هنوظفك": 94,
+  "Telegram: سيراس": 423,
+  "Telegram: وظائف هندسية": 61,
+  "Telegram: شغلانة": 14,
+  "Telegram: فرص شغل": 146,
+  "Telegram: هنوظفك": 95,
+  "HireMeNow": 103,
   "Telegram: وظائف صعيد مصر": 48,
-  "Telegram: وظائف هندسية": 59,
   "إيجيبتي جوبز": 16,
   "Telegram: وظايف يوميا": 15,
   "Telegram: وظائف بنها": 40,
   "Telegram: وظائف فرصنا": 35,
-  "Wuzzuf": 675,
+  "Wuzzuf": 653,
   "Telegram: وظائف مصر": 60,
   "وظائف العرب": 224,
-  "Telegram: شغلانة": 13,
   "إيجي جوب": 73,
   "Telegram: إيجينكس": 11,
   "Telegram: EgyINCS": 19,
-  "HireMeNow": 89,
   "Telegram: Job offers": 11,
   "Telegram: وظائف.كوم": 8,
   "Telegram: وظائف طنطا": 104,
