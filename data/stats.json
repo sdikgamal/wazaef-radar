@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T23:39:18.734Z",
+ "updated": "2026-12-10T23:44:18.820Z",
  "total": 2500,
  "new": 119,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 372,
+   "ms": 401,
    "sample": [
     "معلمين قرآن من البيت",
     "تدريب مدفوع من البيت مع منظمة الفاو التابعة لامم المتحدة راتب 700 دولار",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 395,
-   "ms": 553,
+   "ms": 676,
    "sample": [
     "Chief Accountant Salalah Oman",
     "Customer Service Agent Diamond Medical Services",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 273,
-   "ms": 26373,
+   "ms": 26383,
    "sample": [
     "Ready to Launch Your Career with Al Ahram Beverages Company? As the world's pioneering bee",
     "بنك QNB Egypt يعلن عن وظيفة Mortgage Finance Fund “MFF” Relationship Manager",
@@ -46,13 +46,13 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 21123,
+   "ms": 20233,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,13 +62,13 @@
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 10689,
+   "ms": 10539,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 430,
+   "ms": 429,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -78,7 +78,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 273,
+   "ms": 2290,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -88,7 +88,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 24,
-   "ms": 5637,
+   "ms": 437,
    "sample": [
     "وظائف حضانات هيئة قناة السويس بالإسماعيلية فرص عمل بنظام التعاقد وتفاصيل التقديم",
     "وظائف جامعة الصالحية الجديدة: فرص عمل ومهندسون وإداريون",
@@ -98,7 +98,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 445,
+   "ms": 440,
    "sample": [
     "مطور Flutter مبتدئ لدى Kemet Systems عن بُعد بدوام جزئي",
     "أخصائي تجربة ضيوف لدى Bird Nest في الشيخ زايد",
@@ -108,18 +108,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1792,
+   "ms": 1780,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 28286
+   "ms": 28421
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 2000,
+   "ms": 1836,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -129,7 +129,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 119,
+   "ms": 71,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
