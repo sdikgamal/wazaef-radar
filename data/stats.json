@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T10:12:43.385Z",
+ "updated": "2026-12-10T10:18:57.501Z",
  "total": 2500,
  "new": 126,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 224,
+   "ms": 255,
    "sample": [
     "خدمة عملاء",
     "كاشير",
@@ -14,9 +14,14 @@
    ]
   },
   "wuzzuf": {
-   "ok": false,
-   "error": "HTTP 503",
-   "ms": 89209
+   "ok": true,
+   "n": 395,
+   "ms": 513,
+   "sample": [
+    "Chief Accountant Salalah Oman",
+    "Customer Service Agent Diamond Medical Services",
+    "Pmo Manager Everest Properties"
+   ]
   },
   "jsearch": {
    "ok": false,
@@ -26,12 +31,12 @@
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "telegram": {
    "ok": true,
    "n": 273,
-   "ms": 24971,
+   "ms": 25168,
    "sample": [
     "شغل من البيت في خدمة العملاء والحجوزات!",
     "للمزيد من فرص العمل المميزة أنضموا للقناة من هنا:",
@@ -41,13 +46,13 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 16896,
+   "ms": 16026,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -57,13 +62,13 @@
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 9676,
+   "ms": 9532,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 430,
+   "ms": 478,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -73,7 +78,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 218,
+   "ms": 162,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -83,7 +88,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 218,
+   "ms": 207,
    "sample": [
     "وظائف شركة بترمكس للخرسانة الجاهزة فرص تعيين فورية برواتب مجزية وتأمينات ومواصلات بتاريخ اليوم 2026/12/9",
     "وظائف المؤسسة القومية لتنمية الأسرة والمجتمع فرص عمل في التأهيل الطبي والخدمات المعاونة بمصر القديمة وعين شمس والشرقية",
@@ -93,7 +98,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 220,
+   "ms": 306,
    "sample": [
     "السكك الحديدية تطلب ١٩ مهندس سكة لخريجي مدني ومساحة",
     "السكك الحديدية تطلب ٥٤ مهندس كهرباء والتقديم حتى ١٣ ديسمبر",
@@ -103,18 +108,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1387,
+   "ms": 1167,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27592
+   "ms": 27580
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1813,
+   "ms": 1769,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -124,7 +129,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 105,
+   "ms": 53,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
