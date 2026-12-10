@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T23:19:17.487Z",
+ "updated": "2026-12-10T23:24:28.820Z",
  "total": 2500,
- "new": 132,
+ "new": 119,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 1567,
+   "ms": 400,
    "sample": [
     "معلمين قرآن من البيت",
     "تدريب مدفوع من البيت مع منظمة الفاو التابعة لامم المتحدة راتب 700 دولار",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 395,
-   "ms": 659,
+   "ms": 619,
    "sample": [
     "Chief Accountant Salalah Oman",
     "Customer Service Agent Diamond Medical Services",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 273,
-   "ms": 26932,
+   "ms": 26901,
    "sample": [
     "Ready to Launch Your Career with Al Ahram Beverages Company? As the world's pioneering bee",
     "بنك QNB Egypt يعلن عن وظيفة Mortgage Finance Fund “MFF” Relationship Manager",
@@ -52,7 +52,7 @@
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 20690,
+   "ms": 21622,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -61,18 +61,14 @@
   },
   "jobsarab": {
    "ok": true,
-   "n": 3,
-   "ms": 20924,
-   "sample": [
-    "وظائف مساعدة طبيب أسنان",
-    "وظائف مهندس مدني – موقع (Site Engineer) - اكتوبر",
-    "وظائف مهندس مكتب فني معماري - مدينتي"
-   ]
+   "n": 0,
+   "ms": 10850,
+   "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 590,
+   "ms": 640,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -82,7 +78,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 2404,
+   "ms": 360,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -92,7 +88,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 24,
-   "ms": 551,
+   "ms": 386,
    "sample": [
     "وظائف حضانات هيئة قناة السويس بالإسماعيلية فرص عمل بنظام التعاقد وتفاصيل التقديم",
     "وظائف جامعة الصالحية الجديدة: فرص عمل ومهندسون وإداريون",
@@ -102,28 +98,28 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 1626,
+   "ms": 1124,
    "sample": [
-    "مطور Flutter مبتدئ لدى Kemet Systems عن بُعد بدوام جزئي",
-    "أخصائي تجربة ضيوف لدى Bird Nest في الشيخ زايد",
-    "أخصائي شؤون عاملين لدى إيجل كيميكالز بأكتوبر بخبرة سنتين"
+    "السكك الحديدية تطلب ١٩ مهندس سكة لخريجي مدني ومساحة",
+    "السكك الحديدية تطلب ٥٤ مهندس كهرباء والتقديم حتى ١٣ ديسمبر",
+    "مدير وردية فندقية لدى نوفوتيل شرم الشيخ"
    ]
   },
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 2107,
+   "ms": 1944,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 28386
+   "ms": 28381
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1956,
+   "ms": 1822,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -133,7 +129,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 78,
+   "ms": 45,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
