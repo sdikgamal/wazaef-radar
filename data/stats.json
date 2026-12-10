@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T12:07:06.126Z",
+ "updated": "2026-12-10T12:11:59.952Z",
  "total": 2500,
- "new": 125,
+ "new": 127,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 851,
+   "ms": 388,
    "sample": [
     "خدمة عملاء",
     "كاشير",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 395,
-   "ms": 506,
+   "ms": 466,
    "sample": [
     "Chief Accountant Salalah Oman",
     "Customer Service Agent Diamond Medical Services",
@@ -35,8 +35,8 @@
   },
   "telegram": {
    "ok": true,
-   "n": 272,
-   "ms": 26506,
+   "n": 273,
+   "ms": 26712,
    "sample": [
     "بتكتب ألماني وإنجليزي كويس وعندك خبرة خدمة عملاء؟",
     "WE'RE HIRING!  Join Our Team",
@@ -46,13 +46,13 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 19486,
+   "ms": 19845,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,13 +62,13 @@
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 10113,
+   "ms": 10087,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 591,
+   "ms": 555,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -78,7 +78,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 467,
+   "ms": 340,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -88,7 +88,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 644,
+   "ms": 454,
    "sample": [
     "فتح باب القبول لدفعة جديدة من الخفراء النظاميين: شروط التقديم والأوراق المطلوبة",
     "وظائف شركة بترمكس للخرسانة الجاهزة فرص تعيين فورية برواتب مجزية وتأمينات ومواصلات بتاريخ اليوم 2026/12/9",
@@ -98,7 +98,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 374,
+   "ms": 237,
    "sample": [
     "السكك الحديدية تطلب ١٩ مهندس سكة لخريجي مدني ومساحة",
     "السكك الحديدية تطلب ٥٤ مهندس كهرباء والتقديم حتى ١٣ ديسمبر",
@@ -108,18 +108,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1946,
+   "ms": 1834,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 28272
+   "ms": 28270
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1857,
+   "ms": 1752,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -129,7 +129,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 96,
+   "ms": 36,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
@@ -138,15 +138,15 @@
   }
  },
  "stored": {
+  "Telegram: وظائف بنها": 40,
   "إيجيبتي جوبز": 15,
   "Telegram: سيراس": 393,
   "Telegram: وظائف هندسية": 57,
   "Telegram: هنوظفك": 91,
   "Telegram: فرص شغل": 140,
-  "Telegram: وظائف بنها": 38,
   "Telegram: وظائف صعيد مصر": 47,
   "Telegram: وظائف فرصنا": 35,
-  "Wuzzuf": 721,
+  "Wuzzuf": 719,
   "Telegram: وظائف مصر": 60,
   "Telegram: وظايف يوميا": 11,
   "وظائف العرب": 223,
