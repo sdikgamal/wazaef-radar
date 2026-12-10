@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T22:39:42.886Z",
+ "updated": "2026-12-10T22:44:53.145Z",
  "total": 2500,
  "new": 125,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 228,
+   "ms": 237,
    "sample": [
     "معلمين قرآن من البيت",
     "تدريب مدفوع من البيت مع منظمة الفاو التابعة لامم المتحدة راتب 700 دولار",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 395,
-   "ms": 482,
+   "ms": 461,
    "sample": [
     "Chief Accountant Salalah Oman",
     "Customer Service Agent Diamond Medical Services",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 274,
-   "ms": 24802,
+   "ms": 24915,
    "sample": [
     "Ready to Launch Your Career with Al Ahram Beverages Company? As the world's pioneering bee",
     "بنك QNB Egypt يعلن عن وظيفة Mortgage Finance Fund “MFF” Relationship Manager",
@@ -46,13 +46,13 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 21123,
+   "ms": 19959,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -61,18 +61,18 @@
   },
   "jobsarab": {
    "ok": true,
-   "n": 6,
-   "ms": 26982,
+   "n": 5,
+   "ms": 26677,
    "sample": [
-    "وظائف مهندس كهرباء فى القاهرة الجديدة",
-    "وظيفة مدير حسابات (Accounting Manager) - الدقهلية",
-    "مطلوب مهندس موقع (Senior Site Engineer) - الاسكندرية"
+    "وظيفة دكتور صيدلي فى شركة تساهيل للاستشارات الصيدلانية والطبية",
+    "وظائف مهندس ميكانيكا فى شركة خرسانة جاهزة",
+    "وظيفة صيدلي فى صيدلية ابن الخطاب - الاسكندرية"
    ]
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 724,
+   "ms": 707,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -82,7 +82,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 321,
+   "ms": 352,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -91,18 +91,18 @@
   },
   "egyptyjobs": {
    "ok": true,
-   "n": 23,
-   "ms": 395,
+   "n": 24,
+   "ms": 642,
    "sample": [
+    "وظائف حضانات هيئة قناة السويس بالإسماعيلية فرص عمل بنظام التعاقد وتفاصيل التقديم",
     "وظائف جامعة الصالحية الجديدة: فرص عمل ومهندسون وإداريون",
-    "وظائف شركة ESKM الروسية في مصر: فرص عمل برواتب مجزية تحت إشراف وزارة العمل",
-    "وظائف جمعية قلب كبير فرص عمل في مشروع الرعاية الاجتماعية بالجيزة"
+    "وظائف شركة ESKM الروسية في مصر: فرص عمل برواتب مجزية تحت إشراف وزارة العمل"
    ]
   },
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 192,
+   "ms": 165,
    "sample": [
     "السكك الحديدية تطلب ١٩ مهندس سكة لخريجي مدني ومساحة",
     "السكك الحديدية تطلب ٥٤ مهندس كهرباء والتقديم حتى ١٣ ديسمبر",
@@ -112,18 +112,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1223,
+   "ms": 1267,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27437
+   "ms": 27568
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 4136,
+   "ms": 1751,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -133,7 +133,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 52,
+   "ms": 85,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
@@ -142,13 +142,13 @@
   }
  },
  "stored": {
-  "وظائف العرب": 237,
+  "وظائف العرب": 242,
+  "إيجيبتي جوبز": 19,
   "Telegram: فرص شغل": 151,
   "Telegram: إيجينكس": 12,
   "Telegram: EgyINCS": 20,
   "Telegram: هنوظفك": 100,
   "Telegram: سيراس": 427,
-  "إيجيبتي جوبز": 18,
   "HireMeNow": 106,
   "Telegram: وظائف مصر": 65,
   "Telegram: وظائف هندسية": 62,
@@ -157,7 +157,7 @@
   "Telegram: وظايف يوميا": 15,
   "Telegram: وظائف بنها": 40,
   "Telegram: وظائف فرصنا": 35,
-  "Wuzzuf": 613,
+  "Wuzzuf": 607,
   "إيجي جوب": 73,
   "Telegram: Job offers": 11,
   "Telegram: وظائف.كوم": 8,
