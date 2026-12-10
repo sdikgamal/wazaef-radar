@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T21:25:19.115Z",
+ "updated": "2026-12-10T21:30:22.778Z",
  "total": 2500,
  "new": 121,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 10363,
+   "ms": 263,
    "sample": [
     "معلمين قرآن من البيت",
     "تدريب مدفوع من البيت مع منظمة الفاو التابعة لامم المتحدة راتب 700 دولار",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 395,
-   "ms": 500,
+   "ms": 442,
    "sample": [
     "Chief Accountant Salalah Oman",
     "Customer Service Agent Diamond Medical Services",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "serpapi": {
    "ok": false,
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 274,
-   "ms": 25144,
+   "ms": 24792,
    "sample": [
     "Ready to Launch Your Career with Al Ahram Beverages Company? As the world's pioneering bee",
     "بنك QNB Egypt يعلن عن وظيفة Mortgage Finance Fund “MFF” Relationship Manager",
@@ -52,7 +52,7 @@
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 21072,
+   "ms": 23005,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,13 +62,13 @@
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 9604,
+   "ms": 9686,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 620,
+   "ms": 1690,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -78,7 +78,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 2351,
+   "ms": 251,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -88,7 +88,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 253,
+   "ms": 267,
    "sample": [
     "وظائف جامعة الصالحية الجديدة: فرص عمل ومهندسون وإداريون",
     "وظائف شركة ESKM الروسية في مصر: فرص عمل برواتب مجزية تحت إشراف وزارة العمل",
@@ -98,7 +98,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 188,
+   "ms": 258,
    "sample": [
     "السكك الحديدية تطلب ١٩ مهندس سكة لخريجي مدني ومساحة",
     "السكك الحديدية تطلب ٥٤ مهندس كهرباء والتقديم حتى ١٣ ديسمبر",
@@ -108,18 +108,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1224,
+   "ms": 1245,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27504
+   "ms": 27436
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1746,
+   "ms": 1662,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -129,7 +129,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 42,
+   "ms": 276,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
@@ -138,6 +138,8 @@
   }
  },
  "stored": {
+  "Telegram: إيجينكس": 12,
+  "Telegram: EgyINCS": 20,
   "Telegram: هنوظفك": 100,
   "Telegram: فرص شغل": 150,
   "Telegram: سيراس": 427,
@@ -151,10 +153,8 @@
   "Telegram: وظايف يوميا": 15,
   "Telegram: وظائف بنها": 40,
   "Telegram: وظائف فرصنا": 35,
-  "Wuzzuf": 622,
+  "Wuzzuf": 620,
   "إيجي جوب": 73,
-  "Telegram: إيجينكس": 11,
-  "Telegram: EgyINCS": 19,
   "Telegram: Job offers": 11,
   "Telegram: وظائف.كوم": 8,
   "Telegram: وظائف طنطا": 104,
