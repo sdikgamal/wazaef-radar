@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-10T17:17:33.073Z",
+ "updated": "2026-12-10T18:05:21.805Z",
  "total": 2500,
- "new": 123,
+ "new": 134,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 683,
+   "ms": 5596,
    "sample": [
+    "تدريب مدفوع من البيت مع منظمة الفاو التابعة لامم المتحدة راتب 700 دولار",
     "منحة الجامعة الأمريكية 2027 | ماجستير مجاناً",
-    "محاسب عملاء",
-    "محاسب خزينة"
+    "محاسب عملاء"
    ]
   },
   "wuzzuf": {
    "ok": true,
    "n": 395,
-   "ms": 1224,
+   "ms": 768,
    "sample": [
     "Chief Accountant Salalah Oman",
     "Customer Service Agent Diamond Medical Services",
@@ -31,16 +31,16 @@
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "telegram": {
    "ok": true,
    "n": 274,
-   "ms": 25121,
+   "ms": 24923,
    "sample": [
-    "بتكتب ألماني وإنجليزي كويس وعندك خبرة خدمة عملاء؟",
-    "فرصة مميزة | مطلوب Account Manager",
-    "Marketing Intern"
+    "مطلوب موظفة استقبال – شركة مقاولات وتوريدات",
+    "معلومات عن الشركة*",
+    "Ready to Launch Your Career with Al Ahram Beverages Company? As the world's pioneering bee"
    ]
   },
   "custom": {
@@ -52,7 +52,7 @@
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 18309,
+   "ms": 18959,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -61,14 +61,18 @@
   },
   "jobsarab": {
    "ok": true,
-   "n": 0,
-   "ms": 9630,
-   "sample": []
+   "n": 6,
+   "ms": 38939,
+   "sample": [
+    "وظائف الاسكندرية - مطلوب مندوب مبيعات أسطول (Fleet Sales Representative)",
+    "مطلوب مهندس معماري موقع - المعادي",
+    "وظائف المنصورة - مطلوب أخصائي مبيعات فى مصنع صناعات غذائية"
+   ]
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 568,
+   "ms": 652,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -78,7 +82,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 278,
+   "ms": 2316,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -88,7 +92,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 234,
+   "ms": 563,
    "sample": [
     "وظائف شركة ESKM الروسية في مصر: فرص عمل برواتب مجزية تحت إشراف وزارة العمل",
     "وظائف جمعية قلب كبير فرص عمل في مشروع الرعاية الاجتماعية بالجيزة",
@@ -98,7 +102,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 203,
+   "ms": 1701,
    "sample": [
     "السكك الحديدية تطلب ١٩ مهندس سكة لخريجي مدني ومساحة",
     "السكك الحديدية تطلب ٥٤ مهندس كهرباء والتقديم حتى ١٣ ديسمبر",
@@ -108,18 +112,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1307,
+   "ms": 1783,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27436
+   "ms": 27510
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1736,
+   "ms": 1794,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -129,7 +133,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 54,
+   "ms": 149,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
@@ -138,20 +142,20 @@
   }
  },
  "stored": {
+  "وظائف العرب": 230,
+  "Telegram: هنوظفك": 98,
+  "Telegram: فرص شغل": 147,
+  "HireMeNow": 105,
   "إيجيبتي جوبز": 17,
   "Telegram: وظائف هندسية": 62,
-  "HireMeNow": 104,
   "Telegram: سيراس": 423,
   "Telegram: شغلانة": 14,
-  "Telegram: فرص شغل": 146,
-  "Telegram: هنوظفك": 95,
   "Telegram: وظائف صعيد مصر": 48,
   "Telegram: وظايف يوميا": 15,
   "Telegram: وظائف بنها": 40,
   "Telegram: وظائف فرصنا": 35,
-  "Wuzzuf": 650,
+  "Wuzzuf": 639,
   "Telegram: وظائف مصر": 60,
-  "وظائف العرب": 224,
   "إيجي جوب": 73,
   "Telegram: إيجينكس": 11,
   "Telegram: EgyINCS": 19,
