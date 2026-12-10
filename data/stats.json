@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T21:15:20.595Z",
+ "updated": "2026-12-10T21:20:22.801Z",
  "total": 2500,
- "new": 121,
+ "new": 120,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 461,
+   "ms": 177,
    "sample": [
     "معلمين قرآن من البيت",
     "تدريب مدفوع من البيت مع منظمة الفاو التابعة لامم المتحدة راتب 700 دولار",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 395,
-   "ms": 558,
+   "ms": 450,
    "sample": [
     "Chief Accountant Salalah Oman",
     "Customer Service Agent Diamond Medical Services",
@@ -26,17 +26,17 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "telegram": {
    "ok": true,
    "n": 274,
-   "ms": 24974,
+   "ms": 25136,
    "sample": [
     "معلومات عن الشركة*",
     "Ready to Launch Your Career with Al Ahram Beverages Company? As the world's pioneering bee",
@@ -52,7 +52,7 @@
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 21703,
+   "ms": 21961,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,13 +62,13 @@
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 9574,
+   "ms": 9611,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 729,
+   "ms": 1882,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -78,7 +78,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 10435,
+   "ms": 166,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -88,7 +88,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 499,
+   "ms": 201,
    "sample": [
     "وظائف جامعة الصالحية الجديدة: فرص عمل ومهندسون وإداريون",
     "وظائف شركة ESKM الروسية في مصر: فرص عمل برواتب مجزية تحت إشراف وزارة العمل",
@@ -98,7 +98,7 @@
   "egyjob": {
    "ok": true,
    "n": 10,
-   "ms": 614,
+   "ms": 187,
    "sample": [
     "السكك الحديدية تطلب ١٩ مهندس سكة لخريجي مدني ومساحة",
     "السكك الحديدية تطلب ٥٤ مهندس كهرباء والتقديم حتى ١٣ ديسمبر",
@@ -108,18 +108,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1247,
+   "ms": 5685,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27378
+   "ms": 27335
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1702,
+   "ms": 1665,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -129,7 +129,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 66,
+   "ms": 32,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
