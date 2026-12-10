@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T06:35:29.564Z",
+ "updated": "2026-12-10T06:40:32.789Z",
  "total": 2500,
  "new": 128,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 224,
+   "ms": 251,
    "sample": [
     "خدمة عملاء",
     "كاشير",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 395,
-   "ms": 526,
+   "ms": 542,
    "sample": [
     "Chief Accountant Salalah Oman",
     "Customer Service Agent Diamond Medical Services",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 276,
-   "ms": 24836,
+   "ms": 24840,
    "sample": [
     "أكاديمية بنان تعلن عن فتح باب التوظيف لمعلمين  العرب والأعاجم",
     "شغل من البيت في خدمة العملاء والحجوزات!",
@@ -52,7 +52,7 @@
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 16708,
+   "ms": 16354,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,7 +62,7 @@
   "jobsarab": {
    "ok": true,
    "n": 1,
-   "ms": 10072,
+   "ms": 10025,
    "sample": [
     "مطلوب شريك استثماري ومالي وإداري لتأسيس شركة برمجيات وتسويق إلكتروني"
    ]
@@ -80,7 +80,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 201,
+   "ms": 217,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -90,7 +90,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 23,
-   "ms": 213,
+   "ms": 573,
    "sample": [
     "وظائف شركة بترمكس للخرسانة الجاهزة فرص تعيين فورية برواتب مجزية وتأمينات ومواصلات بتاريخ اليوم 2026/12/9",
     "وظائف المؤسسة القومية لتنمية الأسرة والمجتمع فرص عمل في التأهيل الطبي والخدمات المعاونة بمصر القديمة وعين شمس والشرقية",
@@ -100,23 +100,23 @@
   "egyjob": {
    "ok": false,
    "error": "HTTP 403",
-   "ms": 18321
+   "ms": 18304
   },
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1211,
+   "ms": 1172,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27505
+   "ms": 27525
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1837,
+   "ms": 1791,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -126,7 +126,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 75,
+   "ms": 63,
    "sample": [
     "Tier III Service Desk Engineer",
     "Freelance Writer",
