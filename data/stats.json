@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T03:57:09.135Z",
+ "updated": "2026-12-11T04:02:15.043Z",
  "total": 2500,
- "new": 125,
+ "new": 124,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 539,
+   "ms": 281,
    "sample": [
     "معلمين قرآن من البيت",
     "تدريب مدفوع من البيت مع منظمة الفاو التابعة لامم المتحدة راتب 700 دولار",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 396,
-   "ms": 423,
+   "ms": 404,
    "sample": [
     "Graphic Designer Droaz Doha Qatar",
     "Sales Executive Education Technology B2b",
@@ -26,17 +26,17 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "telegram": {
    "ok": true,
-   "n": 273,
-   "ms": 24520,
+   "n": 272,
+   "ms": 24637,
    "sample": [
     "Ready to Launch Your Career with Al Ahram Beverages Company? As the world's pioneering bee",
     "بنك QNB Egypt يعلن عن وظيفة Mortgage Finance Fund “MFF” Relationship Manager",
@@ -46,13 +46,13 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 15782,
+   "ms": 16556,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -61,18 +61,18 @@
   },
   "jobsarab": {
    "ok": true,
-   "n": 6,
-   "ms": 26897,
+   "n": 5,
+   "ms": 26464,
    "sample": [
-    "وظيفة محامي أو محامية حديث التخرج",
-    "وظائف محامي (حديث التخرج أو خبرة سنة إلى سنتين)",
-    "وظائف مهندس ميكانيكا – Mechanical Technical Office Engineer"
+    "وظائف صيدلي | Pharmacist فى مجموعة صيدليات الفؤاد (شركة صيدليات)",
+    "وظائف مساعدة طبيبة أسنان (Dental Assistant) - الاسكندرية",
+    "مطلوب مهندس صيانة ميكانيكية"
    ]
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 486,
+   "ms": 339,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -82,7 +82,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 231,
+   "ms": 219,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -92,7 +92,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 24,
-   "ms": 2172,
+   "ms": 214,
    "sample": [
     "وظائف حضانات هيئة قناة السويس بالإسماعيلية فرص عمل بنظام التعاقد وتفاصيل التقديم",
     "وظائف جامعة الصالحية الجديدة: فرص عمل ومهندسون وإداريون",
@@ -102,23 +102,23 @@
   "egyjob": {
    "ok": false,
    "error": "fetch failed",
-   "ms": 21075
+   "ms": 21059
   },
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1425,
+   "ms": 1254,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 137
+   "ms": 138
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1794,
+   "ms": 1640,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -128,7 +128,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 27,
+   "ms": 41,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
@@ -137,10 +137,10 @@
   }
  },
  "stored": {
-  "وظائف العرب": 251,
+  "وظائف العرب": 256,
   "إيجي جوب": 91,
   "Telegram: شغلانة": 15,
-  "Wuzzuf": 579,
+  "Wuzzuf": 574,
   "إيجيبتي جوبز": 19,
   "Telegram: فرص شغل": 151,
   "Telegram: إيجينكس": 12,
