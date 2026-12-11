@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T14:16:43.556Z",
+ "updated": "2026-12-11T14:22:05.755Z",
  "total": 2500,
  "new": 110,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 336,
+   "ms": 401,
    "sample": [
     "معلمين قرآن من البيت",
     "تدريب مدفوع من البيت مع منظمة الفاو التابعة لامم المتحدة راتب 700 دولار",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 396,
-   "ms": 450,
+   "ms": 454,
    "sample": [
     "Graphic Designer Droaz Doha Qatar",
     "Sales Executive Education Technology B2b",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 268,
-   "ms": 26977,
+   "ms": 26748,
    "sample": [
     "لسه التقديم مستمر على وظائف السكة الحديد 2026!",
     "فرصة عمل عن بُعد خدمة عملاء",
@@ -46,13 +46,13 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 37507,
+   "ms": 24953,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,13 +62,13 @@
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 20327,
+   "ms": 20041,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 693,
+   "ms": 709,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -78,7 +78,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 374,
+   "ms": 351,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -88,7 +88,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 24,
-   "ms": 244,
+   "ms": 366,
    "sample": [
     "وظائف وزارة التضامن الاجتماعي بأسيوط تفاصيل التقديم في مشروعي الدفاع الاجتماعي والشروط والأوراق المطلوبة",
     "وظائف مصنع أجريناتك (Agrinatec) في الإسماعيلية: فرص عمل جديدة ومميزات متكاملة",
@@ -98,23 +98,23 @@
   "egyjob": {
    "ok": false,
    "error": "fetch failed",
-   "ms": 21076
+   "ms": 21100
   },
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 2149,
+   "ms": 1989,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 475
+   "ms": 434
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1860,
+   "ms": 1768,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -124,7 +124,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 64,
+   "ms": 102,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
