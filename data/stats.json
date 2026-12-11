@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T04:07:18.855Z",
+ "updated": "2026-12-11T04:12:22.788Z",
  "total": 2500,
- "new": 120,
+ "new": 121,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 258,
+   "ms": 279,
    "sample": [
     "معلمين قرآن من البيت",
     "تدريب مدفوع من البيت مع منظمة الفاو التابعة لامم المتحدة راتب 700 دولار",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 396,
-   "ms": 445,
+   "ms": 690,
    "sample": [
     "Graphic Designer Droaz Doha Qatar",
     "Sales Executive Education Technology B2b",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 272,
-   "ms": 24685,
+   "ms": 24611,
    "sample": [
     "Ready to Launch Your Career with Al Ahram Beverages Company? As the world's pioneering bee",
     "بنك QNB Egypt يعلن عن وظيفة Mortgage Finance Fund “MFF” Relationship Manager",
@@ -46,13 +46,13 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 18216,
+   "ms": 16843,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -61,16 +61,17 @@
   },
   "jobsarab": {
    "ok": true,
-   "n": 1,
-   "ms": 24376,
+   "n": 2,
+   "ms": 25160,
    "sample": [
-    "وظائف اسوان - مطلوب سكرتارية طبية (عيادات)"
+    "مطلوب مدير حسابات (Accounts Manager)",
+    "وظائف Senior Architect – مهندس معماري"
    ]
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 446,
+   "ms": 355,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -90,7 +91,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 24,
-   "ms": 525,
+   "ms": 223,
    "sample": [
     "وظائف حضانات هيئة قناة السويس بالإسماعيلية فرص عمل بنظام التعاقد وتفاصيل التقديم",
     "وظائف جامعة الصالحية الجديدة: فرص عمل ومهندسون وإداريون",
@@ -100,23 +101,23 @@
   "egyjob": {
    "ok": false,
    "error": "fetch failed",
-   "ms": 21049
+   "ms": 21056
   },
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1342,
+   "ms": 1143,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 137
+   "ms": 138
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1641,
+   "ms": 1628,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -126,7 +127,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 59,
+   "ms": 48,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
@@ -135,10 +136,10 @@
   }
  },
  "stored": {
-  "وظائف العرب": 257,
+  "وظائف العرب": 259,
   "إيجي جوب": 91,
   "Telegram: شغلانة": 15,
-  "Wuzzuf": 573,
+  "Wuzzuf": 571,
   "إيجيبتي جوبز": 19,
   "Telegram: فرص شغل": 151,
   "Telegram: إيجينكس": 12,
