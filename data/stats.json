@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T04:17:26.001Z",
+ "updated": "2026-12-11T04:22:33.711Z",
  "total": 2500,
  "new": 121,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 2251,
+   "ms": 354,
    "sample": [
     "معلمين قرآن من البيت",
     "تدريب مدفوع من البيت مع منظمة الفاو التابعة لامم المتحدة راتب 700 دولار",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 396,
-   "ms": 527,
+   "ms": 502,
    "sample": [
     "Graphic Designer Droaz Doha Qatar",
     "Sales Executive Education Technology B2b",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 272,
-   "ms": 24512,
+   "ms": 24670,
    "sample": [
     "Ready to Launch Your Career with Al Ahram Beverages Company? As the world's pioneering bee",
     "بنك QNB Egypt يعلن عن وظيفة Mortgage Finance Fund “MFF” Relationship Manager",
@@ -52,7 +52,7 @@
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 19717,
+   "ms": 15790,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,16 +62,16 @@
   "jobsarab": {
    "ok": true,
    "n": 2,
-   "ms": 24945,
+   "ms": 24911,
    "sample": [
-    "وظائف كول سنتر فى شركة SILVEREAGEL",
-    "وظائف مدير مبيعات (Sales Manager)"
+    "وظائف سيلز (خبرة وبدون خبرة)",
+    "وظائف مهندس مكتب فني – موقع – مدني (Technical Office Engineer) - اكتوبر"
    ]
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 477,
+   "ms": 373,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -81,7 +81,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 185,
+   "ms": 212,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -91,7 +91,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 24,
-   "ms": 206,
+   "ms": 192,
    "sample": [
     "وظائف حضانات هيئة قناة السويس بالإسماعيلية فرص عمل بنظام التعاقد وتفاصيل التقديم",
     "وظائف جامعة الصالحية الجديدة: فرص عمل ومهندسون وإداريون",
@@ -101,23 +101,23 @@
   "egyjob": {
    "ok": false,
    "error": "fetch failed",
-   "ms": 21046
+   "ms": 21044
   },
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 2814,
+   "ms": 1159,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 151
+   "ms": 135
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1625,
+   "ms": 1675,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -127,7 +127,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 53,
+   "ms": 73,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
@@ -136,10 +136,10 @@
   }
  },
  "stored": {
-  "وظائف العرب": 261,
+  "وظائف العرب": 263,
   "إيجي جوب": 91,
   "Telegram: شغلانة": 15,
-  "Wuzzuf": 569,
+  "Wuzzuf": 567,
   "إيجيبتي جوبز": 19,
   "Telegram: فرص شغل": 151,
   "Telegram: إيجينكس": 12,
