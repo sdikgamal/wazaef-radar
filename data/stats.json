@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T07:56:37.221Z",
+ "updated": "2026-12-11T09:04:22.913Z",
  "total": 2500,
- "new": 119,
+ "new": 137,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 202,
+   "ms": 228,
    "sample": [
     "معلمين قرآن من البيت",
     "تدريب مدفوع من البيت مع منظمة الفاو التابعة لامم المتحدة راتب 700 دولار",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 396,
-   "ms": 412,
+   "ms": 464,
    "sample": [
     "Graphic Designer Droaz Doha Qatar",
     "Sales Executive Education Technology B2b",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
@@ -35,8 +35,8 @@
   },
   "telegram": {
    "ok": true,
-   "n": 273,
-   "ms": 24861,
+   "n": 271,
+   "ms": 25005,
    "sample": [
     "Ready to Launch Your Career with Al Ahram Beverages Company? As the world's pioneering bee",
     "بنك QNB Egypt يعلن عن وظيفة Mortgage Finance Fund “MFF” Relationship Manager",
@@ -46,13 +46,13 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 15963,
+   "ms": 21041,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -61,14 +61,17 @@
   },
   "jobsarab": {
    "ok": true,
-   "n": 0,
-   "ms": 19116,
-   "sample": []
+   "n": 2,
+   "ms": 24574,
+   "sample": [
+    "وظائف محاسب عام فى شركة Bloom Food",
+    "وظائف مهندس مدني (مهندس موقع) - دمياط"
+   ]
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 395,
+   "ms": 445,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -78,7 +81,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 250,
+   "ms": 256,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -88,7 +91,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 24,
-   "ms": 233,
+   "ms": 10776,
    "sample": [
     "وظائف حضانات هيئة قناة السويس بالإسماعيلية فرص عمل بنظام التعاقد وتفاصيل التقديم",
     "وظائف جامعة الصالحية الجديدة: فرص عمل ومهندسون وإداريون",
@@ -98,7 +101,7 @@
   "egyjob": {
    "ok": true,
    "n": 8,
-   "ms": 260,
+   "ms": 822,
    "sample": [
     "VOIS فودافون تطلب متدربين موارد بشرية يجيدون الإسبانية من طلاب السنة النهائية",
     "بنك القاهرة يطلب مسؤول التزام رقابي أول في القاهرة بخبرة 3–5 سنوات",
@@ -108,18 +111,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1216,
+   "ms": 1201,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27374
+   "ms": 27494
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1709,
+   "ms": 1722,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -129,7 +132,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 40,
+   "ms": 99,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
@@ -138,20 +141,20 @@
   }
  },
  "stored": {
-  "Telegram: سيراس": 428,
-  "Telegram: وظائف صعيد مصر": 49,
+  "Telegram: وظائف مصر": 70,
+  "Telegram: سيراس": 437,
+  "Telegram: وظائف صعيد مصر": 50,
+  "Telegram: شغلانة": 16,
   "Telegram: وظائف هندسية": 63,
-  "وظائف العرب": 265,
+  "وظائف العرب": 267,
   "إيجي جوب": 91,
-  "Telegram: شغلانة": 15,
-  "Wuzzuf": 561,
+  "Wuzzuf": 543,
   "إيجيبتي جوبز": 19,
   "Telegram: فرص شغل": 151,
   "Telegram: إيجينكس": 12,
   "Telegram: EgyINCS": 20,
   "Telegram: هنوظفك": 100,
   "HireMeNow": 106,
-  "Telegram: وظائف مصر": 65,
   "Telegram: وظايف يوميا": 16,
   "Telegram: وظائف بنها": 40,
   "Telegram: وظائف فرصنا": 35,
