@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T20:18:20.727Z",
+ "updated": "2026-12-11T20:23:29.898Z",
  "total": 2500,
  "new": 109,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 417,
+   "ms": 422,
    "sample": [
     "معلمين قرآن من البيت",
     "تدريب مدفوع من البيت مع منظمة الفاو التابعة لامم المتحدة راتب 700 دولار",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 396,
-   "ms": 1031,
+   "ms": 560,
    "sample": [
     "Graphic Designer Droaz Doha Qatar",
     "Sales Executive Education Technology B2b",
@@ -31,12 +31,12 @@
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "telegram": {
    "ok": true,
    "n": 269,
-   "ms": 25731,
+   "ms": 25499,
    "sample": [
     "ONLINE ENGLISH TEACHERS FOR KIDS - Join Zidney Academy 🏫",
     "فتح باب التقديم لوظيفة مضيفين ومضيفات الطيران – مصر للطيران (EGYPTAIR)",
@@ -46,13 +46,13 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 0,
+   "ms": 1,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 19204,
+   "ms": 20941,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,12 +62,12 @@
   "jobsarab": {
    "ok": false,
    "error": "no urls",
-   "ms": 27927
+   "ms": 27607
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 839,
+   "ms": 979,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -77,7 +77,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 539,
+   "ms": 348,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -87,7 +87,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 25,
-   "ms": 374,
+   "ms": 376,
    "sample": [
     "ملتقى إيتيدا للتوظيف 2026 (النسخة 25): الموعد، المكان، الوظائف المتاحة، ورابط التسجيل",
     "وظائف وزارة التضامن الاجتماعي بأسيوط تفاصيل التقديم في مشروعي الدفاع الاجتماعي والشروط والأوراق المطلوبة",
@@ -97,7 +97,7 @@
   "egyjob": {
    "ok": true,
    "n": 8,
-   "ms": 461,
+   "ms": 452,
    "sample": [
     "فايزر تطلب مندوب دعاية طبية لأدوية الأورام في القاهرة بخبرة سنتين",
     "إيفا فارما تطلب مندوب دعاية طبية في كل المحافظات لخريجي الصيدلة والطب البيطري 2023-2025",
@@ -107,18 +107,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1482,
+   "ms": 1427,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27855
+   "ms": 27806
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1922,
+   "ms": 1917,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -128,7 +128,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 155,
+   "ms": 136,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
