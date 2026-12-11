@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T12:27:53.662Z",
+ "updated": "2026-12-11T12:32:41.844Z",
  "total": 2500,
  "new": 113,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 2324,
+   "ms": 306,
    "sample": [
     "معلمين قرآن من البيت",
     "تدريب مدفوع من البيت مع منظمة الفاو التابعة لامم المتحدة راتب 700 دولار",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 396,
-   "ms": 614,
+   "ms": 470,
    "sample": [
     "Graphic Designer Droaz Doha Qatar",
     "Sales Executive Education Technology B2b",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "serpapi": {
    "ok": false,
@@ -36,23 +36,23 @@
   "telegram": {
    "ok": true,
    "n": 268,
-   "ms": 26799,
+   "ms": 26743,
    "sample": [
-    "فرصة مميزة لأخصائي التغذية في Wadi Group!",
     "US ACCOUNT – HIRING NOW 🇺🇸",
-    "لسه التقديم مستمر على وظائف السكة الحديد 2026!"
+    "لسه التقديم مستمر على وظائف السكة الحديد 2026!",
+    "فرصة عمل عن بُعد خدمة عملاء"
    ]
   },
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 0,
+   "ms": 1,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 22682,
+   "ms": 21977,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,13 +62,13 @@
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 24077,
+   "ms": 24199,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 526,
+   "ms": 590,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -78,7 +78,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 261,
+   "ms": 360,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -88,7 +88,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 25,
-   "ms": 291,
+   "ms": 2114,
    "sample": [
     "وظائف وزارة التضامن الاجتماعي بأسيوط تفاصيل التقديم في مشروعي الدفاع الاجتماعي والشروط والأوراق المطلوبة",
     "وظائف مصنع أجريناتك (Agrinatec) في الإسماعيلية: فرص عمل جديدة ومميزات متكاملة",
@@ -98,7 +98,7 @@
   "egyjob": {
    "ok": true,
    "n": 8,
-   "ms": 383,
+   "ms": 387,
    "sample": [
     "VOIS فودافون تطلب متدربين موارد بشرية يجيدون الإسبانية من طلاب السنة النهائية",
     "بنك القاهرة يطلب مسؤول التزام رقابي أول في القاهرة بخبرة 3–5 سنوات",
@@ -108,18 +108,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 2213,
+   "ms": 1986,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 524
+   "ms": 470
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1872,
+   "ms": 1785,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -129,7 +129,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 50,
+   "ms": 40,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
@@ -138,10 +138,11 @@
   }
  },
  "stored": {
+  "Telegram: هنوظفك": 104,
+  "Telegram: Job offers": 12,
   "Telegram: فرص شغل": 152,
   "Telegram: وظائف صعيد مصر": 53,
   "إيجيبتي جوبز": 21,
-  "Telegram: هنوظفك": 103,
   "Telegram: وظائف هندسية": 65,
   "Telegram: وظائف فرصنا": 42,
   "Telegram: وظائف.كوم": 14,
@@ -150,13 +151,12 @@
   "Telegram: شغلانة": 16,
   "وظائف العرب": 268,
   "إيجي جوب": 91,
-  "Wuzzuf": 518,
+  "Wuzzuf": 516,
   "Telegram: إيجينكس": 12,
   "Telegram: EgyINCS": 20,
   "HireMeNow": 106,
   "Telegram: وظايف يوميا": 16,
   "Telegram: وظائف بنها": 40,
-  "Telegram: Job offers": 11,
   "Telegram: وظائف طنطا": 104,
   "Thndr (وظائف الشركة)": 2,
   "Remotive (عن بعد)": 3,
