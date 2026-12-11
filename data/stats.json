@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T04:02:15.043Z",
+ "updated": "2026-12-11T04:07:18.855Z",
  "total": 2500,
- "new": 124,
+ "new": 120,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 281,
+   "ms": 258,
    "sample": [
     "معلمين قرآن من البيت",
     "تدريب مدفوع من البيت مع منظمة الفاو التابعة لامم المتحدة راتب 700 دولار",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 396,
-   "ms": 404,
+   "ms": 445,
    "sample": [
     "Graphic Designer Droaz Doha Qatar",
     "Sales Executive Education Technology B2b",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 272,
-   "ms": 24637,
+   "ms": 24685,
    "sample": [
     "Ready to Launch Your Career with Al Ahram Beverages Company? As the world's pioneering bee",
     "بنك QNB Egypt يعلن عن وظيفة Mortgage Finance Fund “MFF” Relationship Manager",
@@ -46,13 +46,13 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 0,
+   "ms": 1,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 16556,
+   "ms": 18216,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -61,18 +61,16 @@
   },
   "jobsarab": {
    "ok": true,
-   "n": 5,
-   "ms": 26464,
+   "n": 1,
+   "ms": 24376,
    "sample": [
-    "وظائف صيدلي | Pharmacist فى مجموعة صيدليات الفؤاد (شركة صيدليات)",
-    "وظائف مساعدة طبيبة أسنان (Dental Assistant) - الاسكندرية",
-    "مطلوب مهندس صيانة ميكانيكية"
+    "وظائف اسوان - مطلوب سكرتارية طبية (عيادات)"
    ]
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 339,
+   "ms": 446,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -82,7 +80,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 219,
+   "ms": 272,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -92,7 +90,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 24,
-   "ms": 214,
+   "ms": 525,
    "sample": [
     "وظائف حضانات هيئة قناة السويس بالإسماعيلية فرص عمل بنظام التعاقد وتفاصيل التقديم",
     "وظائف جامعة الصالحية الجديدة: فرص عمل ومهندسون وإداريون",
@@ -102,23 +100,23 @@
   "egyjob": {
    "ok": false,
    "error": "fetch failed",
-   "ms": 21059
+   "ms": 21049
   },
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1254,
+   "ms": 1342,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 138
+   "ms": 137
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1640,
+   "ms": 1641,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -128,7 +126,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 41,
+   "ms": 59,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
@@ -137,10 +135,10 @@
   }
  },
  "stored": {
-  "وظائف العرب": 256,
+  "وظائف العرب": 257,
   "إيجي جوب": 91,
   "Telegram: شغلانة": 15,
-  "Wuzzuf": 574,
+  "Wuzzuf": 573,
   "إيجيبتي جوبز": 19,
   "Telegram: فرص شغل": 151,
   "Telegram: إيجينكس": 12,
