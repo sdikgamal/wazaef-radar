@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T10:56:11.866Z",
+ "updated": "2026-12-11T11:01:22.940Z",
  "total": 2500,
- "new": 115,
+ "new": 113,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 592,
+   "ms": 371,
    "sample": [
     "معلمين قرآن من البيت",
     "تدريب مدفوع من البيت مع منظمة الفاو التابعة لامم المتحدة راتب 700 دولار",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 396,
-   "ms": 532,
+   "ms": 516,
    "sample": [
     "Graphic Designer Droaz Doha Qatar",
     "Sales Executive Education Technology B2b",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 272,
-   "ms": 26135,
+   "ms": 26147,
    "sample": [
     "بنك QNB Egypt يعلن عن وظيفة Mortgage Finance Fund “MFF” Relationship Manager",
     "قناة Remote Jobs | وظائف عن بُعد بقت على تليجرام! 🔥",
@@ -52,7 +52,7 @@
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 19204,
+   "ms": 26612,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -61,16 +61,14 @@
   },
   "jobsarab": {
    "ok": true,
-   "n": 1,
-   "ms": 28621,
-   "sample": [
-    "وظيفة مهندس موقع فى الغردقة"
-   ]
+   "n": 0,
+   "ms": 24133,
+   "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 674,
+   "ms": 502,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -80,7 +78,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 459,
+   "ms": 344,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -90,7 +88,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 24,
-   "ms": 332,
+   "ms": 712,
    "sample": [
     "وظائف حضانات هيئة قناة السويس بالإسماعيلية فرص عمل بنظام التعاقد وتفاصيل التقديم",
     "وظائف جامعة الصالحية الجديدة: فرص عمل ومهندسون وإداريون",
@@ -100,7 +98,7 @@
   "egyjob": {
    "ok": true,
    "n": 8,
-   "ms": 268,
+   "ms": 95,
    "sample": [
     "VOIS فودافون تطلب متدربين موارد بشرية يجيدون الإسبانية من طلاب السنة النهائية",
     "بنك القاهرة يطلب مسؤول التزام رقابي أول في القاهرة بخبرة 3–5 سنوات",
@@ -110,18 +108,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1667,
+   "ms": 1978,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 28189
+   "ms": 28204
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 2110,
+   "ms": 1932,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -131,7 +129,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 124,
+   "ms": 135,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
