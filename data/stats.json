@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T12:08:49.063Z",
+ "updated": "2026-12-11T12:13:38.130Z",
  "total": 2500,
  "new": 112,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 500,
+   "ms": 431,
    "sample": [
     "معلمين قرآن من البيت",
     "تدريب مدفوع من البيت مع منظمة الفاو التابعة لامم المتحدة راتب 700 دولار",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 396,
-   "ms": 764,
+   "ms": 456,
    "sample": [
     "Graphic Designer Droaz Doha Qatar",
     "Sales Executive Education Technology B2b",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 268,
-   "ms": 27141,
+   "ms": 27062,
    "sample": [
     "فرصة مميزة لأخصائي التغذية في Wadi Group!",
     "US ACCOUNT – HIRING NOW 🇺🇸",
@@ -46,13 +46,13 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 24936,
+   "ms": 19905,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,13 +62,13 @@
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 24824,
+   "ms": 24657,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 721,
+   "ms": 599,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -78,7 +78,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 351,
+   "ms": 347,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -88,7 +88,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 24,
-   "ms": 308,
+   "ms": 686,
    "sample": [
     "وظائف مصنع أجريناتك (Agrinatec) في الإسماعيلية: فرص عمل جديدة ومميزات متكاملة",
     "وظائف حضانات هيئة قناة السويس بالإسماعيلية فرص عمل بنظام التعاقد وتفاصيل التقديم",
@@ -98,7 +98,7 @@
   "egyjob": {
    "ok": true,
    "n": 8,
-   "ms": 397,
+   "ms": 1132,
    "sample": [
     "VOIS فودافون تطلب متدربين موارد بشرية يجيدون الإسبانية من طلاب السنة النهائية",
     "بنك القاهرة يطلب مسؤول التزام رقابي أول في القاهرة بخبرة 3–5 سنوات",
@@ -108,18 +108,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 2086,
+   "ms": 4877,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 442
+   "ms": 483
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1791,
+   "ms": 1784,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -129,7 +129,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 55,
+   "ms": 43,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
