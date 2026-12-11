@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T19:57:46.703Z",
+ "updated": "2026-12-11T20:02:55.440Z",
  "total": 2500,
- "new": 109,
+ "new": 110,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 442,
+   "ms": 2205,
    "sample": [
     "معلمين قرآن من البيت",
     "تدريب مدفوع من البيت مع منظمة الفاو التابعة لامم المتحدة راتب 700 دولار",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 396,
-   "ms": 520,
+   "ms": 573,
    "sample": [
     "Graphic Designer Droaz Doha Qatar",
     "Sales Executive Education Technology B2b",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
@@ -35,24 +35,24 @@
   },
   "telegram": {
    "ok": true,
-   "n": 267,
-   "ms": 25561,
+   "n": 269,
+   "ms": 25614,
    "sample": [
-    "بنك Mashreq يعلن عن وظيفة Personal Banking Advisor.Egypt- Retail Customer Experience.Clien",
-    "إعلان توظيف | فرص عمل مميزة في قطاع الأغذية والزراعة",
-    "We Are Hiring IMMEDIATELY – Sales Executive (Advertising & Events)"
+    "ONLINE ENGLISH TEACHERS FOR KIDS - Join Zidney Academy 🏫",
+    "فتح باب التقديم لوظيفة مضيفين ومضيفات الطيران – مصر للطيران (EGYPTAIR)",
+    "بنك Mashreq يعلن عن وظيفة Personal Banking Advisor.Egypt- Retail Customer Experience.Clien"
    ]
   },
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 19661,
+   "ms": 18117,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,12 +62,12 @@
   "jobsarab": {
    "ok": false,
    "error": "no urls",
-   "ms": 27603
+   "ms": 27972
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 781,
+   "ms": 1259,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -77,7 +77,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 415,
+   "ms": 322,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -87,7 +87,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 25,
-   "ms": 440,
+   "ms": 411,
    "sample": [
     "ملتقى إيتيدا للتوظيف 2026 (النسخة 25): الموعد، المكان، الوظائف المتاحة، ورابط التسجيل",
     "وظائف وزارة التضامن الاجتماعي بأسيوط تفاصيل التقديم في مشروعي الدفاع الاجتماعي والشروط والأوراق المطلوبة",
@@ -97,7 +97,7 @@
   "egyjob": {
    "ok": true,
    "n": 8,
-   "ms": 478,
+   "ms": 1045,
    "sample": [
     "فايزر تطلب مندوب دعاية طبية لأدوية الأورام في القاهرة بخبرة سنتين",
     "إيفا فارما تطلب مندوب دعاية طبية في كل المحافظات لخريجي الصيدلة والطب البيطري 2023-2025",
@@ -107,18 +107,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1767,
+   "ms": 1630,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27843
+   "ms": 27801
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1908,
+   "ms": 1887,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -128,7 +128,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 126,
+   "ms": 145,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
@@ -138,7 +138,7 @@
  },
  "stored": {
   "Telegram: وظائف صعيد مصر": 61,
-  "Telegram: هنوظفك": 107,
+  "Telegram: هنوظفك": 108,
   "Telegram: وظايف يوميا": 17,
   "إيجي جوب": 99,
   "Telegram: وظائف مصر": 75,
@@ -151,7 +151,7 @@
   "Telegram: وظائف فرصنا": 42,
   "Telegram: وظائف.كوم": 14,
   "Telegram: سيراس": 437,
-  "وظائف العرب": 253,
+  "وظائف العرب": 252,
   "Wuzzuf": 497,
   "Telegram: إيجينكس": 12,
   "HireMeNow": 106,
