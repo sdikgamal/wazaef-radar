@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T23:16:03.276Z",
+ "updated": "2026-12-11T23:21:07.046Z",
  "total": 2500,
- "new": 109,
+ "new": 110,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 323,
+   "ms": 377,
    "sample": [
     "معلمين قرآن من البيت",
     "تدريب مدفوع من البيت مع منظمة الفاو التابعة لامم المتحدة راتب 700 دولار",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 396,
-   "ms": 607,
+   "ms": 662,
    "sample": [
     "Graphic Designer Droaz Doha Qatar",
     "Sales Executive Education Technology B2b",
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 271,
-   "ms": 25066,
+   "ms": 24868,
    "sample": [
     "إعلان توظيف | فرص عمل مميزة في قطاع الأغذية والزراعة",
     "We Are Hiring IMMEDIATELY – Sales Executive (Advertising & Events)",
@@ -46,13 +46,13 @@
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 1,
+   "ms": 0,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 17030,
+   "ms": 15760,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,12 +62,12 @@
   "jobsarab": {
    "ok": false,
    "error": "no urls",
-   "ms": 27485
+   "ms": 27596
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 531,
+   "ms": 509,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -77,7 +77,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 245,
+   "ms": 250,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -87,7 +87,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 26,
-   "ms": 237,
+   "ms": 543,
    "sample": [
     "وظائف وزارة العمل 1410 فرصة عمل برواتب مجزية وتأمين شامل في كبرى شركات نقل الأموال",
     "ملتقى إيتيدا للتوظيف 2026 (النسخة 25): الموعد، المكان، الوظائف المتاحة، ورابط التسجيل",
@@ -97,7 +97,7 @@
   "egyjob": {
    "ok": true,
    "n": 9,
-   "ms": 297,
+   "ms": 868,
    "sample": [
     "محاسب لدى المجموعة العربية للشحن والتجارة بالمنشية في الإسكندرية",
     "منسق تشغيل وتسويق لدى مدار سوفت في فلمنج بالإسكندرية",
@@ -107,18 +107,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1344,
+   "ms": 1339,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27545
+   "ms": 27565
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1746,
+   "ms": 1804,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -128,7 +128,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 77,
+   "ms": 89,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
@@ -137,15 +137,15 @@
   }
  },
  "stored": {
+  "Telegram: فرص شغل": 159,
   "إيجيبتي جوبز": 22,
-  "Telegram: هنوظفك": 111,
+  "Telegram: هنوظفك": 110,
   "إيجي جوب": 108,
   "Telegram: وظائف هندسية": 68,
   "Telegram: وظائف صعيد مصر": 61,
   "Telegram: إيجينكس": 13,
   "Telegram: وظايف يوميا": 17,
   "Telegram: وظائف مصر": 67,
-  "Telegram: فرص شغل": 158,
   "Telegram: Job offers": 14,
   "Telegram: شغلانة": 17,
   "Telegram: EgyINCS": 21,
