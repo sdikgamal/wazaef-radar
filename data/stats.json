@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T16:54:50.063Z",
+ "updated": "2026-12-11T16:59:58.524Z",
  "total": 2500,
- "new": 111,
+ "new": 108,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 625,
+   "ms": 230,
    "sample": [
     "معلمين قرآن من البيت",
     "تدريب مدفوع من البيت مع منظمة الفاو التابعة لامم المتحدة راتب 700 دولار",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 396,
-   "ms": 427,
+   "ms": 441,
    "sample": [
     "Graphic Designer Droaz Doha Qatar",
     "Sales Executive Education Technology B2b",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "serpapi": {
    "ok": false,
@@ -36,7 +36,7 @@
   "telegram": {
    "ok": true,
    "n": 268,
-   "ms": 24801,
+   "ms": 24722,
    "sample": [
     "لسه التقديم مستمر على وظائف السكة الحديد 2026!",
     "فرصة عمل عن بُعد خدمة عملاء",
@@ -52,7 +52,7 @@
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 20552,
+   "ms": 23329,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,13 +62,13 @@
   "jobsarab": {
    "ok": true,
    "n": 0,
-   "ms": 25605,
+   "ms": 25542,
    "sample": []
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 594,
+   "ms": 649,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -78,7 +78,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 233,
+   "ms": 347,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -88,7 +88,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 25,
-   "ms": 594,
+   "ms": 750,
    "sample": [
     "ملتقى إيتيدا للتوظيف 2026 (النسخة 25): الموعد، المكان، الوظائف المتاحة، ورابط التسجيل",
     "وظائف وزارة التضامن الاجتماعي بأسيوط تفاصيل التقديم في مشروعي الدفاع الاجتماعي والشروط والأوراق المطلوبة",
@@ -98,23 +98,23 @@
   "egyjob": {
    "ok": false,
    "error": "fetch failed",
-   "ms": 21066
+   "ms": 21063
   },
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1105,
+   "ms": 1267,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 137
+   "ms": 131
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1670,
+   "ms": 1712,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -124,7 +124,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 41,
+   "ms": 40,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
