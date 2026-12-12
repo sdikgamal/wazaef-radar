@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-12T11:40:47.748Z",
+ "updated": "2026-12-12T11:45:58.007Z",
  "total": 2500,
- "new": 111,
+ "new": 112,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 433,
+   "ms": 443,
    "sample": [
     "معلمين قرآن من البيت",
     "تدريب مدفوع من البيت مع منظمة الفاو التابعة لامم المتحدة راتب 700 دولار",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 395,
-   "ms": 655,
+   "ms": 536,
    "sample": [
     "General Manager Patisserie Brands Business Development Investia Venture Capital",
     "Mechanical Engineer Goldentex",
@@ -36,23 +36,23 @@
   "telegram": {
    "ok": true,
    "n": 262,
-   "ms": 26769,
+   "ms": 26616,
    "sample": [
-    "A Leading Pharmaceutical Company is Hiring!",
     "فرصة شغل مميزة – WE IS HIRING! 💜",
-    "Solis is hiring Content Creators ☀️"
+    "Solis is hiring Content Creators ☀️",
+    "فرص عمل متميزة | انضم إلى فريقنا التعليمي"
    ]
   },
   "custom": {
    "ok": true,
    "n": 0,
-   "ms": 0,
+   "ms": 1,
    "sample": []
   },
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 19044,
+   "ms": 18358,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,12 +62,12 @@
   "jobsarab": {
    "ok": false,
    "error": "no urls",
-   "ms": 27394
+   "ms": 27414
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 542,
+   "ms": 657,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -77,7 +77,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 463,
+   "ms": 333,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -87,7 +87,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 26,
-   "ms": 431,
+   "ms": 321,
    "sample": [
     "وظائف وزارة العمل 1410 فرصة عمل برواتب مجزية وتأمين شامل في كبرى شركات نقل الأموال",
     "ملتقى إيتيدا للتوظيف 2026 (النسخة 25): الموعد، المكان، الوظائف المتاحة، ورابط التسجيل",
@@ -97,7 +97,7 @@
   "egyjob": {
    "ok": true,
    "n": 9,
-   "ms": 1370,
+   "ms": 2498,
    "sample": [
     "محاسب لدى المجموعة العربية للشحن والتجارة بالمنشية في الإسكندرية",
     "منسق تشغيل وتسويق لدى مدار سوفت في فلمنج بالإسكندرية",
@@ -107,18 +107,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1840,
+   "ms": 1904,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 28145
+   "ms": 28263
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1977,
+   "ms": 2053,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -128,7 +128,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 90,
+   "ms": 83,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
@@ -137,10 +137,10 @@
   }
  },
  "stored": {
-  "Telegram: فرص شغل": 152,
-  "Telegram: هنوظفك": 109,
-  "Telegram: وظائف صعيد مصر": 67,
+  "Telegram: هنوظفك": 110,
   "Telegram: سيراس": 388,
+  "Telegram: فرص شغل": 152,
+  "Telegram: وظائف صعيد مصر": 67,
   "Telegram: إيجينكس": 14,
   "Telegram: وظائف فرصنا": 36,
   "Telegram: EgyINCS": 22,
@@ -154,7 +154,7 @@
   "Telegram: وظائف هندسية": 60,
   "Telegram: Job offers": 14,
   "Telegram: وظائف.كوم": 10,
-  "وظائف العرب": 249,
+  "وظائف العرب": 248,
   "HireMeNow": 106,
   "Telegram: وظائف طنطا": 90,
   "Thndr (وظائف الشركة)": 2,
