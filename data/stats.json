@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-12T11:30:24.858Z",
+ "updated": "2026-12-12T11:35:38.954Z",
  "total": 2500,
- "new": 115,
+ "new": 112,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 715,
+   "ms": 484,
    "sample": [
     "معلمين قرآن من البيت",
     "تدريب مدفوع من البيت مع منظمة الفاو التابعة لامم المتحدة راتب 700 دولار",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 395,
-   "ms": 843,
+   "ms": 510,
    "sample": [
     "General Manager Patisserie Brands Business Development Investia Venture Capital",
     "Mechanical Engineer Goldentex",
@@ -26,7 +26,7 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "serpapi": {
    "ok": false,
@@ -36,11 +36,11 @@
   "telegram": {
    "ok": true,
    "n": 262,
-   "ms": 26482,
+   "ms": 26736,
    "sample": [
-    "WE ARE HIRING | EXCITING CAREER OPPORTUNITIES",
-    "لسه التقديم مستمر على وظائف السكة الحديد 2026!",
-    "A Leading Pharmaceutical Company is Hiring!"
+    "A Leading Pharmaceutical Company is Hiring!",
+    "فرصة شغل مميزة – WE IS HIRING! 💜",
+    "Solis is hiring Content Creators ☀️"
    ]
   },
   "custom": {
@@ -52,7 +52,7 @@
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 18170,
+   "ms": 18045,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,12 +62,12 @@
   "jobsarab": {
    "ok": false,
    "error": "no urls",
-   "ms": 27421
+   "ms": 27449
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 654,
+   "ms": 549,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -77,7 +77,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 2300,
+   "ms": 477,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -87,7 +87,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 26,
-   "ms": 2404,
+   "ms": 532,
    "sample": [
     "وظائف وزارة العمل 1410 فرصة عمل برواتب مجزية وتأمين شامل في كبرى شركات نقل الأموال",
     "ملتقى إيتيدا للتوظيف 2026 (النسخة 25): الموعد، المكان، الوظائف المتاحة، ورابط التسجيل",
@@ -97,7 +97,7 @@
   "egyjob": {
    "ok": true,
    "n": 9,
-   "ms": 1429,
+   "ms": 912,
    "sample": [
     "محاسب لدى المجموعة العربية للشحن والتجارة بالمنشية في الإسكندرية",
     "منسق تشغيل وتسويق لدى مدار سوفت في فلمنج بالإسكندرية",
@@ -107,18 +107,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 2114,
+   "ms": 1922,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 28271
+   "ms": 28110
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 2005,
+   "ms": 1830,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -128,7 +128,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 90,
+   "ms": 105,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
@@ -137,9 +137,9 @@
   }
  },
  "stored": {
+  "Telegram: هنوظفك": 109,
   "Telegram: وظائف صعيد مصر": 67,
-  "Telegram: هنوظفك": 107,
-  "Telegram: سيراس": 391,
+  "Telegram: سيراس": 389,
   "Telegram: فرص شغل": 151,
   "Telegram: إيجينكس": 14,
   "Telegram: وظائف فرصنا": 36,
