@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-12T05:16:31.398Z",
+ "updated": "2026-12-12T06:03:05.096Z",
  "total": 2500,
  "new": 112,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 447,
+   "ms": 528,
    "sample": [
     "معلمين قرآن من البيت",
     "تدريب مدفوع من البيت مع منظمة الفاو التابعة لامم المتحدة راتب 700 دولار",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 395,
-   "ms": 487,
+   "ms": 659,
    "sample": [
     "General Manager Patisserie Brands Business Development Investia Venture Capital",
     "Mechanical Engineer Goldentex",
@@ -26,17 +26,17 @@
   "jsearch": {
    "ok": false,
    "error": "RAPIDAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 0
+   "ms": 1
   },
   "telegram": {
    "ok": true,
    "n": 271,
-   "ms": 25712,
+   "ms": 26975,
    "sample": [
     "إعلان توظيف | فرص عمل مميزة في قطاع الأغذية والزراعة",
     "We Are Hiring IMMEDIATELY – Sales Executive (Advertising & Events)",
@@ -52,7 +52,7 @@
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 27478,
+   "ms": 19696,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,12 +62,12 @@
   "jobsarab": {
    "ok": false,
    "error": "no urls",
-   "ms": 27460
+   "ms": 27377
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 577,
+   "ms": 664,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -77,7 +77,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 321,
+   "ms": 10393,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -87,7 +87,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 26,
-   "ms": 469,
+   "ms": 10360,
    "sample": [
     "وظائف وزارة العمل 1410 فرصة عمل برواتب مجزية وتأمين شامل في كبرى شركات نقل الأموال",
     "ملتقى إيتيدا للتوظيف 2026 (النسخة 25): الموعد، المكان، الوظائف المتاحة، ورابط التسجيل",
@@ -97,7 +97,7 @@
   "egyjob": {
    "ok": true,
    "n": 9,
-   "ms": 822,
+   "ms": 1861,
    "sample": [
     "محاسب لدى المجموعة العربية للشحن والتجارة بالمنشية في الإسكندرية",
     "منسق تشغيل وتسويق لدى مدار سوفت في فلمنج بالإسكندرية",
@@ -107,18 +107,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1886,
+   "ms": 2062,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27703
+   "ms": 467
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1943,
+   "ms": 1751,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -128,7 +128,7 @@
   "remotive": {
    "ok": true,
    "n": 7,
-   "ms": 99,
+   "ms": 41,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
