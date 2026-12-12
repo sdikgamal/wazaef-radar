@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-12T18:32:33.152Z",
+ "updated": "2026-12-12T18:37:40.619Z",
  "total": 2500,
- "new": 110,
+ "new": 105,
  "sources": {
   "hiremenow": {
    "ok": true,
    "n": 40,
-   "ms": 350,
+   "ms": 304,
    "sample": [
     "مضيف جوي/مضيفة جوية",
     "أخصائي تسويق",
@@ -16,7 +16,7 @@
   "wuzzuf": {
    "ok": true,
    "n": 395,
-   "ms": 588,
+   "ms": 433,
    "sample": [
     "General Manager Patisserie Brands Business Development Investia Venture Capital",
     "Mechanical Engineer Goldentex",
@@ -31,12 +31,12 @@
   "serpapi": {
    "ok": false,
    "error": "SERPAPI_KEY not set (skipped)",
-   "ms": 1
+   "ms": 0
   },
   "telegram": {
    "ok": true,
    "n": 268,
-   "ms": 26125,
+   "ms": 25448,
    "sample": [
     "فرصة عمل عن بُعد جامدة جداً بالدولار",
     "تعلن شركة كبرى عن حاجتها إلى:",
@@ -52,7 +52,7 @@
   "egjobank": {
    "ok": true,
    "n": 20,
-   "ms": 18860,
+   "ms": 18735,
    "sample": [
     "موظف استقبال",
     "مدير تسويق",
@@ -62,12 +62,12 @@
   "jobsarab": {
    "ok": false,
    "error": "no urls",
-   "ms": 27292
+   "ms": 27298
   },
   "wzaeif": {
    "ok": true,
    "n": 11,
-   "ms": 757,
+   "ms": 796,
    "sample": [
     "وظيفة سكرتيرة من المنزل براتب 4500 جنيه في القاهرة 2026",
     "مطلوب موظفين كول سنتر - شركة سيلفر إيجل Silver Eagle - الهرم، الجيزة",
@@ -77,7 +77,7 @@
   "shoghlanah": {
    "ok": true,
    "n": 15,
-   "ms": 368,
+   "ms": 299,
    "sample": [
     "مطلوب عمال إنتاج في مصنع طماطم ومواد غذائية بالعاشر من رمضان براتب 11 ألف جنيه",
     "وظيفة Social Media Manager عن بُعد من مصر لدى شركة أريج الإبداع الإماراتية",
@@ -87,7 +87,7 @@
   "egyptyjobs": {
    "ok": true,
    "n": 27,
-   "ms": 254,
+   "ms": 444,
    "sample": [
     "وظائف فريش إلكتريك للأجهزة المنزلية: عدد (340) وظيفة خالية بالعاشر من رمضان",
     "وظائف الشركة المصرية لنقل وأمن الأموال: عدد (26) وظيفة خالية بشبين الكوم – نشرة ديسمبر 2026",
@@ -97,7 +97,7 @@
   "egyjob": {
    "ok": true,
    "n": 9,
-   "ms": 741,
+   "ms": 487,
    "sample": [
     "محاسب لدى المجموعة العربية للشحن والتجارة بالمنشية في الإسكندرية",
     "منسق تشغيل وتسويق لدى مدار سوفت في فلمنج بالإسكندرية",
@@ -107,18 +107,18 @@
   "tawzeefy": {
    "ok": true,
    "n": 0,
-   "ms": 1430,
+   "ms": 1488,
    "sample": []
   },
   "tanqeeb": {
    "ok": false,
    "error": "no urls",
-   "ms": 27506
+   "ms": 27598
   },
   "boards": {
    "ok": true,
    "n": 55,
-   "ms": 1798,
+   "ms": 1884,
    "sample": [
     "Senior Tech Talent Partner",
     "Senior Revenue Accountant",
@@ -128,7 +128,7 @@
   "remotive": {
    "ok": true,
    "n": 6,
-   "ms": 64,
+   "ms": 108,
    "sample": [
     "Inside Sales Contractor",
     "Tier III Service Desk Engineer",
